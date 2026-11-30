@@ -16,6 +16,17 @@
 
 [Blender Scenes (84)](catalog/blender-scenes.md) · [Web 3D (59)](catalog/web-3d.md) · [Game Engines (15)](catalog/game-engines.md) · [Product Visualization (10)](catalog/product-visualization.md) · [CAD & 3D Printing (7)](catalog/cad-3d-printing.md) · [Agent Workflows (131)](catalog/3d-workflow.md)
 
+## Evergreen Multi-Model 3D Hub (GPT-6 / 6.2 Astra · Opus 5.6 · Gemini 4 Krypton)
+
+This repository serves as BeatAPI’s **evergreen 3D coding & generation prompt hub**: all 300+ verified GPT-6 Astra 3D cases remain preserved, while expanding to track next-generation 3D coding leaders and cross-model benchmarks:
+
+| Model | Status | 3D Focus & Links |
+| --- | --- | --- |
+| **GPT-6 Astra** | 306 verified cases indexed | Blender, Three.js, WebGL, CAD & game engines ([API](https://beatapi.io/gpt-6-astra-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-3d-prompts)) |
+| **GPT-6.2 Astra** | Live on BeatAPI | Upgraded spatial 3D scenes, Blender MCP & interactive web 3D ([GPT-6.2 Astra API](https://beatapi.io/gpt-6-2-astra-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-3d-prompts)) |
+| **Claude Opus 5.5 → 5.6** | 5.6 stealth tracker active | Three.js scenes, 3D games & code-rendered animations ([Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos)) |
+| **Gemini 4 Neon → Krypton** | Krypton blind-test tracker | Voxel worlds, 3D WebGL shaders & spatial geometry ([Awesome Gemini 4 Krypton Videos](https://github.com/BeatAPI/awesome-gemini-4-krypton-videos)) |
+
 ## What makes this collection useful
 
 This is more than a list of prompt text. Every case pairs a publicly stated prompt or instruction with its visible result, original post, creator attribution, 3D workflow, and verification date. Fidelity labels distinguish verbatim prompts from creator- or source-stated instructions.
@@ -938,9 +949,14 @@ The current release contains 300+ accepted cases. Every entry needs a public X s
 
 ## More prompt collections from BeatAPI
 
-- [Awesome MiniMax H3 Prompts](https://github.com/BeatAPI/awesome-minimax-h3-prompts)
-- [Awesome Seedance 2.5 Prompts](https://github.com/BeatAPI/awesome-seedance-2-5-prompts)
-- [GPT-6 Astra API](https://beatapi.io/gpt-6-astra-api)
+- [Awesome Seedance 3.0 Prompts](https://github.com/BeatAPI/awesome-seedance-3-prompts) — Seedance 2.5 baseline & 3.0 release tracker
+- [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — Claude Opus 5.5 / Fable 5.2 creative coding baseline & 5.6 tracker
+- [Awesome Nano Banana 3 Prompts](https://github.com/BeatAPI/awesome-nano-banana-3-prompts) — Nano Banana 3 / Pro 2 (`paper-volcano`) image prompt gallery
+- [Awesome Midjourney V9 Prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — Midjourney V8.2 prompt blueprints & V9 release tracker
+- [Awesome Gemini 4 Krypton Videos](https://github.com/BeatAPI/awesome-gemini-4-krypton-videos) — Gemini 4 Neon / Argon creative coding baseline & Krypton tracker
+- [Awesome MiniMax H3 Prompts](https://github.com/BeatAPI/awesome-minimax-h3-prompts) — 550+ MiniMax H3 video generation prompts
+- [Awesome Seedance 2.5 Prompts](https://github.com/BeatAPI/awesome-seedance-2-5-prompts) — 330+ Seedance 2.5 video generation prompts
+- [GPT-6.2 Astra API](https://beatapi.io/gpt-6-2-astra-api) · [GPT-6 Astra API](https://beatapi.io/gpt-6-astra-api)
 
 ## Contributing and rights
 
