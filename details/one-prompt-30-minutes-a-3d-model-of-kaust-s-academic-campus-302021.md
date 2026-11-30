@@ -2,7 +2,7 @@
 
 # One prompt, ~30 minutes → a 3D model of KAUST’s academic campus.
 
-<a href="https://x.com/vectozavr/status/2096652528834302021">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-prompt-30-minutes-a-3d-model-of-kaust-s-academic-campus-302021/image-da5240df4e8b.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-prompt-30-minutes-a-3d-model-of-kaust-s-academic-campus-302021/image-da5240df4e8b.webp" alt="One prompt, ~30 minutes → a 3D model of KAUST’s academic campus. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ One prompt, ~30 minutes → a 3D model of KAUST’s academic campus.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Ivan Ilin](https://x.com/vectozavr/status/2096652528834302021)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Ivan Ilin
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ One prompt, ~30 minutes → a 3D model of KAUST’s academic campus.
 One prompt, ~30 minutes → a 3D model of KAUST’s academic campus.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/vectozavr/status/2096652528834302021)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-prompt-30-minutes-a-3d-model-of-kaust-s-academic-campus-302021/image-da5240df4e8b.webp)
 
 ## Run it with GPT-6 Astra
 

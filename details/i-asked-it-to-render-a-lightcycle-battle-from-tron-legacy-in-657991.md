@@ -2,7 +2,7 @@
 
 # I asked it to render a lightcycle battle from Tron Legacy in Blender
 
-<a href="https://x.com/pallavmac/status/2097016391903657991">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-it-to-render-a-lightcycle-battle-from-tron-legacy-in-657991/video-f590cc8a96d7.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-it-to-render-a-lightcycle-battle-from-tron-legacy-in-657991/poster-8f3edbb33da7.webp" alt="I asked it to render a lightcycle battle from Tron Legacy in Blender result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked it to render a lightcycle battle from Tron Legacy in Blender
 - **Category:** Game Engines
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Pallav Agarwal](https://x.com/pallavmac/status/2097016391903657991)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Pallav Agarwal
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I asked it to render a lightcycle battle from Tron Legacy in Blender
 I asked it to render a lightcycle battle from Tron Legacy in Blender.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/pallavmac/status/2097016391903657991)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-it-to-render-a-lightcycle-battle-from-tron-legacy-in-657991/poster-8f3edbb33da7.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-it-to-render-a-lightcycle-battle-from-tron-legacy-in-657991/video-f590cc8a96d7.webm)
 

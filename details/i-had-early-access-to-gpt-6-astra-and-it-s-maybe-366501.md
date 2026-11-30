@@ -2,7 +2,7 @@
 
 # I had early access to GPT-6 Astra and it's maybe the most insane model I've experienced
 
-<a href="https://x.com/mweinbach/status/2095596127286366501">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-had-early-access-to-gpt-6-astra-and-it-s-maybe-366501/image-d224ed3f52c8.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-had-early-access-to-gpt-6-astra-and-it-s-maybe-366501/image-d224ed3f52c8.webp" alt="I had early access to GPT-6 Astra and it's maybe the most insane model I've experienced result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I had early access to GPT-6 Astra and it's maybe the most insane model I've expe
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Max Weinbach](https://x.com/mweinbach/status/2095596127286366501)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Max Weinbach
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I had early access to GPT-6 Astra and it's maybe the most insane model I've expe
 In Blender, I had it recreate Apple Park from just images.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/mweinbach/status/2095596127286366501)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-had-early-access-to-gpt-6-astra-and-it-s-maybe-366501/image-d224ed3f52c8.webp)
 
 ## Run it with GPT-6 Astra
 

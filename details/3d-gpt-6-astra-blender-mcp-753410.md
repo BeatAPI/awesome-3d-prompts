@@ -2,7 +2,7 @@
 
 # 「日本アニメでよく見られる、二脚人型の、いわゆる『リアルロボット』の3Dモデルを作成してください」として、GPT-6 Astraに作成させたもの。Blender-mcp経由。
 
-<a href="https://x.com/hawkymisc/status/2096797700922753410">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/3d-gpt-6-astra-blender-mcp-753410/image-33227b080679.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/3d-gpt-6-astra-blender-mcp-753410/image-33227b080679.webp" alt="「日本アニメでよく見られる、二脚人型の、いわゆる『リアルロボット』の3Dモデルを作成してください」として、GPT-6 Astraに作成させたもの。Blender-mcp経由。 result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [ほーきー(Hawkie) | AI× |||||||||||||||||||||||||||||](https://x.com/hawkymisc/status/2096797700922753410)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** ほーきー(Hawkie) | AI× |||||||||||||||||||||||||||||
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@
 「日本アニメでよく見られる、二脚人型の、いわゆる『リアルロボット』の3Dモデルを作成してください」として、GPT-6 Astraに作成させたもの。Blender-mcp経由。
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/hawkymisc/status/2096797700922753410)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/3d-gpt-6-astra-blender-mcp-753410/image-33227b080679.webp)
 
 ## Run it with GPT-6 Astra
 

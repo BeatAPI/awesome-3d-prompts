@@ -2,7 +2,7 @@
 
 # I asked GPT-6 Astra to recreate Never Gonna Give You Up in 3D on a webpage for fun, and this is
 
-<a href="https://x.com/_RedCoal_/status/2096308764940943800">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-recreate-never-gonna-give-you-up-943800/video-a965c40b5a44.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-recreate-never-gonna-give-you-up-943800/poster-7184770abeef.webp" alt="I asked GPT-6 Astra to recreate Never Gonna Give You Up in 3D on a webpage for fun, and this is result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked GPT-6 Astra to recreate Never Gonna Give You Up in 3D on a webpage for f
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [RedCoal](https://x.com/_RedCoal_/status/2096308764940943800)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** RedCoal
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I asked GPT-6 Astra to recreate Never Gonna Give You Up in 3D on a webpage for f
 I asked GPT-6 Astra to recreate Never Gonna Give You Up in 3D on a webpage for fun, and this is the result.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/_RedCoal_/status/2096308764940943800)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-recreate-never-gonna-give-you-up-943800/poster-7184770abeef.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-recreate-never-gonna-give-you-up-943800/video-a965c40b5a44.webm)
 

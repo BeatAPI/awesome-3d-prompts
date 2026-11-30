@@ -2,7 +2,7 @@
 
 # I used GPT-6 Astra to create a 3D website that pulls apart a Tesla Model X into 334 modeled pieces
 
-<a href="https://x.com/ashebytes/status/2096009146248122416">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-create-a-3d-website-that-pulls-122416/video-009b90c1698d.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-create-a-3d-website-that-pulls-122416/poster-2b8762abacb7.webp" alt="I used GPT-6 Astra to create a 3D website that pulls apart a Tesla Model X into 334 modeled pieces result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I used GPT-6 Astra to create a 3D website that pulls apart a Tesla Model X into 
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [ashe](https://x.com/ashebytes/status/2096009146248122416)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** ashe
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I used GPT-6 Astra to create a 3D website that pulls apart a Tesla Model X into 
 I used GPT-6 Astra to create a 3D website that pulls apart a Tesla Model X into 334 modeled pieces
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/ashebytes/status/2096009146248122416)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-create-a-3d-website-that-pulls-122416/poster-2b8762abacb7.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-create-a-3d-website-that-pulls-122416/video-009b90c1698d.webm)
 

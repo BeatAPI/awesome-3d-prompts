@@ -2,7 +2,7 @@
 
 # gave GPT 6 Astra about 5 hours to create a forest as detailed as possible
 
-<a href="https://x.com/LexnLin/status/2096263046918197609">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gave-gpt-6-astra-about-5-hours-to-create-a-forest-as-197609/video-9866503e740e.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gave-gpt-6-astra-about-5-hours-to-create-a-forest-as-197609/poster-96fac5d3630d.webp" alt="gave GPT 6 Astra about 5 hours to create a forest as detailed as possible result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ gave GPT 6 Astra about 5 hours to create a forest as detailed as possible
 - **Category:** Web 3D
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Leon Lin](https://x.com/LexnLin/status/2096263046918197609)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Leon Lin
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -23,9 +23,9 @@ gave GPT 6 Astra about 5 hours to create a forest as detailed as possible
 (everything three.js plus some custom shaders)
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/LexnLin/status/2096263046918197609)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gave-gpt-6-astra-about-5-hours-to-create-a-forest-as-197609/poster-96fac5d3630d.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gave-gpt-6-astra-about-5-hours-to-create-a-forest-as-197609/video-9866503e740e.webm)
 

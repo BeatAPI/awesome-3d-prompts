@@ -2,7 +2,7 @@
 
 # I created this 3D motion for a website
 
-<a href="https://x.com/DmitryEdit/status/2096918983647650198">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-created-this-3d-motion-for-a-website-650198/video-06ee2762197d.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-created-this-3d-motion-for-a-website-650198/poster-6cf2be8d73a1.webp" alt="I created this 3D motion for a website result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I created this 3D motion for a website
 - **Category:** Product Visualization
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Dmitry🍀 | AI Visuals](https://x.com/DmitryEdit/status/2096918983647650198)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Dmitry🍀 | AI Visuals
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I created this 3D motion for a website
 I created this 3D motion for a website.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/DmitryEdit/status/2096918983647650198)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-created-this-3d-motion-for-a-website-650198/poster-6cf2be8d73a1.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-created-this-3d-motion-for-a-website-650198/video-06ee2762197d.webm)
 

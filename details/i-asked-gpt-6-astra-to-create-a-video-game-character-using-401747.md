@@ -2,7 +2,7 @@
 
 # I asked GPT-6 Astra to create a video game character using computer use, then went to sleep.
 
-<a href="https://x.com/ACRIDDOGGO/status/2096940861376401747">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-create-a-video-game-character-using-401747/image-744561e2efdc.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-create-a-video-game-character-using-401747/image-744561e2efdc.webp" alt="I asked GPT-6 Astra to create a video game character using computer use, then went to sleep. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked GPT-6 Astra to create a video game character using computer use, then we
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Acrid from Risk of Rain 2](https://x.com/ACRIDDOGGO/status/2096940861376401747)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Acrid from Risk of Rain 2
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I asked GPT-6 Astra to create a video game character using computer use, then we
 I asked GPT-6 Astra to create a video game character using computer use, then went to sleep.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/ACRIDDOGGO/status/2096940861376401747)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-create-a-video-game-character-using-401747/image-744561e2efdc.webp)
 
 ## Run it with GPT-6 Astra
 

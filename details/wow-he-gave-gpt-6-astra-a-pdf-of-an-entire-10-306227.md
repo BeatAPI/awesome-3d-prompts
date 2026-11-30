@@ -2,7 +2,7 @@
 
 # wow... He gave GPT-6 Astra a PDF of an entire 10-acre estate…
 
-<a href="https://x.com/agentnative_/status/2097089225510306227">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/wow-he-gave-gpt-6-astra-a-pdf-of-an-entire-10-306227/video-f21dc0005147.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/wow-he-gave-gpt-6-astra-a-pdf-of-an-entire-10-306227/poster-20ee34c736f2.webp" alt="wow... He gave GPT-6 Astra a PDF of an entire 10-acre estate… result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ wow... He gave GPT-6 Astra a PDF of an entire 10-acre estate…
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Agent Native](https://x.com/agentnative_/status/2097089225510306227)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Agent Native
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -23,9 +23,9 @@ He gave GPT-6 Astra a PDF of an entire 10-acre estate…
 It recreated the estate in Blender, then added it as a playable map in the Call of Duty-style game he’d built the day before.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/agentnative_/status/2097089225510306227)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/wow-he-gave-gpt-6-astra-a-pdf-of-an-entire-10-306227/poster-20ee34c736f2.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/wow-he-gave-gpt-6-astra-a-pdf-of-an-entire-10-306227/video-f21dc0005147.webm)
 

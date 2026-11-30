@@ -2,7 +2,7 @@
 
 # I told GPT-6-Astra to model me an A-4 Skyhawk with the Blender MCP.
 
-<a href="https://x.com/ZDi____/status/2097093409546645638">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-told-gpt-6-astra-to-model-me-an-a-4-skyhawk-645638/image-66e7ffba8cb8.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-told-gpt-6-astra-to-model-me-an-a-4-skyhawk-645638/image-66e7ffba8cb8.webp" alt="I told GPT-6-Astra to model me an A-4 Skyhawk with the Blender MCP. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I told GPT-6-Astra to model me an A-4 Skyhawk with the Blender MCP.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [ZD1908](https://x.com/ZDi____/status/2097093409546645638)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** ZD1908
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I told GPT-6-Astra to model me an A-4 Skyhawk with the Blender MCP.
 I told GPT-6-Astra to model me an A-4 Skyhawk with the Blender MCP.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/ZDi____/status/2097093409546645638)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-told-gpt-6-astra-to-model-me-an-a-4-skyhawk-645638/image-66e7ffba8cb8.webp)
 
 ## Run it with GPT-6 Astra
 

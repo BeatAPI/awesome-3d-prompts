@@ -2,7 +2,7 @@
 
 # I gave myself a simple challenge: take an AI-built clay model and turn it into finished footage.
 
-<a href="https://x.com/Nozelcode/status/2097006404582457627">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-myself-a-simple-challenge-take-an-ai-built-clay-model-457627/video-d81faaf26b5c.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-myself-a-simple-challenge-take-an-ai-built-clay-model-457627/poster-dfa99ef33c14.webp" alt="I gave myself a simple challenge: take an AI-built clay model and turn it into finished footage. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I gave myself a simple challenge: take an AI-built clay model and turn it into f
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [roman](https://x.com/Nozelcode/status/2097006404582457627)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** roman
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -23,9 +23,9 @@ I gave myself a simple challenge: take an AI-built clay model and turn it into f
 Astra codes the geometry → Blender → Clay Renderer Plugin → final render on Dreamina.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/Nozelcode/status/2097006404582457627)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-myself-a-simple-challenge-take-an-ai-built-clay-model-457627/poster-dfa99ef33c14.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-myself-a-simple-challenge-take-an-ai-built-clay-model-457627/video-d81faaf26b5c.webm)
 

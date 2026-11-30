@@ -2,7 +2,7 @@
 
 # GPT-6 Astra is absolutely cooking It’s been running for 3 hours on xHigh and has only used 3% of
 
-<a href="https://x.com/SPAC89/status/2095996718126952651">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-absolutely-cooking-it-s-been-running-for-3-952651/image-d268ff6eb3b5.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-absolutely-cooking-it-s-been-running-for-3-952651/image-d268ff6eb3b5.webp" alt="GPT-6 Astra is absolutely cooking It’s been running for 3 hours on xHigh and has only used 3% of result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra is absolutely cooking It’s been running for 3 hours on xHigh and h
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Iam_](https://x.com/SPAC89/status/2095996718126952651)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Iam_
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 Astra is absolutely cooking It’s been running for 3 hours on xHigh and h
 GPT-6 Astra is absolutely cooking It’s been running for 3 hours on xHigh and has only used 3% of my weekly quota, I asked it to build the Roman Colosseum in Blender and so far it’s doing an amazing job, If usage keeps scaling like this, I could theoretically keep Astra running for almost 100 hours.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/SPAC89/status/2095996718126952651)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-absolutely-cooking-it-s-been-running-for-3-952651/image-d268ff6eb3b5.webp)
 
 ## Run it with GPT-6 Astra
 

@@ -2,7 +2,7 @@
 
 # What is this sorcery, for real?
 
-<a href="https://x.com/pixlosopher/status/2096446843420811764">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/what-is-this-sorcery-for-real-811764/video-d08c02d7143d.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/what-is-this-sorcery-for-real-811764/poster-41b08d8cf4a8.webp" alt="What is this sorcery, for real? result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ What is this sorcery, for real?
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Pixlosopher 🔺🔸🔳](https://x.com/pixlosopher/status/2096446843420811764)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Pixlosopher 🔺🔸🔳
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -23,9 +23,9 @@ I made GPT-6 Astra create a script to "reinterpret" one of my own pieces that I'
 Is this game over, or just AGI in the sense of Artistic General Intelligence?
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/pixlosopher/status/2096446843420811764)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/what-is-this-sorcery-for-real-811764/poster-41b08d8cf4a8.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/what-is-this-sorcery-for-real-811764/video-d08c02d7143d.webm)
 

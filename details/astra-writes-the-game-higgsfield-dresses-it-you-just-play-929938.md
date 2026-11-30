@@ -2,7 +2,7 @@
 
 # ASTRA WRITES THE GAME. HIGGSFIELD DRESSES IT. YOU JUST PLAY.
 
-<a href="https://x.com/rimtoln/status/2096937327645929938">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/astra-writes-the-game-higgsfield-dresses-it-you-just-play-929938/video-11e998a566a9.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/astra-writes-the-game-higgsfield-dresses-it-you-just-play-929938/poster-6330a30bfe7b.webp" alt="ASTRA WRITES THE GAME. HIGGSFIELD DRESSES IT. YOU JUST PLAY. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ ASTRA WRITES THE GAME. HIGGSFIELD DRESSES IT. YOU JUST PLAY.
 - **Category:** Game Engines
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [cryptopsihoz](https://x.com/rimtoln/status/2096937327645929938)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** cryptopsihoz
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ ASTRA WRITES THE GAME. HIGGSFIELD DRESSES IT. YOU JUST PLAY.
 higgsfield x gpt-6 astra turns one prompt into a 3d game
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/rimtoln/status/2096937327645929938)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/astra-writes-the-game-higgsfield-dresses-it-you-just-play-929938/poster-6330a30bfe7b.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/astra-writes-the-game-higgsfield-dresses-it-you-just-play-929938/video-11e998a566a9.webm)
 

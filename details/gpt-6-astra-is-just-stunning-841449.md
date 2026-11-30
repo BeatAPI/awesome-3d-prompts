@@ -2,7 +2,7 @@
 
 # gpt-6 astra is just… stunning!
 
-<a href="https://x.com/whosamberella/status/2096096998092841449">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-just-stunning-841449/video-22738e282604.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-just-stunning-841449/poster-9d864726d4d1.webp" alt="gpt-6 astra is just… stunning! result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ gpt-6 astra is just… stunning!
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [amber shen](https://x.com/whosamberella/status/2096096998092841449)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** amber shen
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -23,9 +23,9 @@ i gave astra one webpage and one prompt.
 it recreated the garden in blender and made this stunning 60-second, continuous 3D walkthrough.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/whosamberella/status/2096096998092841449)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-just-stunning-841449/poster-9d864726d4d1.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-just-stunning-841449/video-22738e282604.webm)
 

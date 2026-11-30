@@ -2,7 +2,7 @@
 
 # GPT-6 AstraでBlender 3D制作をおためし中
 
-<a href="https://x.com/npaka123/status/2096367013652476131">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-blender-3d-476131/image-ed4312bfc651.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-blender-3d-476131/image-ed4312bfc651.webp" alt="GPT-6 AstraでBlender 3D制作をおためし中 result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 AstraでBlender 3D制作をおためし中
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [布留川英一 / Hidekazu Furukawa](https://x.com/npaka123/status/2096367013652476131)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** 布留川英一 / Hidekazu Furukawa
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 AstraでBlender 3D制作をおためし中
 添付画像を参照し、Blender CLI と Blender MCP を使って、画像のシーンを可能な限り忠実に再現してください。
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/npaka123/status/2096367013652476131)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-blender-3d-476131/image-ed4312bfc651.webp)
 
 ## Run it with GPT-6 Astra
 

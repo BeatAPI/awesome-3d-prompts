@@ -2,7 +2,7 @@
 
 # Asked GPT-6 Astra to build The City Above in Three.js.
 
-<a href="https://x.com/pankajkumar_dev/status/2096795601828536826">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-build-the-city-above-in-three-js-536826/video-777ffe454c38.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-build-the-city-above-in-three-js-536826/poster-d3efcacb8d84.webp" alt="Asked GPT-6 Astra to build The City Above in Three.js. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ Asked GPT-6 Astra to build The City Above in Three.js.
 - **Category:** Game Engines
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Pankaj Kumar](https://x.com/pankajkumar_dev/status/2096795601828536826)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Pankaj Kumar
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ Asked GPT-6 Astra to build The City Above in Three.js.
 Asked GPT-6 Astra to build The City Above in Three.js.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/pankajkumar_dev/status/2096795601828536826)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-build-the-city-above-in-three-js-536826/poster-d3efcacb8d84.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-build-the-city-above-in-three-js-536826/video-777ffe454c38.webm)
 

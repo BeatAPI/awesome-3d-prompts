@@ -2,7 +2,7 @@
 
 # 20 m². Bed, desk, sofa, kitchen.
 
-<a href="https://x.com/groovestreetgen/status/2096377743701409988">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/20-m-bed-desk-sofa-kitchen-409988/video-748fe6a83741.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/20-m-bed-desk-sofa-kitchen-409988/poster-327f41c77cab.webp" alt="20 m². Bed, desk, sofa, kitchen. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Generator](https://x.com/groovestreetgen/status/2096377743701409988)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Generator
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@
 I asked Astra to turn an empty room into a furnished 3D concept—and keep every object editable.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/groovestreetgen/status/2096377743701409988)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/20-m-bed-desk-sofa-kitchen-409988/poster-327f41c77cab.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/20-m-bed-desk-sofa-kitchen-409988/video-748fe6a83741.webm)
 

@@ -2,7 +2,7 @@
 
 # GPT-6 Astra generated this Blender scene with the alien from Hail Mary - Rocky in one prompt!
 
-<a href="https://x.com/ykondrashyn/status/2096152050815881355">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-generated-this-blender-scene-with-the-alien-from-hail-881355/video-69b059d3f1e8.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-generated-this-blender-scene-with-the-alien-from-hail-881355/poster-ddfa2d2460bd.webp" alt="GPT-6 Astra generated this Blender scene with the alien from Hail Mary - Rocky in one prompt! result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra generated this Blender scene with the alien from Hail Mary - Rocky i
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Yevhen Kondrashyn](https://x.com/ykondrashyn/status/2096152050815881355)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Yevhen Kondrashyn
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 Astra generated this Blender scene with the alien from Hail Mary - Rocky i
 GPT-6 Astra generated this Blender scene with the alien from Hail Mary - Rocky in one prompt!
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/ykondrashyn/status/2096152050815881355)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-generated-this-blender-scene-with-the-alien-from-hail-881355/poster-ddfa2d2460bd.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-generated-this-blender-scene-with-the-alien-from-hail-881355/video-69b059d3f1e8.webm)
 

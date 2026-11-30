@@ -2,7 +2,7 @@
 
 # everyone is using GPT-6 Astra to make games... i had it build me a robot prototyper
 
-<a href="https://x.com/DeRonin_/status/2096567918859354155">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/everyone-is-using-gpt-6-astra-to-make-games-i-had-it-354155/video-83276eb68915.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/everyone-is-using-gpt-6-astra-to-make-games-i-had-it-354155/poster-89bd3b9075e3.webp" alt="everyone is using GPT-6 Astra to make games... i had it build me a robot prototyper result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ everyone is using GPT-6 Astra to make games... i had it build me a robot prototy
 - **Category:** CAD & 3D Printing
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Ronin](https://x.com/DeRonin_/status/2096567918859354155)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Ronin
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ everyone is using GPT-6 Astra to make games... i had it build me a robot prototy
 prototype me a full Microduck
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/DeRonin_/status/2096567918859354155)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/everyone-is-using-gpt-6-astra-to-make-games-i-had-it-354155/poster-89bd3b9075e3.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/everyone-is-using-gpt-6-astra-to-make-games-i-had-it-354155/video-83276eb68915.webm)
 

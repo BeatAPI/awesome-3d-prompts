@@ -2,7 +2,7 @@
 
 # Chat GPT-6 Astra built a full game in just 8 hours!
 
-<a href="https://x.com/monkincome/status/2097018257421025703">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/chat-gpt-6-astra-built-a-full-game-in-just-8-hours-025703/video-3c0016f4b69e.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/chat-gpt-6-astra-built-a-full-game-in-just-8-hours-025703/poster-9ef1da710c03.webp" alt="Chat GPT-6 Astra built a full game in just 8 hours! result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ Chat GPT-6 Astra built a full game in just 8 hours!
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [monki](https://x.com/monkincome/status/2097018257421025703)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** monki
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ Chat GPT-6 Astra built a full game in just 8 hours!
 One prompt → a fully playable dystopian world with quests, exploration, and working mechanics 😳
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/monkincome/status/2097018257421025703)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/chat-gpt-6-astra-built-a-full-game-in-just-8-hours-025703/poster-9ef1da710c03.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/chat-gpt-6-astra-built-a-full-game-in-just-8-hours-025703/video-3c0016f4b69e.webm)
 

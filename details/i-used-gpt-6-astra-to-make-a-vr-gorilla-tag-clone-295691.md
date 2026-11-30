@@ -2,7 +2,7 @@
 
 # I used GPT-6 Astra to make a VR Gorilla Tag clone but with graphics that don't suck absolute ass
 
-<a href="https://x.com/undrstanding_ai/status/2096345392753295691">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-make-a-vr-gorilla-tag-clone-295691/video-63e34e27082d.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-make-a-vr-gorilla-tag-clone-295691/poster-b9fa91ad9560.webp" alt="I used GPT-6 Astra to make a VR Gorilla Tag clone but with graphics that don't suck absolute ass result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I used GPT-6 Astra to make a VR Gorilla Tag clone but with graphics that don't s
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [French blob](https://x.com/undrstanding_ai/status/2096345392753295691)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** French blob
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I used GPT-6 Astra to make a VR Gorilla Tag clone but with graphics that don't s
 I used GPT-6 Astra to make a VR Gorilla Tag clone but with graphics that don't suck absolute ass unlike the original game.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/undrstanding_ai/status/2096345392753295691)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-make-a-vr-gorilla-tag-clone-295691/poster-b9fa91ad9560.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-make-a-vr-gorilla-tag-clone-295691/video-63e34e27082d.webm)
 

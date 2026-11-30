@@ -2,7 +2,7 @@
 
 # GPT-6 Astra に RhinoMCP を直接触らせて、「カレッジリング作って」だけでお願いしてみました。
 
-<a href="https://x.com/Rakhsh_Tech/status/2096555433091899425">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-rhinomcp-899425/image-9579e577dd45.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-rhinomcp-899425/image-9579e577dd45.webp" alt="GPT-6 Astra に RhinoMCP を直接触らせて、「カレッジリング作って」だけでお願いしてみました。 result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra に RhinoMCP を直接触らせて、「カレッジリング作っ�
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [ラクシュ/Tech_AI&3D](https://x.com/Rakhsh_Tech/status/2096555433091899425)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** ラクシュ/Tech_AI&3D
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 Astra に RhinoMCP を直接触らせて、「カレッジリング作っ�
 GPT-6 Astra に RhinoMCP を直接触らせて、「カレッジリング作って」だけでお願いしてみました。
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/Rakhsh_Tech/status/2096555433091899425)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-rhinomcp-899425/image-9579e577dd45.webp)
 
 ## Run it with GPT-6 Astra
 

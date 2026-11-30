@@ -2,7 +2,7 @@
 
 # 小时候玩炸弹人，总把自己炸死。
 
-<a href="https://x.com/ModengSir/status/2097227942501954009">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/astra-3d-case-954009/video-460f69f5c89d.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/astra-3d-case-954009/poster-5fa8b75f378b.webp" alt="小时候玩炸弹人，总把自己炸死。 result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Modengsir AI](https://x.com/ModengSir/status/2097227942501954009)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Modengsir AI
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -23,9 +23,9 @@
 AI 制作原创霓虹 3D 小游戏《Neon Blast 方块爆破》
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/ModengSir/status/2097227942501954009)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/astra-3d-case-954009/poster-5fa8b75f378b.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/astra-3d-case-954009/video-460f69f5c89d.webm)
 

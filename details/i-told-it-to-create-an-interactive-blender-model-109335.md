@@ -2,7 +2,7 @@
 
 # I told it to create an interactive blender model
 
-<a href="https://x.com/jkomyno/status/2096052374666109335">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-told-it-to-create-an-interactive-blender-model-109335/video-2ce8465ce9a1.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-told-it-to-create-an-interactive-blender-model-109335/poster-79eb955373e4.webp" alt="I told it to create an interactive blender model result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I told it to create an interactive blender model
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Alberto Schiabel](https://x.com/jkomyno/status/2096052374666109335)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Alberto Schiabel
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I told it to create an interactive blender model
 I told it to create an interactive blender model.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/jkomyno/status/2096052374666109335)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-told-it-to-create-an-interactive-blender-model-109335/poster-79eb955373e4.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-told-it-to-create-an-interactive-blender-model-109335/video-2ce8465ce9a1.webm)
 

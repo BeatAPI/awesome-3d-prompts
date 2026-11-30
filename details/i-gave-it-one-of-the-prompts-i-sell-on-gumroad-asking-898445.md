@@ -2,7 +2,7 @@
 
 # I gave it one of the prompts I sell on Gumroad, asking it to create a complete browser-based fli
 
-<a href="https://x.com/givros/status/2096149823216898445">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-it-one-of-the-prompts-i-sell-on-gumroad-asking-898445/video-6d88cf7b7042.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-it-one-of-the-prompts-i-sell-on-gumroad-asking-898445/poster-7eab82b51d95.webp" alt="I gave it one of the prompts I sell on Gumroad, asking it to create a complete browser-based fli result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I gave it one of the prompts I sell on Gumroad, asking it to create a complete b
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Givros](https://x.com/givros/status/2096149823216898445)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Givros
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I gave it one of the prompts I sell on Gumroad, asking it to create a complete b
 I gave it one of the prompts I sell on Gumroad, asking it to create a complete browser-based flight game.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/givros/status/2096149823216898445)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-it-one-of-the-prompts-i-sell-on-gumroad-asking-898445/poster-7eab82b51d95.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-it-one-of-the-prompts-i-sell-on-gumroad-asking-898445/video-6d88cf7b7042.webm)
 

@@ -2,7 +2,7 @@
 
 # GPT-6 Astra built a playable 3D game from one prompt.
 
-<a href="https://x.com/naveedullah600/status/2095809708712198478">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-built-a-playable-3d-game-from-one-prompt-198478/video-1f34c75da5eb.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-built-a-playable-3d-game-from-one-prompt-198478/poster-27f9d325d9bf.webp" alt="GPT-6 Astra built a playable 3D game from one prompt. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra built a playable 3D game from one prompt.
 - **Category:** Web 3D
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [NaveedUllah](https://x.com/naveedullah600/status/2095809708712198478)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** NaveedUllah
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 Astra built a playable 3D game from one prompt.
 GPT-6 Astra built a playable 3D game from one prompt.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/naveedullah600/status/2095809708712198478)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-built-a-playable-3d-game-from-one-prompt-198478/poster-27f9d325d9bf.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-built-a-playable-3d-game-from-one-prompt-198478/video-1f34c75da5eb.webm)
 

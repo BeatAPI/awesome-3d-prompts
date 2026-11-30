@@ -2,7 +2,7 @@
 
 # GPT-6 Astra 配合 threejs 确实有点东西！
 
-<a href="https://x.com/eternityspring/status/2096257565827232235">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-threejs-232235/video-bd599785dc39.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-threejs-232235/poster-a7d6c1446e8b.webp" alt="GPT-6 Astra 配合 threejs 确实有点东西！ result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra 配合 threejs 确实有点东西！
 - **Category:** Web 3D
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [烁皓](https://x.com/eternityspring/status/2096257565827232235)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** 烁皓
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 Astra 配合 threejs 确实有点东西！
 随便找了个场景图的提示词，让他给我生成3D模型
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/eternityspring/status/2096257565827232235)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-threejs-232235/poster-a7d6c1446e8b.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-threejs-232235/video-bd599785dc39.webm)
 

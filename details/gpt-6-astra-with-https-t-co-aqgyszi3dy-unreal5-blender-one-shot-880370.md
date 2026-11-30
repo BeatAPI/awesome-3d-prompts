@@ -2,7 +2,7 @@
 
 # GPT-6 Astra with https://t.co/AqgYSZI3dY + Unreal5 + Blender, One Shot a Playable 8 Ball Pool in
 
-<a href="https://x.com/jackzhj/status/2097216210433880370">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-with-https-t-co-aqgyszi3dy-unreal5-blender-one-shot-880370/video-379d69c1d7f3.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-with-https-t-co-aqgyszi3dy-unreal5-blender-one-shot-880370/poster-2fbce8e916c9.webp" alt="GPT-6 Astra with https://t.co/AqgYSZI3dY + Unreal5 + Blender, One Shot a Playable 8 Ball Pool in result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra with https://t.co/AqgYSZI3dY + Unreal5 + Blender, One Shot a Playabl
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [JackZ｜杰克周](https://x.com/jackzhj/status/2097216210433880370)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** JackZ｜杰克周
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 Astra with https://t.co/AqgYSZI3dY + Unreal5 + Blender, One Shot a Playabl
 GPT-6 Astra with https://t.co/AqgYSZI3dY + Unreal5 + Blender, One Shot a Playable 8 Ball Pool in my TPS BR Shooter game, From idea to Playable, 1 prompt, 2 Hours, 40M Token, indie game development has never been so productive!
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/jackzhj/status/2097216210433880370)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-with-https-t-co-aqgyszi3dy-unreal5-blender-one-shot-880370/poster-2fbce8e916c9.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-with-https-t-co-aqgyszi3dy-unreal5-blender-one-shot-880370/video-379d69c1d7f3.webm)
 

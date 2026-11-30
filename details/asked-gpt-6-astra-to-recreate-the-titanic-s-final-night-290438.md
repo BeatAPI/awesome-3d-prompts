@@ -2,7 +2,7 @@
 
 # Asked GPT-6 Astra to recreate the Titanic’s final night
 
-<a href="https://x.com/choblin29/status/2096490252865290438">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-recreate-the-titanic-s-final-night-290438/video-d4475127aac0.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-recreate-the-titanic-s-final-night-290438/poster-001a573ff035.webp" alt="Asked GPT-6 Astra to recreate the Titanic’s final night result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ Asked GPT-6 Astra to recreate the Titanic’s final night
 - **Category:** Product Visualization
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Choblin](https://x.com/choblin29/status/2096490252865290438)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Choblin
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -23,9 +23,9 @@ Asked GPT-6 Astra to recreate the Titanic’s final night
 It gave me exact rebuilt in breathtaking 3D in a single prompt.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/choblin29/status/2096490252865290438)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-recreate-the-titanic-s-final-night-290438/poster-001a573ff035.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-recreate-the-titanic-s-final-night-290438/video-d4475127aac0.webm)
 

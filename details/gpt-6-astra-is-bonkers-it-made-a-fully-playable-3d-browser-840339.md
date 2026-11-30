@@ -2,7 +2,7 @@
 
 # GPT-6 Astra is bonkers. It made a fully playable 3D browser game with NPCs and quests.
 
-<a href="https://x.com/timourxyz/status/2096379521926840339">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-bonkers-it-made-a-fully-playable-3d-browser-840339/video-4ee88df16321.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-bonkers-it-made-a-fully-playable-3d-browser-840339/poster-8caffc6a68cf.webp" alt="GPT-6 Astra is bonkers. It made a fully playable 3D browser game with NPCs and quests. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra is bonkers. It made a fully playable 3D browser game with NPCs and q
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [timour kosters](https://x.com/timourxyz/status/2096379521926840339)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** timour kosters
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -23,9 +23,9 @@ I asked it to be loosely inspired by @JoinEdgeCity, and it made each island rela
 game is live: https://t.co/mi4ITdCPvY
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/timourxyz/status/2096379521926840339)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-bonkers-it-made-a-fully-playable-3d-browser-840339/poster-8caffc6a68cf.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-bonkers-it-made-a-fully-playable-3d-browser-840339/video-4ee88df16321.webm)
 

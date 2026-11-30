@@ -2,7 +2,7 @@
 
 # Using Gpt 6 Astra model
 
-<a href="https://x.com/SBnft25/status/2096494350943609269">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/using-gpt-6-astra-model-609269/video-ba9bcc4a5233.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/using-gpt-6-astra-model-609269/poster-aa1f989cccf5.webp" alt="Using Gpt 6 Astra model result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ Using Gpt 6 Astra model
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [SB nft](https://x.com/SBnft25/status/2096494350943609269)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** SB nft
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -24,9 +24,9 @@ Make a 3d model of the given image in blender
 Are 3d artist cooked after this??
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/SBnft25/status/2096494350943609269)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/using-gpt-6-astra-model-609269/poster-aa1f989cccf5.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/using-gpt-6-astra-model-609269/video-ba9bcc4a5233.webm)
 

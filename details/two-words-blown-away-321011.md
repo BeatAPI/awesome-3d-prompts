@@ -2,7 +2,7 @@
 
 # Two words: Blown. Away.
 
-<a href="https://x.com/AestherML/status/2097028209271321011">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/two-words-blown-away-321011/video-8ec2fe937531.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/two-words-blown-away-321011/poster-a3ce23ce5727.webp" alt="Two words: Blown. Away. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ Two words: Blown. Away.
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Aesther](https://x.com/AestherML/status/2097028209271321011)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Aesther
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ Two words: Blown. Away.
 I asked GPT-6 Astra to generate a 3D model of the American M1A1, Hellcat TD, Bradley, and the fantasy Apocalypse Tank from Red Alert 3.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/AestherML/status/2097028209271321011)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/two-words-blown-away-321011/poster-a3ce23ce5727.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/two-words-blown-away-321011/video-8ec2fe937531.webm)
 

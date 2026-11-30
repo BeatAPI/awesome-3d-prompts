@@ -2,7 +2,7 @@
 
 # i gave GPT-6 Astra Ultra and GPT-5.6 Sol Ultra the exact same prompt to build a native macOS game
 
-<a href="https://x.com/arthurdisper/status/2096019292433404400">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-gpt-6-astra-ultra-and-gpt-5-6-sol-ultra-404400/video-2a9e85d8a75f.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-gpt-6-astra-ultra-and-gpt-5-6-sol-ultra-404400/poster-d1490ca0d8b6.webp" alt="i gave GPT-6 Astra Ultra and GPT-5.6 Sol Ultra the exact same prompt to build a native macOS game result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ i gave GPT-6 Astra Ultra and GPT-5.6 Sol Ultra the exact same prompt to build a 
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Disperatti](https://x.com/arthurdisper/status/2096019292433404400)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Disperatti
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ i gave GPT-6 Astra Ultra and GPT-5.6 Sol Ultra the exact same prompt to build a 
 i gave GPT-6 Astra Ultra and GPT-5.6 Sol Ultra the exact same prompt to build a native macOS game
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/arthurdisper/status/2096019292433404400)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-gpt-6-astra-ultra-and-gpt-5-6-sol-ultra-404400/poster-d1490ca0d8b6.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-gpt-6-astra-ultra-and-gpt-5-6-sol-ultra-404400/video-2a9e85d8a75f.webm)
 

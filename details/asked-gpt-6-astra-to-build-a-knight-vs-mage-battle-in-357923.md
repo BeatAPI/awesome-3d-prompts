@@ -2,7 +2,7 @@
 
 # asked GPT 6 Astra to build a knight vs mage battle in threejs
 
-<a href="https://x.com/LexnLin/status/2096799556478357923">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-build-a-knight-vs-mage-battle-in-357923/video-6947046d9f83.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-build-a-knight-vs-mage-battle-in-357923/poster-37f3184deae6.webp" alt="asked GPT 6 Astra to build a knight vs mage battle in threejs result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ asked GPT 6 Astra to build a knight vs mage battle in threejs
 - **Category:** Web 3D
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Leon Lin](https://x.com/LexnLin/status/2096799556478357923)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Leon Lin
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ asked GPT 6 Astra to build a knight vs mage battle in threejs
 asked GPT 6 Astra to build a knight vs mage battle in threejs
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/LexnLin/status/2096799556478357923)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-build-a-knight-vs-mage-battle-in-357923/poster-37f3184deae6.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-build-a-knight-vs-mage-battle-in-357923/video-6947046d9f83.webm)
 

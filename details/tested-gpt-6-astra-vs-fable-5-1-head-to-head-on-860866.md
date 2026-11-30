@@ -2,7 +2,7 @@
 
 # Tested GPT 6 Astra vs Fable 5.1 head to head on the exact same Ramayana-inspired @threejs one sh
 
-<a href="https://x.com/BuildFastWithAI/status/2096612209912860866">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/tested-gpt-6-astra-vs-fable-5-1-head-to-head-on-860866/video-e597e4bc1748.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/tested-gpt-6-astra-vs-fable-5-1-head-to-head-on-860866/poster-664aaf6b2d5d.webp" alt="Tested GPT 6 Astra vs Fable 5.1 head to head on the exact same Ramayana-inspired @threejs one sh result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ Tested GPT 6 Astra vs Fable 5.1 head to head on the exact same Ramayana-inspired
 - **Category:** Web 3D
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Build Fast with AI](https://x.com/BuildFastWithAI/status/2096612209912860866)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Build Fast with AI
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ Tested GPT 6 Astra vs Fable 5.1 head to head on the exact same Ramayana-inspired
 Tested GPT 6 Astra vs Fable 5.1 head to head on the exact same Ramayana-inspired @threejs one shot prompt.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/BuildFastWithAI/status/2096612209912860866)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/tested-gpt-6-astra-vs-fable-5-1-head-to-head-on-860866/poster-664aaf6b2d5d.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/tested-gpt-6-astra-vs-fable-5-1-head-to-head-on-860866/video-e597e4bc1748.webm)
 

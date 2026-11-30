@@ -4,7 +4,7 @@
 
 #### 1. [一张图，直接变成一个能“逛”的 3D 世界](../details/3d-551649.md)
 
-<a href="https://x.com/Adam38363368936/status/2096787471107551649">
+<a href="../details/3d-551649.md">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/3d-551649/image-657458bc471a.webp" alt="一张图，直接变成一个能“逛”的 3D 世界 result preview" width="700" />
 </a>
 
@@ -21,13 +21,13 @@
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Source-stated
 
-**Source:** [Adam也叫吉米](https://x.com/Adam38363368936/status/2096787471107551649) · [Original post and result](https://x.com/Adam38363368936/status/2096787471107551649) · [Full evidence and rights notes](../details/3d-551649.md)
+**Source:** Adam也叫吉米 · [Full evidence and rights notes](../details/3d-551649.md)
 
 ---
 
 #### 2. [💥 A few chats with GPT-6 Astra turned into an interactive 3D Chinese courtyard!](../details/a-few-chats-with-gpt-6-astra-turned-into-an-interactive-3d-857181.md)
 
-<a href="https://x.com/MrLarus/status/2096971051334857181">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/a-few-chats-with-gpt-6-astra-turned-into-an-interactive-3d-857181/video-59479f233d0b.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/a-few-chats-with-gpt-6-astra-turned-into-an-interactive-3d-857181/poster-2ba2af73f300.webp" alt="💥 A few chats with GPT-6 Astra turned into an interactive 3D Chinese courtyard! result preview" width="700" />
 </a>
 
@@ -50,13 +50,13 @@ Create an original interface that leaves the scene unobstructed. Build in stages
 
 **Model:** GPT-6 Astra · **Engine:** Blender + Three.js · **Prompt fidelity:** Verbatim
 
-**Source:** [Larus Canus](https://x.com/MrLarus/status/2096971051334857181) · [Original post and result](https://x.com/MrLarus/status/2096971051334857181) · [Full evidence and rights notes](../details/a-few-chats-with-gpt-6-astra-turned-into-an-interactive-3d-857181.md)
+**Source:** Larus Canus · [Full evidence and rights notes](../details/a-few-chats-with-gpt-6-astra-turned-into-an-interactive-3d-857181.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/a-few-chats-with-gpt-6-astra-turned-into-an-interactive-3d-857181/video-59479f233d0b.webm)
 
 ---
 
 #### 3. [AGI怕是真的要来了！！](../details/agi-770671.md)
 
-<a href="https://x.com/rionaifantasy/status/2096163579925770671">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/agi-770671/video-b824d2a82541.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/agi-770671/poster-b43394fa1d17.webp" alt="AGI怕是真的要来了！！ result preview" width="700" />
 </a>
 
@@ -73,13 +73,13 @@ AGI怕是真的要来了！！
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Creator-stated
 
-**Source:** [Rion Wu](https://x.com/rionaifantasy/status/2096163579925770671) · [Original post and result](https://x.com/rionaifantasy/status/2096163579925770671) · [Full evidence and rights notes](../details/agi-770671.md)
+**Source:** Rion Wu · [Full evidence and rights notes](../details/agi-770671.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/agi-770671/video-b824d2a82541.webm)
 
 ---
 
 #### 4. [asked GPT 6 Astra to build a knight vs mage battle in threejs](../details/asked-gpt-6-astra-to-build-a-knight-vs-mage-battle-in-357923.md)
 
-<a href="https://x.com/LexnLin/status/2096799556478357923">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-build-a-knight-vs-mage-battle-in-357923/video-6947046d9f83.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-build-a-knight-vs-mage-battle-in-357923/poster-37f3184deae6.webp" alt="asked GPT 6 Astra to build a knight vs mage battle in threejs result preview" width="700" />
 </a>
 
@@ -96,13 +96,13 @@ asked GPT 6 Astra to build a knight vs mage battle in threejs
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Source-stated
 
-**Source:** [Leon Lin](https://x.com/LexnLin/status/2096799556478357923) · [Original post and result](https://x.com/LexnLin/status/2096799556478357923) · [Full evidence and rights notes](../details/asked-gpt-6-astra-to-build-a-knight-vs-mage-battle-in-357923.md)
+**Source:** Leon Lin · [Full evidence and rights notes](../details/asked-gpt-6-astra-to-build-a-knight-vs-mage-battle-in-357923.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-build-a-knight-vs-mage-battle-in-357923/video-6947046d9f83.webm)
 
 ---
 
 #### 5. [ı asked GPT-6 Astra to make valorant](../details/asked-gpt-6-astra-to-make-valorant-069548.md)
 
-<a href="https://x.com/valohabercisi/status/2096550643599069548">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-make-valorant-069548/video-701f79da4797.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-make-valorant-069548/poster-9e859d71f3d7.webp" alt="ı asked GPT-6 Astra to make valorant result preview" width="700" />
 </a>
 
@@ -119,13 +119,13 @@ hey gpt-6 astra, make me VALORANT in three.js, make no mistakes. as a map use va
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Verbatim
 
-**Source:** [valohabercisi](https://x.com/valohabercisi/status/2096550643599069548) · [Original post and result](https://x.com/valohabercisi/status/2096550643599069548) · [Full evidence and rights notes](../details/asked-gpt-6-astra-to-make-valorant-069548.md)
+**Source:** valohabercisi · [Full evidence and rights notes](../details/asked-gpt-6-astra-to-make-valorant-069548.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-make-valorant-069548/video-701f79da4797.webm)
 
 ---
 
 #### 6. [Build a finished, polished kart racer in Roblox Studio via Roblox MCP. Create cohesive, detailed](../details/build-a-finished-polished-kart-racer-in-roblox-studio-via-roblox-mcp-331665.md)
 
-<a href="https://x.com/givros/status/2096219700879331665">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/build-a-finished-polished-kart-racer-in-roblox-studio-via-roblox-mcp-331665/video-46c58fdbf0b7.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/build-a-finished-polished-kart-racer-in-roblox-studio-via-roblox-mcp-331665/poster-d1c280380f15.webp" alt="Build a finished, polished kart racer in Roblox Studio via Roblox MCP. Create cohesive, detailed result preview" width="700" />
 </a>
 
@@ -142,13 +142,13 @@ Build a finished, polished kart racer in Roblox Studio via Roblox MCP. Create co
 
 **Model:** GPT-6 Astra · **Engine:** Blender + Three.js · **Prompt fidelity:** Verbatim
 
-**Source:** [Givros](https://x.com/givros/status/2096219700879331665) · [Original post and result](https://x.com/givros/status/2096219700879331665) · [Full evidence and rights notes](../details/build-a-finished-polished-kart-racer-in-roblox-studio-via-roblox-mcp-331665.md)
+**Source:** Givros · [Full evidence and rights notes](../details/build-a-finished-polished-kart-racer-in-roblox-studio-via-roblox-mcp-331665.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/build-a-finished-polished-kart-racer-in-roblox-studio-via-roblox-mcp-331665/video-46c58fdbf0b7.webm)
 
 ---
 
 #### 7. [build me a working 3D scene](../details/build-me-a-working-3d-scene-220129.md)
 
-<a href="https://x.com/Kinzf2121/status/2097009469016220129">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/build-me-a-working-3d-scene-220129/video-2527e8fe8f0b.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/build-me-a-working-3d-scene-220129/poster-37fe1c7aaa73.webp" alt="build me a working 3D scene result preview" width="700" />
 </a>
 
@@ -165,13 +165,13 @@ build me a working 3D scene
 
 **Model:** GPT-6 Astra · **Engine:** Blender · **Prompt fidelity:** Creator-stated
 
-**Source:** [Danylo Fedorenko](https://x.com/Kinzf2121/status/2097009469016220129) · [Original post and result](https://x.com/Kinzf2121/status/2097009469016220129) · [Full evidence and rights notes](../details/build-me-a-working-3d-scene-220129.md)
+**Source:** Danylo Fedorenko · [Full evidence and rights notes](../details/build-me-a-working-3d-scene-220129.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/build-me-a-working-3d-scene-220129/video-2527e8fe8f0b.webm)
 
 ---
 
 #### 8. [Can’t believe GPT-6 Astra made this game in 10 minutes with just one prompt.](../details/can-t-believe-gpt-6-astra-made-this-game-in-10-minutes-483230.md)
 
-<a href="https://x.com/MargiShah_18/status/2096757175389483230">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/can-t-believe-gpt-6-astra-made-this-game-in-10-minutes-483230/video-16c2c229d3dc.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/can-t-believe-gpt-6-astra-made-this-game-in-10-minutes-483230/poster-e618c35140b5.webp" alt="Can’t believe GPT-6 Astra made this game in 10 minutes with just one prompt. result preview" width="700" />
 </a>
 
@@ -188,13 +188,13 @@ Can’t believe GPT-6 Astra made this game in 10 minutes with just one prompt.
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Source-stated
 
-**Source:** [Margi Shah](https://x.com/MargiShah_18/status/2096757175389483230) · [Original post and result](https://x.com/MargiShah_18/status/2096757175389483230) · [Full evidence and rights notes](../details/can-t-believe-gpt-6-astra-made-this-game-in-10-minutes-483230.md)
+**Source:** Margi Shah · [Full evidence and rights notes](../details/can-t-believe-gpt-6-astra-made-this-game-in-10-minutes-483230.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/can-t-believe-gpt-6-astra-made-this-game-in-10-minutes-483230/video-16c2c229d3dc.webm)
 
 ---
 
 #### 9. [遊んでる時間がなくて、想定しないCodexリセットが活用できないのが悔しくて、GPT-6 Astra（Medium）の検証で以下のプロンプトを実行してみた。うーん、ソツがない。](../details/codex-gpt-6-astra-medium-383502.md)
 
-<a href="https://x.com/TaroKichijo/status/2097167383576383502">
+<a href="../details/codex-gpt-6-astra-medium-383502.md">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/codex-gpt-6-astra-medium-383502/image-a607396c2d9a.webp" alt="遊んでる時間がなくて、想定しないCodexリセットが活用できないのが悔しくて、GPT-6 Astra（Medium）の検証で以下のプロンプトを実行してみた。うーん、ソツがない。 result preview" width="700" />
 </a>
 
@@ -211,13 +211,13 @@ Can’t believe GPT-6 Astra made this game in 10 minutes with just one prompt.
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Creator-stated
 
-**Source:** [Kichitaro (Kichi Shotaro)](https://x.com/TaroKichijo/status/2097167383576383502) · [Original post and result](https://x.com/TaroKichijo/status/2097167383576383502) · [Full evidence and rights notes](../details/codex-gpt-6-astra-medium-383502.md)
+**Source:** Kichitaro (Kichi Shotaro) · [Full evidence and rights notes](../details/codex-gpt-6-astra-medium-383502.md)
 
 ---
 
 #### 10. [Create a single-file HTML simulation of abiogenesis and evolution — life emerging from a primord](../details/create-a-single-file-html-simulation-of-abiogenesis-and-evolution-life-emerging-515874.md)
 
-<a href="https://x.com/yume_arasaki/status/2096040448477515874">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/create-a-single-file-html-simulation-of-abiogenesis-and-evolution-life-emerging-515874/video-0c32d9bd573b.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/create-a-single-file-html-simulation-of-abiogenesis-and-evolution-life-emerging-515874/poster-7167219dd34e.webp" alt="Create a single-file HTML simulation of abiogenesis and evolution — life emerging from a primord result preview" width="700" />
 </a>
 
@@ -244,13 +244,13 @@ Single HTML file. No Three.js, no libraries. Raw WebGL and GLSL. Canvas fills th
 
 **Model:** GPT-6 Astra · **Engine:** Three.js + WebGL · **Prompt fidelity:** Verbatim
 
-**Source:** [Yume_X](https://x.com/yume_arasaki/status/2096040448477515874) · [Original post and result](https://x.com/yume_arasaki/status/2096040448477515874) · [Full evidence and rights notes](../details/create-a-single-file-html-simulation-of-abiogenesis-and-evolution-life-emerging-515874.md)
+**Source:** Yume_X · [Full evidence and rights notes](../details/create-a-single-file-html-simulation-of-abiogenesis-and-evolution-life-emerging-515874.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/create-a-single-file-html-simulation-of-abiogenesis-and-evolution-life-emerging-515874/video-0c32d9bd573b.webm)
 
 ---
 
 #### 11. [Create a stylish, interactive 3D scene of a pelican riding a bicycle, and display it in the brow](../details/create-a-stylish-interactive-3d-scene-of-a-pelican-riding-a-bicycle-331489.md)
 
-<a href="https://x.com/aibuilderclub_/status/2096213850383331489">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/create-a-stylish-interactive-3d-scene-of-a-pelican-riding-a-bicycle-331489/video-4fb2068cd754.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/create-a-stylish-interactive-3d-scene-of-a-pelican-riding-a-bicycle-331489/poster-972afdacac35.webp" alt="Create a stylish, interactive 3D scene of a pelican riding a bicycle, and display it in the brow result preview" width="700" />
 </a>
 
@@ -271,13 +271,13 @@ Test it in the browser yourself and fix any visual or interaction bugs before fi
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Verbatim
 
-**Source:** [AI Builder Club](https://x.com/aibuilderclub_/status/2096213850383331489) · [Original post and result](https://x.com/aibuilderclub_/status/2096213850383331489) · [Full evidence and rights notes](../details/create-a-stylish-interactive-3d-scene-of-a-pelican-riding-a-bicycle-331489.md)
+**Source:** AI Builder Club · [Full evidence and rights notes](../details/create-a-stylish-interactive-3d-scene-of-a-pelican-riding-a-bicycle-331489.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/create-a-stylish-interactive-3d-scene-of-a-pelican-riding-a-bicycle-331489/video-4fb2068cd754.webm)
 
 ---
 
 #### 12. [gave GPT 6 Astra about 5 hours to create a forest as detailed as possible](../details/gave-gpt-6-astra-about-5-hours-to-create-a-forest-as-197609.md)
 
-<a href="https://x.com/LexnLin/status/2096263046918197609">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gave-gpt-6-astra-about-5-hours-to-create-a-forest-as-197609/video-9866503e740e.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gave-gpt-6-astra-about-5-hours-to-create-a-forest-as-197609/poster-96fac5d3630d.webp" alt="gave GPT 6 Astra about 5 hours to create a forest as detailed as possible result preview" width="700" />
 </a>
 
@@ -295,13 +295,13 @@ gave GPT 6 Astra about 5 hours to create a forest as detailed as possible
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Source-stated
 
-**Source:** [Leon Lin](https://x.com/LexnLin/status/2096263046918197609) · [Original post and result](https://x.com/LexnLin/status/2096263046918197609) · [Full evidence and rights notes](../details/gave-gpt-6-astra-about-5-hours-to-create-a-forest-as-197609.md)
+**Source:** Leon Lin · [Full evidence and rights notes](../details/gave-gpt-6-astra-about-5-hours-to-create-a-forest-as-197609.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gave-gpt-6-astra-about-5-hours-to-create-a-forest-as-197609/video-9866503e740e.webm)
 
 ---
 
 #### 13. [GPT-6 Astra built a playable 3D game from one prompt.](../details/gpt-6-astra-built-a-playable-3d-game-from-one-prompt-198478.md)
 
-<a href="https://x.com/naveedullah600/status/2095809708712198478">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-built-a-playable-3d-game-from-one-prompt-198478/video-1f34c75da5eb.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-built-a-playable-3d-game-from-one-prompt-198478/poster-27f9d325d9bf.webp" alt="GPT-6 Astra built a playable 3D game from one prompt. result preview" width="700" />
 </a>
 
@@ -318,13 +318,13 @@ GPT-6 Astra built a playable 3D game from one prompt.
 
 **Model:** GPT-6 Astra · **Engine:** Blender · **Prompt fidelity:** Source-stated
 
-**Source:** [NaveedUllah](https://x.com/naveedullah600/status/2095809708712198478) · [Original post and result](https://x.com/naveedullah600/status/2095809708712198478) · [Full evidence and rights notes](../details/gpt-6-astra-built-a-playable-3d-game-from-one-prompt-198478.md)
+**Source:** NaveedUllah · [Full evidence and rights notes](../details/gpt-6-astra-built-a-playable-3d-game-from-one-prompt-198478.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-built-a-playable-3d-game-from-one-prompt-198478/video-1f34c75da5eb.webm)
 
 ---
 
 #### 14. [GPT-6 ASTRA BUILT NEED FOR SPEED FROM ONE PROMPT.](../details/gpt-6-astra-built-need-for-speed-from-one-prompt-475797.md)
 
-<a href="https://x.com/noclipepe/status/2096364501788475797">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-built-need-for-speed-from-one-prompt-475797/video-d8b57eee6af4.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-built-need-for-speed-from-one-prompt-475797/poster-95d1b50d77e6.webp" alt="GPT-6 ASTRA BUILT NEED FOR SPEED FROM ONE PROMPT. result preview" width="700" />
 </a>
 
@@ -341,13 +341,13 @@ I asked Astra to build a fully playable 3D street-racing game from scratch via @
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Creator-stated
 
-**Source:** [noclipepe](https://x.com/noclipepe/status/2096364501788475797) · [Original post and result](https://x.com/noclipepe/status/2096364501788475797) · [Full evidence and rights notes](../details/gpt-6-astra-built-need-for-speed-from-one-prompt-475797.md)
+**Source:** noclipepe · [Full evidence and rights notes](../details/gpt-6-astra-built-need-for-speed-from-one-prompt-475797.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-built-need-for-speed-from-one-prompt-475797/video-d8b57eee6af4.webm)
 
 ---
 
 #### 15. [GPT-6 Astra did this in 1 prompt and 25 minutes.](../details/gpt-6-astra-did-this-in-1-prompt-and-25-minutes-582044.md)
 
-<a href="https://x.com/superalesha/status/2095967568825582044">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-did-this-in-1-prompt-and-25-minutes-582044/video-fc855c118d9b.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-did-this-in-1-prompt-and-25-minutes-582044/poster-68d906c7b792.webp" alt="GPT-6 Astra did this in 1 prompt and 25 minutes. result preview" width="700" />
 </a>
 
@@ -364,13 +364,13 @@ Make me the most insane and blast of a high-speed anti-gravity combat racer you 
 
 **Model:** GPT-6 Astra · **Engine:** Blender + Three.js · **Prompt fidelity:** Verbatim
 
-**Source:** [Alexey Fateev](https://x.com/superalesha/status/2095967568825582044) · [Original post and result](https://x.com/superalesha/status/2095967568825582044) · [Full evidence and rights notes](../details/gpt-6-astra-did-this-in-1-prompt-and-25-minutes-582044.md)
+**Source:** Alexey Fateev · [Full evidence and rights notes](../details/gpt-6-astra-did-this-in-1-prompt-and-25-minutes-582044.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-did-this-in-1-prompt-and-25-minutes-582044/video-fc855c118d9b.webm)
 
 ---
 
 #### 16. [GPT-6 Astra is bonkers. It made a fully playable 3D browser game with NPCs and quests.](../details/gpt-6-astra-is-bonkers-it-made-a-fully-playable-3d-browser-840339.md)
 
-<a href="https://x.com/timourxyz/status/2096379521926840339">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-bonkers-it-made-a-fully-playable-3d-browser-840339/video-4ee88df16321.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-bonkers-it-made-a-fully-playable-3d-browser-840339/poster-8caffc6a68cf.webp" alt="GPT-6 Astra is bonkers. It made a fully playable 3D browser game with NPCs and quests. result preview" width="700" />
 </a>
 
@@ -388,13 +388,13 @@ game is live: https://t.co/mi4ITdCPvY
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Creator-stated
 
-**Source:** [timour kosters](https://x.com/timourxyz/status/2096379521926840339) · [Original post and result](https://x.com/timourxyz/status/2096379521926840339) · [Full evidence and rights notes](../details/gpt-6-astra-is-bonkers-it-made-a-fully-playable-3d-browser-840339.md)
+**Source:** timour kosters · [Full evidence and rights notes](../details/gpt-6-astra-is-bonkers-it-made-a-fully-playable-3d-browser-840339.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-bonkers-it-made-a-fully-playable-3d-browser-840339/video-4ee88df16321.webm)
 
 ---
 
 #### 17. [GPT-6 Astra just built a playable Pokémon Tibia in the browser with ONE prompt](../details/gpt-6-astra-just-built-a-playable-pok-mon-tibia-in-the-600240.md)
 
-<a href="https://x.com/gabrielgdutra/status/2096713342731600240">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-just-built-a-playable-pok-mon-tibia-in-the-600240/video-4cc2b28f346b.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-just-built-a-playable-pok-mon-tibia-in-the-600240/poster-f2363af34923.webp" alt="GPT-6 Astra just built a playable Pokémon Tibia in the browser with ONE prompt result preview" width="700" />
 </a>
 
@@ -411,13 +411,13 @@ GPT-6 Astra just built a playable Pokémon Tibia in the browser with ONE prompt.
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Source-stated
 
-**Source:** [Gabriel Dutra](https://x.com/gabrielgdutra/status/2096713342731600240) · [Original post and result](https://x.com/gabrielgdutra/status/2096713342731600240) · [Full evidence and rights notes](../details/gpt-6-astra-just-built-a-playable-pok-mon-tibia-in-the-600240.md)
+**Source:** Gabriel Dutra · [Full evidence and rights notes](../details/gpt-6-astra-just-built-a-playable-pok-mon-tibia-in-the-600240.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-just-built-a-playable-pok-mon-tibia-in-the-600240/video-4cc2b28f346b.webm)
 
 ---
 
 #### 18. [GPT-6 Astra just took on the exact same @threejs  Ramayana inspired prompt I used to test Fable 5.1.](../details/gpt-6-astra-just-took-on-the-exact-same-threejs-ramayana-inspired-948547.md)
 
-<a href="https://x.com/BuildFastWithAI/status/2096150942894948547">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-just-took-on-the-exact-same-threejs-ramayana-inspired-948547/video-2384124dbed0.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-just-took-on-the-exact-same-threejs-ramayana-inspired-948547/poster-2b96f7166bbd.webp" alt="GPT-6 Astra just took on the exact same @threejs  Ramayana inspired prompt I used to test Fable 5.1. result preview" width="700" />
 </a>
 
@@ -434,13 +434,13 @@ GPT-6 Astra just took on the exact same @threejs Ramayana inspired prompt I used
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Creator-stated
 
-**Source:** [Build Fast with AI](https://x.com/BuildFastWithAI/status/2096150942894948547) · [Original post and result](https://x.com/BuildFastWithAI/status/2096150942894948547) · [Full evidence and rights notes](../details/gpt-6-astra-just-took-on-the-exact-same-threejs-ramayana-inspired-948547.md)
+**Source:** Build Fast with AI · [Full evidence and rights notes](../details/gpt-6-astra-just-took-on-the-exact-same-threejs-ramayana-inspired-948547.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-just-took-on-the-exact-same-threejs-ramayana-inspired-948547/video-2384124dbed0.webm)
 
 ---
 
 #### 19. [GPT-6 Astra Max One Shot: Recreate multiplayer garys mod dark rp in 3js as accurately as you can](../details/gpt-6-astra-max-one-shot-recreate-multiplayer-garys-mod-dark-rp-263195.md)
 
-<a href="https://x.com/devanmetz/status/2096994663970263195">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-max-one-shot-recreate-multiplayer-garys-mod-dark-rp-263195/video-25dd76f72f65.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-max-one-shot-recreate-multiplayer-garys-mod-dark-rp-263195/poster-5a0545a53ac3.webp" alt="GPT-6 Astra Max One Shot: Recreate multiplayer garys mod dark rp in 3js as accurately as you can result preview" width="700" />
 </a>
 
@@ -458,13 +458,13 @@ deploy it to https://t.co/H409StcJDD, use my browser, make it ready for launch, 
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Source-stated
 
-**Source:** [Devan Metz](https://x.com/devanmetz/status/2096994663970263195) · [Original post and result](https://x.com/devanmetz/status/2096994663970263195) · [Full evidence and rights notes](../details/gpt-6-astra-max-one-shot-recreate-multiplayer-garys-mod-dark-rp-263195.md)
+**Source:** Devan Metz · [Full evidence and rights notes](../details/gpt-6-astra-max-one-shot-recreate-multiplayer-garys-mod-dark-rp-263195.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-max-one-shot-recreate-multiplayer-garys-mod-dark-rp-263195/video-25dd76f72f65.webm)
 
 ---
 
 #### 20. [GPT-6 ASTRA ONE-SHOTTED THIS GAME IN 43 MINUTES.](../details/gpt-6-astra-one-shotted-this-game-in-43-minutes-591171.md)
 
-<a href="https://x.com/zeuuss_01/status/2096337879173591171">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-one-shotted-this-game-in-43-minutes-591171/video-52d732a9803a.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-one-shotted-this-game-in-43-minutes-591171/poster-aa1fce33273b.webp" alt="GPT-6 ASTRA ONE-SHOTTED THIS GAME IN 43 MINUTES. result preview" width="700" />
 </a>
 
@@ -679,13 +679,13 @@ game I shipped in august. without them the model rebuilds it.
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Verbatim
 
-**Source:** [ZEUS⚡️](https://x.com/zeuuss_01/status/2096337879173591171) · [Original post and result](https://x.com/zeuuss_01/status/2096337879173591171) · [Full evidence and rights notes](../details/gpt-6-astra-one-shotted-this-game-in-43-minutes-591171.md)
+**Source:** ZEUS⚡️ · [Full evidence and rights notes](../details/gpt-6-astra-one-shotted-this-game-in-43-minutes-591171.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-one-shotted-this-game-in-43-minutes-591171/video-52d732a9803a.webm)
 
 ---
 
 #### 21. [GPT-6 ASTRA ONE-SHOTTED THIS ROBOT GAME](../details/gpt-6-astra-one-shotted-this-robot-game-933279.md)
 
-<a href="https://x.com/zeuuss_01/status/2097004192627933279">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-one-shotted-this-robot-game-933279/video-152586278dbc.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-one-shotted-this-robot-game-933279/poster-9d8e10501b26.webp" alt="GPT-6 ASTRA ONE-SHOTTED THIS ROBOT GAME result preview" width="700" />
 </a>
 
@@ -941,13 +941,13 @@ robot on a beautiful bench.
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Verbatim
 
-**Source:** [ZEUS⚡️](https://x.com/zeuuss_01/status/2097004192627933279) · [Original post and result](https://x.com/zeuuss_01/status/2097004192627933279) · [Full evidence and rights notes](../details/gpt-6-astra-one-shotted-this-robot-game-933279.md)
+**Source:** ZEUS⚡️ · [Full evidence and rights notes](../details/gpt-6-astra-one-shotted-this-robot-game-933279.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-one-shotted-this-robot-game-933279/video-152586278dbc.webm)
 
 ---
 
 #### 22. [GPT-6 Astra proved LLMs can build in Blender.](../details/gpt-6-astra-proved-llms-can-build-in-blender-346904.md)
 
-<a href="https://x.com/Craft3dApp/status/2096892270851346904">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-proved-llms-can-build-in-blender-346904/video-9f5718210edf.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-proved-llms-can-build-in-blender-346904/poster-4f25f28b9017.webp" alt="GPT-6 Astra proved LLMs can build in Blender. result preview" width="700" />
 </a>
 
@@ -964,13 +964,13 @@ This tower: one prompt → editable Three.js/GLB, with parts and materials → k
 
 **Model:** GPT-6 Astra · **Engine:** Blender + Three.js · **Prompt fidelity:** Source-stated
 
-**Source:** [Craft3d](https://x.com/Craft3dApp/status/2096892270851346904) · [Original post and result](https://x.com/Craft3dApp/status/2096892270851346904) · [Full evidence and rights notes](../details/gpt-6-astra-proved-llms-can-build-in-blender-346904.md)
+**Source:** Craft3d · [Full evidence and rights notes](../details/gpt-6-astra-proved-llms-can-build-in-blender-346904.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-proved-llms-can-build-in-blender-346904/video-9f5718210edf.webm)
 
 ---
 
 #### 23. [GPT-6 ASTRA STRUGGLES WITH A FLIGHT SIMULATOR 😭](../details/gpt-6-astra-struggles-with-a-flight-simulator-512181.md)
 
-<a href="https://x.com/adxtyahq/status/2096236137266512181">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-struggles-with-a-flight-simulator-512181/video-d243e36f2cf1.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-struggles-with-a-flight-simulator-512181/poster-8005a1b84096.webp" alt="GPT-6 ASTRA STRUGGLES WITH A FLIGHT SIMULATOR 😭 result preview" width="700" />
 </a>
 
@@ -1027,13 +1027,13 @@ Create a start screen with:
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Verbatim
 
-**Source:** [aditya](https://x.com/adxtyahq/status/2096236137266512181) · [Original post and result](https://x.com/adxtyahq/status/2096236137266512181) · [Full evidence and rights notes](../details/gpt-6-astra-struggles-with-a-flight-simulator-512181.md)
+**Source:** aditya · [Full evidence and rights notes](../details/gpt-6-astra-struggles-with-a-flight-simulator-512181.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-struggles-with-a-flight-simulator-512181/video-d243e36f2cf1.webm)
 
 ---
 
 #### 24. [GPT-6 Astra + Three.js ，只使用简单的提示词就构建了一个3D解谜游戏的完整关卡和游戏机制。整个过程我几乎没有干预，只在最后导入增加了音频素材。@threejs](../details/gpt-6-astra-three-js-3d-threejs-246231.md)
 
-<a href="https://x.com/TvWoo/status/2096505740643246231">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-three-js-3d-threejs-246231/video-b8c0c68fa2df.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-three-js-3d-threejs-246231/poster-6ca5639634cd.webp" alt="GPT-6 Astra + Three.js ，只使用简单的提示词就构建了一个3D解谜游戏的完整关卡和游戏机制。整个过程我几乎没有干预，只在最后导入增加了音频素材。@threejs result preview" width="700" />
 </a>
 
@@ -1050,13 +1050,13 @@ GPT-6 Astra + Three.js ，只使用简单的提示词就构建了一个3D解谜�
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Source-stated
 
-**Source:** [Steve的花园儿](https://x.com/TvWoo/status/2096505740643246231) · [Original post and result](https://x.com/TvWoo/status/2096505740643246231) · [Full evidence and rights notes](../details/gpt-6-astra-three-js-3d-threejs-246231.md)
+**Source:** Steve的花园儿 · [Full evidence and rights notes](../details/gpt-6-astra-three-js-3d-threejs-246231.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-three-js-3d-threejs-246231/video-b8c0c68fa2df.webm)
 
 ---
 
 #### 25. [GPT-6 Astra 配合 threejs 确实有点东西！](../details/gpt-6-astra-threejs-232235.md)
 
-<a href="https://x.com/eternityspring/status/2096257565827232235">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-threejs-232235/video-bd599785dc39.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-threejs-232235/poster-a7d6c1446e8b.webp" alt="GPT-6 Astra 配合 threejs 确实有点东西！ result preview" width="700" />
 </a>
 
@@ -1073,13 +1073,13 @@ GPT-6 Astra 配合 threejs 确实有点东西！
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Source-stated
 
-**Source:** [烁皓](https://x.com/eternityspring/status/2096257565827232235) · [Original post and result](https://x.com/eternityspring/status/2096257565827232235) · [Full evidence and rights notes](../details/gpt-6-astra-threejs-232235.md)
+**Source:** 烁皓 · [Full evidence and rights notes](../details/gpt-6-astra-threejs-232235.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-threejs-232235/video-bd599785dc39.webm)
 
 ---
 
 #### 26. [🐻 GUMMY BEAR EAT &amp; GROW](../details/gummy-bear-eat-amp-grow-503797.md)
 
-<a href="https://x.com/victoriawu77/status/2097222359929503797">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gummy-bear-eat-amp-grow-503797/video-9fdf4c7e3c8f.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gummy-bear-eat-amp-grow-503797/poster-8fb179a1347b.webp" alt="🐻 GUMMY BEAR EAT &amp;amp; GROW result preview" width="700" />
 </a>
 
@@ -1096,13 +1096,13 @@ I basically just told Astra: make a gummy bear with a jelly-like material, turn 
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Source-stated
 
-**Source:** [Victoria Wu](https://x.com/victoriawu77/status/2097222359929503797) · [Original post and result](https://x.com/victoriawu77/status/2097222359929503797) · [Full evidence and rights notes](../details/gummy-bear-eat-amp-grow-503797.md)
+**Source:** Victoria Wu · [Full evidence and rights notes](../details/gummy-bear-eat-amp-grow-503797.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gummy-bear-eat-amp-grow-503797/video-9fdf4c7e3c8f.webm)
 
 ---
 
 #### 27. [Hi Friends, for my first project created with GPT-6 Astra, I built the entire city of Seoul in 3](../details/hi-friends-for-my-first-project-created-with-gpt-6-astra-i-725159.md)
 
-<a href="https://x.com/synabreu/status/2096557555086725159">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/hi-friends-for-my-first-project-created-with-gpt-6-astra-i-725159/video-69f3f1006f59.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/hi-friends-for-my-first-project-created-with-gpt-6-astra-i-725159/poster-97986207bad1.webp" alt="Hi Friends, for my first project created with GPT-6 Astra, I built the entire city of Seoul in 3 result preview" width="700" />
 </a>
 
@@ -1119,13 +1119,13 @@ Hi Friends, for my first project created with GPT-6 Astra, I built the entire ci
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Creator-stated
 
-**Source:** [synabreu](https://x.com/synabreu/status/2096557555086725159) · [Original post and result](https://x.com/synabreu/status/2096557555086725159) · [Full evidence and rights notes](../details/hi-friends-for-my-first-project-created-with-gpt-6-astra-i-725159.md)
+**Source:** synabreu · [Full evidence and rights notes](../details/hi-friends-for-my-first-project-created-with-gpt-6-astra-i-725159.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/hi-friends-for-my-first-project-created-with-gpt-6-astra-i-725159/video-69f3f1006f59.webm)
 
 ---
 
 #### 28. [hmmm, one shot from GPT 6 Astra😐 i told it to generate assets using blender](../details/hmmm-one-shot-from-gpt-6-astra-i-told-it-to-generate-106570.md)
 
-<a href="https://x.com/chimze_art/status/2096117651911106570">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/hmmm-one-shot-from-gpt-6-astra-i-told-it-to-generate-106570/video-2dfce4bf87cd.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/hmmm-one-shot-from-gpt-6-astra-i-told-it-to-generate-106570/poster-4b2e93f90bb2.webp" alt="hmmm, one shot from GPT 6 Astra😐 i told it to generate assets using blender result preview" width="700" />
 </a>
 
@@ -1142,13 +1142,13 @@ hmmm, one shot from GPT 6 Astra😐 i told it to generate assets using blender.
 
 **Model:** GPT-6 Astra · **Engine:** Blender · **Prompt fidelity:** Creator-stated
 
-**Source:** [Chimze Art 🇲🇼](https://x.com/chimze_art/status/2096117651911106570) · [Original post and result](https://x.com/chimze_art/status/2096117651911106570) · [Full evidence and rights notes](../details/hmmm-one-shot-from-gpt-6-astra-i-told-it-to-generate-106570.md)
+**Source:** Chimze Art 🇲🇼 · [Full evidence and rights notes](../details/hmmm-one-shot-from-gpt-6-astra-i-told-it-to-generate-106570.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/hmmm-one-shot-from-gpt-6-astra-i-told-it-to-generate-106570/video-2dfce4bf87cd.webm)
 
 ---
 
 #### 29. [HOLY SHIT! I asked GPT-6 Astra to make a simple 3D shooter using threejs. And here's the result](../details/holy-shit-i-asked-gpt-6-astra-to-make-a-simple-3d-986744.md)
 
-<a href="https://x.com/DemetriusZhomir/status/2096723280186986744">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/holy-shit-i-asked-gpt-6-astra-to-make-a-simple-3d-986744/video-650bb1dc0127.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/holy-shit-i-asked-gpt-6-astra-to-make-a-simple-3d-986744/poster-78c738c49300.webp" alt="HOLY SHIT! I asked GPT-6 Astra to make a simple 3D shooter using threejs. And here's the result result preview" width="700" />
 </a>
 
@@ -1165,13 +1165,13 @@ I asked GPT-6 Astra to make a simple 3D shooter using threejs.
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Creator-stated
 
-**Source:** [This is Dmitry Zhomir](https://x.com/DemetriusZhomir/status/2096723280186986744) · [Original post and result](https://x.com/DemetriusZhomir/status/2096723280186986744) · [Full evidence and rights notes](../details/holy-shit-i-asked-gpt-6-astra-to-make-a-simple-3d-986744.md)
+**Source:** This is Dmitry Zhomir · [Full evidence and rights notes](../details/holy-shit-i-asked-gpt-6-astra-to-make-a-simple-3d-986744.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/holy-shit-i-asked-gpt-6-astra-to-make-a-simple-3d-986744/video-650bb1dc0127.webm)
 
 ---
 
 #### 30. [I asked Codex (GPT-6 Astra) to make a 3D version of my 2D kart racer, with a camera that follows](../details/i-asked-codex-gpt-6-astra-to-make-a-3d-version-of-525952.md)
 
-<a href="https://x.com/yusucase/status/2097144156506525952">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-codex-gpt-6-astra-to-make-a-3d-version-of-525952/video-3281efdb82b7.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-codex-gpt-6-astra-to-make-a-3d-version-of-525952/poster-5dcc1a17b27f.webp" alt="I asked Codex (GPT-6 Astra) to make a 3D version of my 2D kart racer, with a camera that follows result preview" width="700" />
 </a>
 
@@ -1188,13 +1188,13 @@ I asked Codex (GPT-6 Astra) to make a 3D version of my 2D kart racer, with a cam
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Creator-stated
 
-**Source:** [Yusuke Ariyoshi](https://x.com/yusucase/status/2097144156506525952) · [Original post and result](https://x.com/yusucase/status/2097144156506525952) · [Full evidence and rights notes](../details/i-asked-codex-gpt-6-astra-to-make-a-3d-version-of-525952.md)
+**Source:** Yusuke Ariyoshi · [Full evidence and rights notes](../details/i-asked-codex-gpt-6-astra-to-make-a-3d-version-of-525952.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-codex-gpt-6-astra-to-make-a-3d-version-of-525952/video-3281efdb82b7.webm)
 
 ---
 
 #### 31. [I asked GPT-6 Astra for God of War in a browser](../details/i-asked-gpt-6-astra-for-god-of-war-in-a-browser-335792.md)
 
-<a href="https://x.com/superalesha/status/2095988972879335792">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-for-god-of-war-in-a-browser-335792/video-96251e41b88a.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-for-god-of-war-in-a-browser-335792/poster-9bd10af2bdcd.webp" alt="I asked GPT-6 Astra for God of War in a browser result preview" width="700" />
 </a>
 
@@ -1212,13 +1212,13 @@ Please don't read the memory, don't read anything. Start from a blank slate.
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Verbatim
 
-**Source:** [Alexey Fateev](https://x.com/superalesha/status/2095988972879335792) · [Original post and result](https://x.com/superalesha/status/2095988972879335792) · [Full evidence and rights notes](../details/i-asked-gpt-6-astra-for-god-of-war-in-a-browser-335792.md)
+**Source:** Alexey Fateev · [Full evidence and rights notes](../details/i-asked-gpt-6-astra-for-god-of-war-in-a-browser-335792.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-for-god-of-war-in-a-browser-335792/video-96251e41b88a.webm)
 
 ---
 
 #### 32. [I asked GPT-6 Astra in Codex to build me an explorable 3D Mysuru Palace](../details/i-asked-gpt-6-astra-in-codex-to-build-me-an-explorable-460876.md)
 
-<a href="https://x.com/mvkaran/status/2096249702937460876">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-in-codex-to-build-me-an-explorable-460876/video-48c437b5620b.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-in-codex-to-build-me-an-explorable-460876/poster-f955cefa6eab.webp" alt="I asked GPT-6 Astra in Codex to build me an explorable 3D Mysuru Palace result preview" width="700" />
 </a>
 
@@ -1235,13 +1235,13 @@ I asked GPT-6 Astra in Codex to build me an explorable 3D Mysuru Palace.
 
 **Model:** GPT-6 Astra · **Engine:** Blender + Three.js · **Prompt fidelity:** Creator-stated
 
-**Source:** [MV Karan](https://x.com/mvkaran/status/2096249702937460876) · [Original post and result](https://x.com/mvkaran/status/2096249702937460876) · [Full evidence and rights notes](../details/i-asked-gpt-6-astra-in-codex-to-build-me-an-explorable-460876.md)
+**Source:** MV Karan · [Full evidence and rights notes](../details/i-asked-gpt-6-astra-in-codex-to-build-me-an-explorable-460876.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-in-codex-to-build-me-an-explorable-460876/video-48c437b5620b.webm)
 
 ---
 
 #### 33. [I asked GPT-6 Astra to build a game where I'm a fish.](../details/i-asked-gpt-6-astra-to-build-a-game-where-i-m-664627.md)
 
-<a href="https://x.com/AVachaspat92841/status/2096156244180664627">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-a-game-where-i-m-664627/video-f24a59ce06a6.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-a-game-where-i-m-664627/poster-09dab5911806.webp" alt="I asked GPT-6 Astra to build a game where I'm a fish. result preview" width="700" />
 </a>
 
@@ -1259,13 +1259,13 @@ First define the full gameply loop and level designs and stuff for this game int
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Verbatim
 
-**Source:** [Ayush Vachaspati](https://x.com/AVachaspat92841/status/2096156244180664627) · [Original post and result](https://x.com/AVachaspat92841/status/2096156244180664627) · [Full evidence and rights notes](../details/i-asked-gpt-6-astra-to-build-a-game-where-i-m-664627.md)
+**Source:** Ayush Vachaspati · [Full evidence and rights notes](../details/i-asked-gpt-6-astra-to-build-a-game-where-i-m-664627.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-a-game-where-i-m-664627/video-f24a59ce06a6.webm)
 
 ---
 
 #### 34. [I asked GPT-6 Astra to build me a 3D ukulele practice room with Three.js.](../details/i-asked-gpt-6-astra-to-build-me-a-3d-ukulele-practice-672317.md)
 
-<a href="https://x.com/Peter05704721/status/2096425300565672317">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-me-a-3d-ukulele-practice-672317/video-c43b01eb2a74.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-me-a-3d-ukulele-practice-672317/poster-c221cb0fd532.webp" alt="I asked GPT-6 Astra to build me a 3D ukulele practice room with Three.js. result preview" width="700" />
 </a>
 
@@ -1282,13 +1282,13 @@ I asked GPT-6 Astra to build me a 3D ukulele practice room with Three.js.
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Creator-stated
 
-**Source:** [Peter](https://x.com/Peter05704721/status/2096425300565672317) · [Original post and result](https://x.com/Peter05704721/status/2096425300565672317) · [Full evidence and rights notes](../details/i-asked-gpt-6-astra-to-build-me-a-3d-ukulele-practice-672317.md)
+**Source:** Peter · [Full evidence and rights notes](../details/i-asked-gpt-6-astra-to-build-me-a-3d-ukulele-practice-672317.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-me-a-3d-ukulele-practice-672317/video-c43b01eb2a74.webm)
 
 ---
 
 #### 35. [I asked GPT-6 Astra to build me a virtual piano in Three.js](../details/i-asked-gpt-6-astra-to-build-me-a-virtual-piano-in-970882.md)
 
-<a href="https://x.com/Dana_CRN/status/2096629414414970882">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-me-a-virtual-piano-in-970882/video-200bdcb040c1.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-me-a-virtual-piano-in-970882/poster-98e1cdf626e5.webp" alt="I asked GPT-6 Astra to build me a virtual piano in Three.js result preview" width="700" />
 </a>
 
@@ -1305,13 +1305,13 @@ I asked GPT-6 Astra to build me a virtual piano in Three.js.
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Creator-stated
 
-**Source:** [Dana C](https://x.com/Dana_CRN/status/2096629414414970882) · [Original post and result](https://x.com/Dana_CRN/status/2096629414414970882) · [Full evidence and rights notes](../details/i-asked-gpt-6-astra-to-build-me-a-virtual-piano-in-970882.md)
+**Source:** Dana C · [Full evidence and rights notes](../details/i-asked-gpt-6-astra-to-build-me-a-virtual-piano-in-970882.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-me-a-virtual-piano-in-970882/video-200bdcb040c1.webm)
 
 ---
 
 #### 36. [I asked GPT-6 Astra to code a 3D bust of Napoleon with @threejs](../details/i-asked-gpt-6-astra-to-code-a-3d-bust-of-napoleon-903672.md)
 
-<a href="https://x.com/leploutos/status/2096234355395903672">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-code-a-3d-bust-of-napoleon-903672/video-cd5ec0b5f592.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-code-a-3d-bust-of-napoleon-903672/poster-b2df1bf54bab.webp" alt="I asked GPT-6 Astra to code a 3D bust of Napoleon with @threejs result preview" width="700" />
 </a>
 
@@ -1328,13 +1328,13 @@ I asked GPT-6 Astra to code a 3D bust of Napoleon with @threejs
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Creator-stated
 
-**Source:** [Le PLOUTOS](https://x.com/leploutos/status/2096234355395903672) · [Original post and result](https://x.com/leploutos/status/2096234355395903672) · [Full evidence and rights notes](../details/i-asked-gpt-6-astra-to-code-a-3d-bust-of-napoleon-903672.md)
+**Source:** Le PLOUTOS · [Full evidence and rights notes](../details/i-asked-gpt-6-astra-to-code-a-3d-bust-of-napoleon-903672.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-code-a-3d-bust-of-napoleon-903672/video-cd5ec0b5f592.webm)
 
 ---
 
 #### 37. [i asked gpt-6 astra to recreate spacex’s raptor 3 in three.js.](../details/i-asked-gpt-6-astra-to-recreate-spacex-s-raptor-3-in-589311.md)
 
-<a href="https://x.com/alexprokhorov/status/2096151235493589311">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-recreate-spacex-s-raptor-3-in-589311/video-faa1db9b6778.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-recreate-spacex-s-raptor-3-in-589311/poster-f8b659d30ada.webp" alt="i asked gpt-6 astra to recreate spacex’s raptor 3 in three.js. result preview" width="700" />
 </a>
 
@@ -1351,13 +1351,13 @@ i asked gpt-6 astra to recreate spacex’s raptor 3 in three.js.
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Creator-stated
 
-**Source:** [Alex Prokhorov](https://x.com/alexprokhorov/status/2096151235493589311) · [Original post and result](https://x.com/alexprokhorov/status/2096151235493589311) · [Full evidence and rights notes](../details/i-asked-gpt-6-astra-to-recreate-spacex-s-raptor-3-in-589311.md)
+**Source:** Alex Prokhorov · [Full evidence and rights notes](../details/i-asked-gpt-6-astra-to-recreate-spacex-s-raptor-3-in-589311.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-recreate-spacex-s-raptor-3-in-589311/video-faa1db9b6778.webm)
 
 ---
 
 #### 38. [I asked GPT-6 Astra to upgrade my basic 3D browser experiment](../details/i-asked-gpt-6-astra-to-upgrade-my-basic-3d-browser-experiment-623244.md)
 
-<a href="https://x.com/Simone_dev_com/status/2096961692693623244">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-upgrade-my-basic-3d-browser-experiment-623244/video-00dde4c0479a.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-upgrade-my-basic-3d-browser-experiment-623244/poster-91dc7da52043.webp" alt="I asked GPT-6 Astra to upgrade my basic 3D browser experiment result preview" width="700" />
 </a>
 
@@ -1374,13 +1374,13 @@ I asked GPT-6 Astra to upgrade my basic 3D browser experiment.
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Creator-stated
 
-**Source:** [Simone Andreotti](https://x.com/Simone_dev_com/status/2096961692693623244) · [Original post and result](https://x.com/Simone_dev_com/status/2096961692693623244) · [Full evidence and rights notes](../details/i-asked-gpt-6-astra-to-upgrade-my-basic-3d-browser-experiment-623244.md)
+**Source:** Simone Andreotti · [Full evidence and rights notes](../details/i-asked-gpt-6-astra-to-upgrade-my-basic-3d-browser-experiment-623244.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-upgrade-my-basic-3d-browser-experiment-623244/video-00dde4c0479a.webm)
 
 ---
 
 #### 39. [I gave it just one prompt to use my ongoing mecha project and build a pacific rim style battle g](../details/i-gave-it-just-one-prompt-to-use-my-ongoing-mecha-project-984080.md)
 
-<a href="https://x.com/aniketjart/status/2096019868713984080">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-it-just-one-prompt-to-use-my-ongoing-mecha-project-984080/video-52ab3320384f.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-it-just-one-prompt-to-use-my-ongoing-mecha-project-984080/poster-c29325d57aa0.webp" alt="I gave it just one prompt to use my ongoing mecha project and build a pacific rim style battle g result preview" width="700" />
 </a>
 
@@ -1397,13 +1397,13 @@ I gave it just one prompt to use my ongoing mecha project and build a pacific ri
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Creator-stated
 
-**Source:** [Aniket J](https://x.com/aniketjart/status/2096019868713984080) · [Original post and result](https://x.com/aniketjart/status/2096019868713984080) · [Full evidence and rights notes](../details/i-gave-it-just-one-prompt-to-use-my-ongoing-mecha-project-984080.md)
+**Source:** Aniket J · [Full evidence and rights notes](../details/i-gave-it-just-one-prompt-to-use-my-ongoing-mecha-project-984080.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-it-just-one-prompt-to-use-my-ongoing-mecha-project-984080/video-52ab3320384f.webm)
 
 ---
 
 #### 40. [I gave it one of the prompts I sell on Gumroad, asking it to create a complete browser-based fli](../details/i-gave-it-one-of-the-prompts-i-sell-on-gumroad-asking-898445.md)
 
-<a href="https://x.com/givros/status/2096149823216898445">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-it-one-of-the-prompts-i-sell-on-gumroad-asking-898445/video-6d88cf7b7042.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-it-one-of-the-prompts-i-sell-on-gumroad-asking-898445/poster-7eab82b51d95.webp" alt="I gave it one of the prompts I sell on Gumroad, asking it to create a complete browser-based fli result preview" width="700" />
 </a>
 
@@ -1420,13 +1420,13 @@ I gave it one of the prompts I sell on Gumroad, asking it to create a complete b
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Creator-stated
 
-**Source:** [Givros](https://x.com/givros/status/2096149823216898445) · [Original post and result](https://x.com/givros/status/2096149823216898445) · [Full evidence and rights notes](../details/i-gave-it-one-of-the-prompts-i-sell-on-gumroad-asking-898445.md)
+**Source:** Givros · [Full evidence and rights notes](../details/i-gave-it-one-of-the-prompts-i-sell-on-gumroad-asking-898445.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-it-one-of-the-prompts-i-sell-on-gumroad-asking-898445/video-6d88cf7b7042.webm)
 
 ---
 
 #### 41. [I jumped on the bandwagon for making a GPT-6 Astra game using three.JS](../details/i-jumped-on-the-bandwagon-for-making-a-gpt-6-astra-game-609145.md)
 
-<a href="https://x.com/thomasunise/status/2097121832159609145">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-jumped-on-the-bandwagon-for-making-a-gpt-6-astra-game-609145/video-1cedfc9b1ca8.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-jumped-on-the-bandwagon-for-making-a-gpt-6-astra-game-609145/poster-5854c1f91585.webp" alt="I jumped on the bandwagon for making a GPT-6 Astra game using three.JS result preview" width="700" />
 </a>
 
@@ -1443,13 +1443,13 @@ make me a walkable monopoly game using three.JS I can play in the browser
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Verbatim
 
-**Source:** [Thomas Unise](https://x.com/thomasunise/status/2097121832159609145) · [Original post and result](https://x.com/thomasunise/status/2097121832159609145) · [Full evidence and rights notes](../details/i-jumped-on-the-bandwagon-for-making-a-gpt-6-astra-game-609145.md)
+**Source:** Thomas Unise · [Full evidence and rights notes](../details/i-jumped-on-the-bandwagon-for-making-a-gpt-6-astra-game-609145.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-jumped-on-the-bandwagon-for-making-a-gpt-6-astra-game-609145/video-1cedfc9b1ca8.webm)
 
 ---
 
 #### 42. [I made an interactive dumpling feast🥟](../details/i-made-an-interactive-dumpling-feast-967809.md)
 
-<a href="https://x.com/mech_eng_dev/status/2096019217698967809">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-made-an-interactive-dumpling-feast-967809/video-fd77d3ab1d4a.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-made-an-interactive-dumpling-feast-967809/poster-f1860ca30c06.webp" alt="I made an interactive dumpling feast🥟 result preview" width="700" />
 </a>
 
@@ -1486,13 +1486,13 @@ Use English throughout. Support mobile, keyboard interaction, and reduced motion
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Verbatim
 
-**Source:** [Gürsel Günacar](https://x.com/mech_eng_dev/status/2096019217698967809) · [Original post and result](https://x.com/mech_eng_dev/status/2096019217698967809) · [Full evidence and rights notes](../details/i-made-an-interactive-dumpling-feast-967809.md)
+**Source:** Gürsel Günacar · [Full evidence and rights notes](../details/i-made-an-interactive-dumpling-feast-967809.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-made-an-interactive-dumpling-feast-967809/video-fd77d3ab1d4a.webm)
 
 ---
 
 #### 43. [I made this footer diorama with GPT-6 Astra and @threejs](../details/i-made-this-footer-diorama-with-gpt-6-astra-and-threejs-093783.md)
 
-<a href="https://x.com/EmilHovv/status/2096950384485093783">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-made-this-footer-diorama-with-gpt-6-astra-and-threejs-093783/video-d181eb453435.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-made-this-footer-diorama-with-gpt-6-astra-and-threejs-093783/poster-a9b5d0b0cb45.webp" alt="I made this footer diorama with GPT-6 Astra and @threejs result preview" width="700" />
 </a>
 
@@ -1509,13 +1509,13 @@ I made this footer diorama with GPT-6 Astra and @threejs
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Creator-stated
 
-**Source:** [Emil](https://x.com/EmilHovv/status/2096950384485093783) · [Original post and result](https://x.com/EmilHovv/status/2096950384485093783) · [Full evidence and rights notes](../details/i-made-this-footer-diorama-with-gpt-6-astra-and-threejs-093783.md)
+**Source:** Emil · [Full evidence and rights notes](../details/i-made-this-footer-diorama-with-gpt-6-astra-and-threejs-093783.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-made-this-footer-diorama-with-gpt-6-astra-and-threejs-093783/video-d181eb453435.webm)
 
 ---
 
 #### 44. [I made this high-fidelity browser-based 3D project demo using GPT-6 Astra in web chat mode.](../details/i-made-this-high-fidelity-browser-based-3d-project-demo-using-gpt-766729.md)
 
-<a href="https://x.com/shiguaqi1001/status/2096032353059766729">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-made-this-high-fidelity-browser-based-3d-project-demo-using-gpt-766729/video-7061d15afb43.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-made-this-high-fidelity-browser-based-3d-project-demo-using-gpt-766729/poster-015819610fa6.webp" alt="I made this high-fidelity browser-based 3D project demo using GPT-6 Astra in web chat mode. result preview" width="700" />
 </a>
 
@@ -1532,13 +1532,13 @@ I made this high-fidelity browser-based 3D project demo using GPT-6 Astra in web
 
 **Model:** GPT-6 Astra · **Engine:** WebGL · **Prompt fidelity:** Creator-stated
 
-**Source:** [shiguaqi](https://x.com/shiguaqi1001/status/2096032353059766729) · [Original post and result](https://x.com/shiguaqi1001/status/2096032353059766729) · [Full evidence and rights notes](../details/i-made-this-high-fidelity-browser-based-3d-project-demo-using-gpt-766729.md)
+**Source:** shiguaqi · [Full evidence and rights notes](../details/i-made-this-high-fidelity-browser-based-3d-project-demo-using-gpt-766729.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-made-this-high-fidelity-browser-based-3d-project-demo-using-gpt-766729/video-7061d15afb43.webm)
 
 ---
 
 #### 45. [I recreated Townscaper with GPT-6 Astra using @threejs  on @happycapyai](../details/i-recreated-townscaper-with-gpt-6-astra-using-threejs-on-happycapyai-572296.md)
 
-<a href="https://x.com/fMinZhou/status/2096923632920572296">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-recreated-townscaper-with-gpt-6-astra-using-threejs-on-happycapyai-572296/video-6580942b590f.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-recreated-townscaper-with-gpt-6-astra-using-threejs-on-happycapyai-572296/poster-07a5d856ba5b.webp" alt="I recreated Townscaper with GPT-6 Astra using @threejs  on @happycapyai result preview" width="700" />
 </a>
 
@@ -1555,13 +1555,13 @@ I recreated Townscaper with GPT-6 Astra using @threejs on @happycapyai
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Creator-stated
 
-**Source:** [Min Zhou](https://x.com/fMinZhou/status/2096923632920572296) · [Original post and result](https://x.com/fMinZhou/status/2096923632920572296) · [Full evidence and rights notes](../details/i-recreated-townscaper-with-gpt-6-astra-using-threejs-on-happycapyai-572296.md)
+**Source:** Min Zhou · [Full evidence and rights notes](../details/i-recreated-townscaper-with-gpt-6-astra-using-threejs-on-happycapyai-572296.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-recreated-townscaper-with-gpt-6-astra-using-threejs-on-happycapyai-572296/video-6580942b590f.webm)
 
 ---
 
 #### 46. [I told GPT 6 Astra to create a game in a 3D world using my custom Rust game lib, and three.js](../details/i-told-gpt-6-astra-to-create-a-game-in-a-3d-412890.md)
 
-<a href="https://x.com/captainvacuum/status/2096073167127412890">
+<a href="../details/i-told-gpt-6-astra-to-create-a-game-in-a-3d-412890.md">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-told-gpt-6-astra-to-create-a-game-in-a-3d-412890/image-bb32c65912cc.webp" alt="I told GPT 6 Astra to create a game in a 3D world using my custom Rust game lib, and three.js result preview" width="700" />
 </a>
 
@@ -1578,13 +1578,13 @@ I told GPT 6 Astra to create a game in a 3D world using my custom Rust game lib,
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Creator-stated
 
-**Source:** [Captain Vacuum](https://x.com/captainvacuum/status/2096073167127412890) · [Original post and result](https://x.com/captainvacuum/status/2096073167127412890) · [Full evidence and rights notes](../details/i-told-gpt-6-astra-to-create-a-game-in-a-3d-412890.md)
+**Source:** Captain Vacuum · [Full evidence and rights notes](../details/i-told-gpt-6-astra-to-create-a-game-in-a-3d-412890.md)
 
 ---
 
 #### 47. [I told it to create an interactive blender model](../details/i-told-it-to-create-an-interactive-blender-model-109335.md)
 
-<a href="https://x.com/jkomyno/status/2096052374666109335">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-told-it-to-create-an-interactive-blender-model-109335/video-2ce8465ce9a1.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-told-it-to-create-an-interactive-blender-model-109335/poster-79eb955373e4.webp" alt="I told it to create an interactive blender model result preview" width="700" />
 </a>
 
@@ -1601,13 +1601,13 @@ I told it to create an interactive blender model.
 
 **Model:** GPT-6 Astra · **Engine:** Blender + Three.js · **Prompt fidelity:** Creator-stated
 
-**Source:** [Alberto Schiabel](https://x.com/jkomyno/status/2096052374666109335) · [Original post and result](https://x.com/jkomyno/status/2096052374666109335) · [Full evidence and rights notes](../details/i-told-it-to-create-an-interactive-blender-model-109335.md)
+**Source:** Alberto Schiabel · [Full evidence and rights notes](../details/i-told-it-to-create-an-interactive-blender-model-109335.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-told-it-to-create-an-interactive-blender-model-109335/video-2ce8465ce9a1.webm)
 
 ---
 
 #### 48. [I used GPT-6 Astra to make a VR Gorilla Tag clone but with graphics that don't suck absolute ass](../details/i-used-gpt-6-astra-to-make-a-vr-gorilla-tag-clone-295691.md)
 
-<a href="https://x.com/undrstanding_ai/status/2096345392753295691">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-make-a-vr-gorilla-tag-clone-295691/video-63e34e27082d.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-make-a-vr-gorilla-tag-clone-295691/poster-b9fa91ad9560.webp" alt="I used GPT-6 Astra to make a VR Gorilla Tag clone but with graphics that don't suck absolute ass result preview" width="700" />
 </a>
 
@@ -1624,13 +1624,13 @@ I used GPT-6 Astra to make a VR Gorilla Tag clone but with graphics that don't s
 
 **Model:** GPT-6 Astra · **Engine:** Blender + Three.js · **Prompt fidelity:** Creator-stated
 
-**Source:** [French blob](https://x.com/undrstanding_ai/status/2096345392753295691) · [Original post and result](https://x.com/undrstanding_ai/status/2096345392753295691) · [Full evidence and rights notes](../details/i-used-gpt-6-astra-to-make-a-vr-gorilla-tag-clone-295691.md)
+**Source:** French blob · [Full evidence and rights notes](../details/i-used-gpt-6-astra-to-make-a-vr-gorilla-tag-clone-295691.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-make-a-vr-gorilla-tag-clone-295691/video-63e34e27082d.webm)
 
 ---
 
 #### 49. [inspired by @ashebytes exploding parts demos, I asked GPT-6 Astra to design and build a robot wi](../details/inspired-by-ashebytes-exploding-parts-demos-i-asked-gpt-6-astra-to-458717.md)
 
-<a href="https://x.com/majidmanzarpour/status/2096740827179458717">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/inspired-by-ashebytes-exploding-parts-demos-i-asked-gpt-6-astra-to-458717/video-19269fbe7385.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/inspired-by-ashebytes-exploding-parts-demos-i-asked-gpt-6-astra-to-458717/poster-ec17043dd3c5.webp" alt="inspired by @ashebytes exploding parts demos, I asked GPT-6 Astra to design and build a robot wi result preview" width="700" />
 </a>
 
@@ -1647,13 +1647,13 @@ inspired by @ashebytes exploding parts demos, I asked GPT-6 Astra to design and 
 
 **Model:** GPT-6 Astra · **Engine:** Blender + Three.js · **Prompt fidelity:** Creator-stated
 
-**Source:** [Majid Manzarpour](https://x.com/majidmanzarpour/status/2096740827179458717) · [Original post and result](https://x.com/majidmanzarpour/status/2096740827179458717) · [Full evidence and rights notes](../details/inspired-by-ashebytes-exploding-parts-demos-i-asked-gpt-6-astra-to-458717.md)
+**Source:** Majid Manzarpour · [Full evidence and rights notes](../details/inspired-by-ashebytes-exploding-parts-demos-i-asked-gpt-6-astra-to-458717.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/inspired-by-ashebytes-exploding-parts-demos-i-asked-gpt-6-astra-to-458717/video-19269fbe7385.webm)
 
 ---
 
 #### 50. [Okay, I genuinely wasn't expecting this 😨](../details/okay-i-genuinely-wasn-t-expecting-this-286808.md)
 
-<a href="https://x.com/thebuggeddev/status/2096467585785286808">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/okay-i-genuinely-wasn-t-expecting-this-286808/video-fdaa38367495.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/okay-i-genuinely-wasn-t-expecting-this-286808/poster-c6c876ad9153.webp" alt="Okay, I genuinely wasn't expecting this 😨 result preview" width="700" />
 </a>
 
@@ -1670,13 +1670,13 @@ I just told Astra to build the game and do whatever research it needed to recrea
 
 **Model:** GPT-6 Astra · **Engine:** Blender + Three.js · **Prompt fidelity:** Source-stated
 
-**Source:** [The Bugged Dev](https://x.com/thebuggeddev/status/2096467585785286808) · [Original post and result](https://x.com/thebuggeddev/status/2096467585785286808) · [Full evidence and rights notes](../details/okay-i-genuinely-wasn-t-expecting-this-286808.md)
+**Source:** The Bugged Dev · [Full evidence and rights notes](../details/okay-i-genuinely-wasn-t-expecting-this-286808.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/okay-i-genuinely-wasn-t-expecting-this-286808/video-fdaa38367495.webm)
 
 ---
 
 #### 51. [One prompt for GPT-6 Astra.](../details/one-prompt-for-gpt-6-astra-136966.md)
 
-<a href="https://x.com/entadion/status/2096320010323136966">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-prompt-for-gpt-6-astra-136966/video-c608f8b3f0ac.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-prompt-for-gpt-6-astra-136966/poster-05933c182cab.webp" alt="One prompt for GPT-6 Astra. result preview" width="700" />
 </a>
 
@@ -1693,13 +1693,13 @@ I built a simple interactive 3D model of the NVIDIA DGX Spark directly in the br
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Creator-stated
 
-**Source:** [Entadion 🌼](https://x.com/entadion/status/2096320010323136966) · [Original post and result](https://x.com/entadion/status/2096320010323136966) · [Full evidence and rights notes](../details/one-prompt-for-gpt-6-astra-136966.md)
+**Source:** Entadion 🌼 · [Full evidence and rights notes](../details/one-prompt-for-gpt-6-astra-136966.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-prompt-for-gpt-6-astra-136966/video-c608f8b3f0ac.webm)
 
 ---
 
 #### 52. [@OpenAIDevs I asked GPT-6 Astra to build a Gothic cathedral with Three.js and Blender.](../details/openaidevs-i-asked-gpt-6-astra-to-build-a-gothic-cathedral-with-684156.md)
 
-<a href="https://x.com/chloeww0426/status/2096606326692684156">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/openaidevs-i-asked-gpt-6-astra-to-build-a-gothic-cathedral-with-684156/video-c56e76396519.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/openaidevs-i-asked-gpt-6-astra-to-build-a-gothic-cathedral-with-684156/poster-fab167d703da.webp" alt="@OpenAIDevs I asked GPT-6 Astra to build a Gothic cathedral with Three.js and Blender. result preview" width="700" />
 </a>
 
@@ -1716,13 +1716,13 @@ I built a simple interactive 3D model of the NVIDIA DGX Spark directly in the br
 
 **Model:** GPT-6 Astra · **Engine:** Blender + Three.js · **Prompt fidelity:** Creator-stated
 
-**Source:** [Yi](https://x.com/chloeww0426/status/2096606326692684156) · [Original post and result](https://x.com/chloeww0426/status/2096606326692684156) · [Full evidence and rights notes](../details/openaidevs-i-asked-gpt-6-astra-to-build-a-gothic-cathedral-with-684156.md)
+**Source:** Yi · [Full evidence and rights notes](../details/openaidevs-i-asked-gpt-6-astra-to-build-a-gothic-cathedral-with-684156.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/openaidevs-i-asked-gpt-6-astra-to-build-a-gothic-cathedral-with-684156/video-c56e76396519.webm)
 
 ---
 
 #### 53. [SOMEBODY ASKED GPT-6 ASTRA FOR AN ANATOMY SITE AND GOT 2,234 SEPARATELY MODELED BODY PARTS BACK](../details/somebody-asked-gpt-6-astra-for-an-anatomy-site-and-got-2-493515.md)
 
-<a href="https://x.com/slash1sol/status/2096951082685493515">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/somebody-asked-gpt-6-astra-for-an-anatomy-site-and-got-2-493515/video-05e7c96c5c97.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/somebody-asked-gpt-6-astra-for-an-anatomy-site-and-got-2-493515/poster-27a6255ae0fc.webp" alt="SOMEBODY ASKED GPT-6 ASTRA FOR AN ANATOMY SITE AND GOT 2,234 SEPARATELY MODELED BODY PARTS BACK result preview" width="700" />
 </a>
 
@@ -1740,13 +1740,13 @@ SOMEBODY ASKED GPT-6 ASTRA FOR AN ANATOMY SITE AND GOT 2,234 SEPARATELY MODELED 
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Source-stated
 
-**Source:** [slash1s](https://x.com/slash1sol/status/2096951082685493515) · [Original post and result](https://x.com/slash1sol/status/2096951082685493515) · [Full evidence and rights notes](../details/somebody-asked-gpt-6-astra-for-an-anatomy-site-and-got-2-493515.md)
+**Source:** slash1s · [Full evidence and rights notes](../details/somebody-asked-gpt-6-astra-for-an-anatomy-site-and-got-2-493515.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/somebody-asked-gpt-6-astra-for-an-anatomy-site-and-got-2-493515/video-05e7c96c5c97.webm)
 
 ---
 
 #### 54. [Someone told GPT-6 Astra to recreate CS2 in Three.js with basically one prompt](../details/someone-told-gpt-6-astra-to-recreate-cs2-in-three-js-with-749494.md)
 
-<a href="https://x.com/cs2files/status/2096526852097749494">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/someone-told-gpt-6-astra-to-recreate-cs2-in-three-js-with-749494/video-7f93ca2f5e23.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/someone-told-gpt-6-astra-to-recreate-cs2-in-three-js-with-749494/poster-424dc4eef72b.webp" alt="Someone told GPT-6 Astra to recreate CS2 in Three.js with basically one prompt result preview" width="700" />
 </a>
 
@@ -1763,13 +1763,13 @@ make me cs2 in three.js, make no mistakes.
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Verbatim
 
-**Source:** [CS2 Files](https://x.com/cs2files/status/2096526852097749494) · [Original post and result](https://x.com/cs2files/status/2096526852097749494) · [Full evidence and rights notes](../details/someone-told-gpt-6-astra-to-recreate-cs2-in-three-js-with-749494.md)
+**Source:** CS2 Files · [Full evidence and rights notes](../details/someone-told-gpt-6-astra-to-recreate-cs2-in-three-js-with-749494.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/someone-told-gpt-6-astra-to-recreate-cs2-in-three-js-with-749494/video-7f93ca2f5e23.webm)
 
 ---
 
 #### 55. [Tested GPT 6 Astra vs Fable 5.1 head to head on the exact same Ramayana-inspired @threejs one sh](../details/tested-gpt-6-astra-vs-fable-5-1-head-to-head-on-860866.md)
 
-<a href="https://x.com/BuildFastWithAI/status/2096612209912860866">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/tested-gpt-6-astra-vs-fable-5-1-head-to-head-on-860866/video-e597e4bc1748.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/tested-gpt-6-astra-vs-fable-5-1-head-to-head-on-860866/poster-664aaf6b2d5d.webp" alt="Tested GPT 6 Astra vs Fable 5.1 head to head on the exact same Ramayana-inspired @threejs one sh result preview" width="700" />
 </a>
 
@@ -1786,13 +1786,13 @@ Tested GPT 6 Astra vs Fable 5.1 head to head on the exact same Ramayana-inspired
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Source-stated
 
-**Source:** [Build Fast with AI](https://x.com/BuildFastWithAI/status/2096612209912860866) · [Original post and result](https://x.com/BuildFastWithAI/status/2096612209912860866) · [Full evidence and rights notes](../details/tested-gpt-6-astra-vs-fable-5-1-head-to-head-on-860866.md)
+**Source:** Build Fast with AI · [Full evidence and rights notes](../details/tested-gpt-6-astra-vs-fable-5-1-head-to-head-on-860866.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/tested-gpt-6-astra-vs-fable-5-1-head-to-head-on-860866/video-e597e4bc1748.webm)
 
 ---
 
 #### 56. [This impressed me: I asked GPT-6 Astra to turn Zork (the classic 1977 text adventure) into a ful](../details/this-impressed-me-i-asked-gpt-6-astra-to-turn-zork-the-722620.md)
 
-<a href="https://x.com/emollick/status/2096047660662722620">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/this-impressed-me-i-asked-gpt-6-astra-to-turn-zork-the-722620/video-eb5e8ce105e7.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/this-impressed-me-i-asked-gpt-6-astra-to-turn-zork-the-722620/poster-8f7766175db1.webp" alt="This impressed me: I asked GPT-6 Astra to turn Zork (the classic 1977 text adventure) into a ful result preview" width="700" />
 </a>
 
@@ -1809,13 +1809,13 @@ This impressed me: I asked GPT-6 Astra to turn Zork (the classic 1977 text adven
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Creator-stated
 
-**Source:** [Ethan Mollick](https://x.com/emollick/status/2096047660662722620) · [Original post and result](https://x.com/emollick/status/2096047660662722620) · [Full evidence and rights notes](../details/this-impressed-me-i-asked-gpt-6-astra-to-turn-zork-the-722620.md)
+**Source:** Ethan Mollick · [Full evidence and rights notes](../details/this-impressed-me-i-asked-gpt-6-astra-to-turn-zork-the-722620.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/this-impressed-me-i-asked-gpt-6-astra-to-turn-zork-the-722620/video-eb5e8ce105e7.webm)
 
 ---
 
 #### 57. [Two words: Blown. Away.](../details/two-words-blown-away-321011.md)
 
-<a href="https://x.com/AestherML/status/2097028209271321011">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/two-words-blown-away-321011/video-8ec2fe937531.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/two-words-blown-away-321011/poster-a3ce23ce5727.webp" alt="Two words: Blown. Away. result preview" width="700" />
 </a>
 
@@ -1832,13 +1832,13 @@ I asked GPT-6 Astra to generate a 3D model of the American M1A1, Hellcat TD, Bra
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Creator-stated
 
-**Source:** [Aesther](https://x.com/AestherML/status/2097028209271321011) · [Original post and result](https://x.com/AestherML/status/2097028209271321011) · [Full evidence and rights notes](../details/two-words-blown-away-321011.md)
+**Source:** Aesther · [Full evidence and rights notes](../details/two-words-blown-away-321011.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/two-words-blown-away-321011/video-8ec2fe937531.webm)
 
 ---
 
 #### 58. [We asked GPT-6 Astra to build an interactive 3D model of a ship engine.](../details/we-asked-gpt-6-astra-to-build-an-interactive-3d-model-of-784703.md)
 
-<a href="https://x.com/higgsfield_ai/status/2097079590254784703">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/we-asked-gpt-6-astra-to-build-an-interactive-3d-model-of-784703/video-92e67d393368.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/we-asked-gpt-6-astra-to-build-an-interactive-3d-model-of-784703/poster-02ae88b59eac.webp" alt="We asked GPT-6 Astra to build an interactive 3D model of a ship engine. result preview" width="700" />
 </a>
 
@@ -1855,13 +1855,13 @@ We asked GPT-6 Astra to build an interactive 3D model of a ship engine.
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Creator-stated
 
-**Source:** [Higgsfield AI 🧩](https://x.com/higgsfield_ai/status/2097079590254784703) · [Original post and result](https://x.com/higgsfield_ai/status/2097079590254784703) · [Full evidence and rights notes](../details/we-asked-gpt-6-astra-to-build-an-interactive-3d-model-of-784703.md)
+**Source:** Higgsfield AI 🧩 · [Full evidence and rights notes](../details/we-asked-gpt-6-astra-to-build-an-interactive-3d-model-of-784703.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/we-asked-gpt-6-astra-to-build-an-interactive-3d-model-of-784703/video-92e67d393368.webm)
 
 ---
 
 #### 59. [You know I had to do it!!](../details/you-know-i-had-to-do-it-450021.md)
 
-<a href="https://x.com/goncalo_canhoto/status/2096298425914450021">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/you-know-i-had-to-do-it-450021/video-ad270767c086.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/you-know-i-had-to-do-it-450021/poster-31c825fc88af.webp" alt="You know I had to do it!! result preview" width="700" />
 </a>
 
@@ -1878,6 +1878,6 @@ gpt-6-astra (High), one prompt, Terreiro do Paço in Lisbon (Blender, not Three.
 
 **Model:** GPT-6 Astra · **Engine:** Blender + Three.js · **Prompt fidelity:** Source-stated
 
-**Source:** [Gonçalo Canhoto 🇵🇹](https://x.com/goncalo_canhoto/status/2096298425914450021) · [Original post and result](https://x.com/goncalo_canhoto/status/2096298425914450021) · [Full evidence and rights notes](../details/you-know-i-had-to-do-it-450021.md)
+**Source:** Gonçalo Canhoto 🇵🇹 · [Full evidence and rights notes](../details/you-know-i-had-to-do-it-450021.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/you-know-i-had-to-do-it-450021/video-ad270767c086.webm)
 
 ---

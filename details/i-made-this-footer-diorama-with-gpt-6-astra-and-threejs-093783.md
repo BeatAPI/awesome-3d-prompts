@@ -2,7 +2,7 @@
 
 # I made this footer diorama with GPT-6 Astra and @threejs
 
-<a href="https://x.com/EmilHovv/status/2096950384485093783">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-made-this-footer-diorama-with-gpt-6-astra-and-threejs-093783/video-d181eb453435.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-made-this-footer-diorama-with-gpt-6-astra-and-threejs-093783/poster-a9b5d0b0cb45.webp" alt="I made this footer diorama with GPT-6 Astra and @threejs result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I made this footer diorama with GPT-6 Astra and @threejs
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Emil](https://x.com/EmilHovv/status/2096950384485093783)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Emil
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I made this footer diorama with GPT-6 Astra and @threejs
 I made this footer diorama with GPT-6 Astra and @threejs
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/EmilHovv/status/2096950384485093783)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-made-this-footer-diorama-with-gpt-6-astra-and-threejs-093783/poster-a9b5d0b0cb45.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-made-this-footer-diorama-with-gpt-6-astra-and-threejs-093783/video-d181eb453435.webm)
 

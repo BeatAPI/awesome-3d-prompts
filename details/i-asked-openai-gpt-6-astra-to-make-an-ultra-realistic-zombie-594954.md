@@ -2,7 +2,7 @@
 
 # I asked @OpenAI GPT-6 Astra to make an ultra realistic zombie open world game and this is all th
 
-<a href="https://x.com/StackedTimes/status/2096533017556594954">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-openai-gpt-6-astra-to-make-an-ultra-realistic-zombie-594954/video-a0b68d43b24b.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-openai-gpt-6-astra-to-make-an-ultra-realistic-zombie-594954/poster-f446371993ef.webp" alt="I asked @OpenAI GPT-6 Astra to make an ultra realistic zombie open world game and this is all th result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked @OpenAI GPT-6 Astra to make an ultra realistic zombie open world game an
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Stacked Times](https://x.com/StackedTimes/status/2096533017556594954)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Stacked Times
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I asked @OpenAI GPT-6 Astra to make an ultra realistic zombie open world game an
 I asked @OpenAI GPT-6 Astra to make an ultra realistic zombie open world game and this is all that its able produce.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/StackedTimes/status/2096533017556594954)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-openai-gpt-6-astra-to-make-an-ultra-realistic-zombie-594954/poster-f446371993ef.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-openai-gpt-6-astra-to-make-an-ultra-realistic-zombie-594954/video-a0b68d43b24b.webm)
 

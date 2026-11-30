@@ -2,7 +2,7 @@
 
 # I asked Chat GPT 6 Astra to make me a Zelda video game, the result is mesmerizing, we are cooked…
 
-<a href="https://x.com/enraje/status/2096964523118739953">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-chat-gpt-6-astra-to-make-me-a-zelda-video-739953/video-1c4e7fff6e09.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-chat-gpt-6-astra-to-make-me-a-zelda-video-739953/poster-ef5989f07cc0.webp" alt="I asked Chat GPT 6 Astra to make me a Zelda video game, the result is mesmerizing, we are cooked… result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked Chat GPT 6 Astra to make me a Zelda video game, the result is mesmerizin
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Enrajé](https://x.com/enraje/status/2096964523118739953)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Enrajé
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I asked Chat GPT 6 Astra to make me a Zelda video game, the result is mesmerizin
 I asked Chat GPT 6 Astra to make me a Zelda video game, the result is mesmerizing, we are cooked…
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/enraje/status/2096964523118739953)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-chat-gpt-6-astra-to-make-me-a-zelda-video-739953/poster-ef5989f07cc0.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-chat-gpt-6-astra-to-make-me-a-zelda-video-739953/video-1c4e7fff6e09.webm)
 

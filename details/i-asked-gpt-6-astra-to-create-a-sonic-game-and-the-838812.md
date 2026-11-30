@@ -2,7 +2,7 @@
 
 # I asked GPT-6 Astra to create a sonic game, and the results are horrible!
 
-<a href="https://x.com/H3LLSLAYER/status/2097156068631838812">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-create-a-sonic-game-and-the-838812/video-efd6680c5e34.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-create-a-sonic-game-and-the-838812/poster-3a354788b010.webp" alt="I asked GPT-6 Astra to create a sonic game, and the results are horrible! result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked GPT-6 Astra to create a sonic game, and the results are horrible!
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [𝑅𝒜𝐿𝒮𝐸𝐼 (takeover](https://x.com/H3LLSLAYER/status/2097156068631838812)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** 𝑅𝒜𝐿𝒮𝐸𝐼 (takeover
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I asked GPT-6 Astra to create a sonic game, and the results are horrible!
 I asked GPT-6 Astra to create a sonic game, and the results are horrible!
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/H3LLSLAYER/status/2097156068631838812)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-create-a-sonic-game-and-the-838812/poster-3a354788b010.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-create-a-sonic-game-and-the-838812/video-efd6680c5e34.webm)
 

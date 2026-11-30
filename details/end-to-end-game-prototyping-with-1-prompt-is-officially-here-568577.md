@@ -2,7 +2,7 @@
 
 # ⚡ End-to-end game prototyping with 1 prompt is officially here.
 
-<a href="https://x.com/dasepmochly/status/2096134318544568577">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/end-to-end-game-prototyping-with-1-prompt-is-officially-here-568577/video-f704bd1a53a4.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/end-to-end-game-prototyping-with-1-prompt-is-officially-here-568577/poster-04f6d40198fe.webp" alt="⚡ End-to-end game prototyping with 1 prompt is officially here. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Dasep Moch Luay](https://x.com/dasepmochly/status/2096134318544568577)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Dasep Moch Luay
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@
 One-Prompt Game Pipeline: You type a game concept, and the agentic system plans the mechanics, generates the level assets, and structures the game logic end-to-end.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/dasepmochly/status/2096134318544568577)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/end-to-end-game-prototyping-with-1-prompt-is-officially-here-568577/poster-04f6d40198fe.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/end-to-end-game-prototyping-with-1-prompt-is-officially-here-568577/video-f704bd1a53a4.webm)
 

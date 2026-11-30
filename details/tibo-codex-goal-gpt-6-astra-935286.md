@@ -2,7 +2,7 @@
 
 # 昨晚睡前看到 Tibo 说 codex 又要重置了，就 /goal 了一个，让 GPT 6 Astra 做一款养羊的模拟养成游戏。
 
-<a href="https://x.com/songkeys/status/2097231024375935286">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/tibo-codex-goal-gpt-6-astra-935286/video-ac56c07183d9.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/tibo-codex-goal-gpt-6-astra-935286/poster-26d8af4e9069.webp" alt="昨晚睡前看到 Tibo 说 codex 又要重置了，就 /goal 了一个，让 GPT 6 Astra 做一款养羊的模拟养成游戏。 result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [songkeys 🐿️🦋@song.work](https://x.com/songkeys/status/2097231024375935286)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** songkeys 🐿️🦋@song.work
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@
 于是又让它用游戏画面做了支宣传片，游戏叫「小羊慢慢」。
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/songkeys/status/2097231024375935286)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/tibo-codex-goal-gpt-6-astra-935286/poster-26d8af4e9069.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/tibo-codex-goal-gpt-6-astra-935286/video-ac56c07183d9.webm)
 

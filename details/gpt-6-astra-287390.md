@@ -2,7 +2,7 @@
 
 # GPT-6 Astraが完全自動でポン出し
 
-<a href="https://x.com/gagarot200/status/2095789680931287390">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-287390/video-3815b7e4ac1c.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-287390/poster-b776b7ebfe2d.webp" alt="GPT-6 Astraが完全自動でポン出し result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astraが完全自動でポン出し
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [ガガロット](https://x.com/gagarot200/status/2095789680931287390)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** ガガロット
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 Astraが完全自動でポン出し
 基本的にやることは「こんなゲームを作って」と
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/gagarot200/status/2095789680931287390)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-287390/poster-b776b7ebfe2d.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-287390/video-3815b7e4ac1c.webm)
 

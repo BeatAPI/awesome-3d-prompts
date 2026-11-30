@@ -2,7 +2,7 @@
 
 # I used GPT-6 Astra to create a 3D website that pulls apart the humanoid anatomy into 1,168 CAD c
 
-<a href="https://x.com/michellelsun/status/2097064000806896065">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-create-a-3d-website-that-pulls-896065/video-b31e2a966eca.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-create-a-3d-website-that-pulls-896065/poster-f35171e4776a.webp" alt="I used GPT-6 Astra to create a 3D website that pulls apart the humanoid anatomy into 1,168 CAD c result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I used GPT-6 Astra to create a 3D website that pulls apart the humanoid anatomy 
 - **Category:** CAD & 3D Printing
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Michelle Sun](https://x.com/michellelsun/status/2097064000806896065)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Michelle Sun
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I used GPT-6 Astra to create a 3D website that pulls apart the humanoid anatomy 
 I used GPT-6 Astra to create a 3D website that pulls apart the humanoid anatomy into 1,168 CAD components!
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/michellelsun/status/2097064000806896065)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-create-a-3d-website-that-pulls-896065/poster-f35171e4776a.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-create-a-3d-website-that-pulls-896065/video-b31e2a966eca.webm)
 

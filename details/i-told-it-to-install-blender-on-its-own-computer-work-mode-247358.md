@@ -2,7 +2,7 @@
 
 # I told it to install Blender on its own computer (Work mode) and then make Furina renders in VHS
 
-<a href="https://x.com/hunoematic/status/2097231837630247358">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-told-it-to-install-blender-on-its-own-computer-work-mode-247358/image-af32766ebde2.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-told-it-to-install-blender-on-its-own-computer-work-mode-247358/image-af32766ebde2.webp" alt="I told it to install Blender on its own computer (Work mode) and then make Furina renders in VHS result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I told it to install Blender on its own computer (Work mode) and then make Furin
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Hunter](https://x.com/hunoematic/status/2097231837630247358)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Hunter
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I told it to install Blender on its own computer (Work mode) and then make Furin
 I told it to install Blender on its own computer (Work mode) and then make Furina renders in VHS style.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/hunoematic/status/2097231837630247358)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-told-it-to-install-blender-on-its-own-computer-work-mode-247358/image-af32766ebde2.webp)
 
 ## Run it with GPT-6 Astra
 

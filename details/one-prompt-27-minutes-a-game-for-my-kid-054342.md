@@ -2,7 +2,7 @@
 
 # One prompt. 27 minutes. A game for my kid
 
-<a href="https://x.com/imoutoftokensFR/status/2096202083561054342">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-prompt-27-minutes-a-game-for-my-kid-054342/video-b211b3944f64.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-prompt-27-minutes-a-game-for-my-kid-054342/poster-d07441f85b47.webp" alt="One prompt. 27 minutes. A game for my kid result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ One prompt. 27 minutes. A game for my kid
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [imoutoftokens](https://x.com/imoutoftokensFR/status/2096202083561054342)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** imoutoftokens
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ One prompt. 27 minutes. A game for my kid
 Make a game for my 3-year-old. He loves kinetic sand, trucks and dinosaurs.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/imoutoftokensFR/status/2096202083561054342)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-prompt-27-minutes-a-game-for-my-kid-054342/poster-d07441f85b47.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-prompt-27-minutes-a-game-for-my-kid-054342/video-b211b3944f64.webm)
 

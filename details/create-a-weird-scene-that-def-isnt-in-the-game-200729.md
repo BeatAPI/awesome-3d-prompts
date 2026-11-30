@@ -2,7 +2,7 @@
 
 # create a weird scene that def isnt in the game
 
-<a href="https://x.com/wade_zhou/status/2096702586141200729">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/create-a-weird-scene-that-def-isnt-in-the-game-200729/video-438914cda4e4.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/create-a-weird-scene-that-def-isnt-in-the-game-200729/poster-225a476fe710.webp" alt="create a weird scene that def isnt in the game result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ create a weird scene that def isnt in the game
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Wade Zhou](https://x.com/wade_zhou/status/2096702586141200729)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Wade Zhou
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ create a weird scene that def isnt in the game
 create a weird scene that def isnt in the game
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/wade_zhou/status/2096702586141200729)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/create-a-weird-scene-that-def-isnt-in-the-game-200729/poster-225a476fe710.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/create-a-weird-scene-that-def-isnt-in-the-game-200729/video-438914cda4e4.webm)
 

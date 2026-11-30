@@ -2,7 +2,7 @@
 
 # you can now bring your dielines to life with GPT 6 Astra
 
-<a href="https://x.com/Salmaaboukarr/status/2096612394281603144">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/you-can-now-bring-your-dielines-to-life-with-gpt-6-astra-603144/image-1a555a92d8e4.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/you-can-now-bring-your-dielines-to-life-with-gpt-6-astra-603144/image-1a555a92d8e4.webp" alt="you can now bring your dielines to life with GPT 6 Astra result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ you can now bring your dielines to life with GPT 6 Astra
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Salma](https://x.com/Salmaaboukarr/status/2096612394281603144)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Salma
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -46,9 +46,9 @@ Include:
 Match the proportions and outlines of the supplied image. Because no numeric dimensions are provided, use provisional dimensions of 300 × 300 × 95 mm for the assembled box. Make these dimensions easy to change and identify them as assumptions.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/Salmaaboukarr/status/2096612394281603144)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/you-can-now-bring-your-dielines-to-life-with-gpt-6-astra-603144/image-1a555a92d8e4.webp)
 
 ## Run it with GPT-6 Astra
 

@@ -2,7 +2,7 @@
 
 # asked GPT 6 Astra to recreate the 2017 Roblox Anthem Trailer in Blender.
 
-<a href="https://x.com/LeftWingFash/status/2097193662283161673">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-recreate-the-2017-roblox-anthem-trailer-in-161673/video-29b10efc02bd.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-recreate-the-2017-roblox-anthem-trailer-in-161673/poster-a74206d80996.webp" alt="asked GPT 6 Astra to recreate the 2017 Roblox Anthem Trailer in Blender. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ asked GPT 6 Astra to recreate the 2017 Roblox Anthem Trailer in Blender.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [HeIsTrollingLolEhmmRofl ☭ᛦ](https://x.com/LeftWingFash/status/2097193662283161673)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** HeIsTrollingLolEhmmRofl ☭ᛦ
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ asked GPT 6 Astra to recreate the 2017 Roblox Anthem Trailer in Blender.
 asked GPT 6 Astra to recreate the 2017 Roblox Anthem Trailer in Blender.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/LeftWingFash/status/2097193662283161673)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-recreate-the-2017-roblox-anthem-trailer-in-161673/poster-a74206d80996.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-recreate-the-2017-roblox-anthem-trailer-in-161673/video-29b10efc02bd.webm)
 

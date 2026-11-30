@@ -2,7 +2,7 @@
 
 # 🐻 GUMMY BEAR EAT &amp; GROW
 
-<a href="https://x.com/victoriawu77/status/2097222359929503797">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gummy-bear-eat-amp-grow-503797/video-9fdf4c7e3c8f.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gummy-bear-eat-amp-grow-503797/poster-8fb179a1347b.webp" alt="🐻 GUMMY BEAR EAT &amp;amp; GROW result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@
 - **Category:** Web 3D
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Victoria Wu](https://x.com/victoriawu77/status/2097222359929503797)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Victoria Wu
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@
 I basically just told Astra: make a gummy bear with a jelly-like material, turn it into an Eat & Grow game, and give the whole thing a sweet dessert vibe.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/victoriawu77/status/2097222359929503797)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gummy-bear-eat-amp-grow-503797/poster-8fb179a1347b.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gummy-bear-eat-amp-grow-503797/video-9fdf4c7e3c8f.webm)
 

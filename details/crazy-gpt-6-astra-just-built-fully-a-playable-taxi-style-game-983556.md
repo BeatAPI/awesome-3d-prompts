@@ -2,7 +2,7 @@
 
 # Crazy, GPT-6 Astra just built fully a playable Taxi-style game from one prompt. 😭
 
-<a href="https://x.com/0x0SojalSec/status/2096744284963983556">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/crazy-gpt-6-astra-just-built-fully-a-playable-taxi-style-game-983556/video-5d2ff299adcf.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/crazy-gpt-6-astra-just-built-fully-a-playable-taxi-style-game-983556/poster-ae8b4e81be8c.webp" alt="Crazy, GPT-6 Astra just built fully a playable Taxi-style game from one prompt. 😭 result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ Crazy, GPT-6 Astra just built fully a playable Taxi-style game from one prompt. 
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Md Ismail Šojal 🕷️](https://x.com/0x0SojalSec/status/2096744284963983556)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Md Ismail Šojal 🕷️
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ Crazy, GPT-6 Astra just built fully a playable Taxi-style game from one prompt. 
 Crazy, GPT-6 Astra just built fully a playable Taxi-style game from one prompt.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/0x0SojalSec/status/2096744284963983556)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/crazy-gpt-6-astra-just-built-fully-a-playable-taxi-style-game-983556/poster-ae8b4e81be8c.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/crazy-gpt-6-astra-just-built-fully-a-playable-taxi-style-game-983556/video-5d2ff299adcf.webm)
 

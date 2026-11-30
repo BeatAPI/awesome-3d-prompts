@@ -2,7 +2,7 @@
 
 # GPT-6 Astra got one prompt and came back with an A380 sitting inside Blender.
 
-<a href="https://x.com/irinatoxi/status/2095991176411119919">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-got-one-prompt-and-came-back-with-an-a380-119919/video-ad50a46f6569.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-got-one-prompt-and-came-back-with-an-a380-119919/poster-ac12d2c85433.webp" alt="GPT-6 Astra got one prompt and came back with an A380 sitting inside Blender. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra got one prompt and came back with an A380 sitting inside Blender.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Rina](https://x.com/irinatoxi/status/2095991176411119919)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Rina
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 Astra got one prompt and came back with an A380 sitting inside Blender.
 GPT-6 Astra got one prompt and came back with an A380 sitting inside Blender.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/irinatoxi/status/2095991176411119919)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-got-one-prompt-and-came-back-with-an-a380-119919/poster-ac12d2c85433.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-got-one-prompt-and-came-back-with-an-a380-119919/video-ad50a46f6569.webm)
 

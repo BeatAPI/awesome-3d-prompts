@@ -2,7 +2,7 @@
 
 # I asked GPT-6 Astra to build me a virtual piano in Three.js
 
-<a href="https://x.com/Dana_CRN/status/2096629414414970882">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-me-a-virtual-piano-in-970882/video-200bdcb040c1.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-me-a-virtual-piano-in-970882/poster-98e1cdf626e5.webp" alt="I asked GPT-6 Astra to build me a virtual piano in Three.js result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked GPT-6 Astra to build me a virtual piano in Three.js
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Dana C](https://x.com/Dana_CRN/status/2096629414414970882)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Dana C
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I asked GPT-6 Astra to build me a virtual piano in Three.js
 I asked GPT-6 Astra to build me a virtual piano in Three.js.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/Dana_CRN/status/2096629414414970882)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-me-a-virtual-piano-in-970882/poster-98e1cdf626e5.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-me-a-virtual-piano-in-970882/video-200bdcb040c1.webm)
 

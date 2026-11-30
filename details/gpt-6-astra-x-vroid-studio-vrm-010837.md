@@ -2,7 +2,7 @@
 
 # GPT-6 Astra x VRoid Studio でVRM作成をおためし中
 
-<a href="https://x.com/npaka123/status/2096435985425010837">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-x-vroid-studio-vrm-010837/video-9a98611a43bc.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-x-vroid-studio-vrm-010837/poster-409477c31553.webp" alt="GPT-6 Astra x VRoid Studio でVRM作成をおためし中 result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra x VRoid Studio でVRM作成をおためし中
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [布留川英一 / Hidekazu Furukawa](https://x.com/npaka123/status/2096435985425010837)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** 布留川英一 / Hidekazu Furukawa
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 Astra x VRoid Studio でVRM作成をおためし中
 添付画像を参照し、VRoid Studio を使って、キャラクターをを可能な限り忠実に再現してください
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/npaka123/status/2096435985425010837)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-x-vroid-studio-vrm-010837/poster-409477c31553.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-x-vroid-studio-vrm-010837/video-9a98611a43bc.webm)
 

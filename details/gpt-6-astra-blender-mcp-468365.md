@@ -2,7 +2,7 @@
 
 # GPT-6 Astra ✖️ Blender MCP
 
-<a href="https://x.com/KanaWorks_AI/status/2097153139795468365">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-blender-mcp-468365/video-a183e99279de.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-blender-mcp-468365/poster-ae2a7722c02a.webp" alt="GPT-6 Astra ✖️ Blender MCP result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra ✖️ Blender MCP
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [KANA｜東京AI映像](https://x.com/KanaWorks_AI/status/2097153139795468365)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** KANA｜東京AI映像
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -41,9 +41,9 @@ Final deliverables:
 A fully rendered animation and an editable Blender 3D project file. All objects, components, collections, materials, and major scene elements must be clearly, consistently, and professionally named and organized.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/KanaWorks_AI/status/2097153139795468365)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-blender-mcp-468365/poster-ae2a7722c02a.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-blender-mcp-468365/video-a183e99279de.webm)
 

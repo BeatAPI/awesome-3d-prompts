@@ -2,7 +2,7 @@
 
 # GPT-6 Astra proved LLMs can build in Blender.
 
-<a href="https://x.com/Craft3dApp/status/2096892270851346904">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-proved-llms-can-build-in-blender-346904/video-9f5718210edf.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-proved-llms-can-build-in-blender-346904/poster-4f25f28b9017.webp" alt="GPT-6 Astra proved LLMs can build in Blender. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra proved LLMs can build in Blender.
 - **Category:** Web 3D
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Craft3d](https://x.com/Craft3dApp/status/2096892270851346904)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Craft3d
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 Astra proved LLMs can build in Blender.
 This tower: one prompt → editable Three.js/GLB, with parts and materials → keep iterating by chat.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/Craft3dApp/status/2096892270851346904)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-proved-llms-can-build-in-blender-346904/poster-4f25f28b9017.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-proved-llms-can-build-in-blender-346904/video-9f5718210edf.webm)
 

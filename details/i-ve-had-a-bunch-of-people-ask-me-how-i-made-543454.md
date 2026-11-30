@@ -2,7 +2,7 @@
 
 # I've had a bunch of people ask me how I made this
 
-<a href="https://x.com/adamlyttleapps/status/2096558995494543454">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-ve-had-a-bunch-of-people-ask-me-how-i-made-543454/image-248c6326df69.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-ve-had-a-bunch-of-people-ask-me-how-i-made-543454/image-248c6326df69.webp" alt="I've had a bunch of people ask me how I made this result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I've had a bunch of people ask me how I made this
 - **Category:** Game Engines
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Adam Lyttle](https://x.com/adamlyttleapps/status/2096558995494543454)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Adam Lyttle
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I've had a bunch of people ask me how I made this
 turn this sketch into a photorealistic Unreal engine generated game scene from an AAA game studio. its a subway station looking straight down the walkway between the platforms with trains on either platform. load baring pillars and the stairwell ahead that takes you to the subway above
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/adamlyttleapps/status/2096558995494543454)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-ve-had-a-bunch-of-people-ask-me-how-i-made-543454/image-248c6326df69.webp)
 
 ## Run it with GPT-6 Astra
 

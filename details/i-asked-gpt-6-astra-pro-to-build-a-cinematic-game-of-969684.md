@@ -2,7 +2,7 @@
 
 # I asked GPT-6 Astra Pro to build a cinematic Game of Thrones journey
 
-<a href="https://x.com/wrzemieniuk/status/2096005621115969684">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-pro-to-build-a-cinematic-game-of-969684/image-70d07ee4ebe2.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-pro-to-build-a-cinematic-game-of-969684/image-70d07ee4ebe2.webp" alt="I asked GPT-6 Astra Pro to build a cinematic Game of Thrones journey result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked GPT-6 Astra Pro to build a cinematic Game of Thrones journey
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Wojtek Rzemieniuk](https://x.com/wrzemieniuk/status/2096005621115969684)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Wojtek Rzemieniuk
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I asked GPT-6 Astra Pro to build a cinematic Game of Thrones journey
 I asked GPT-6 Astra Pro to build a cinematic Game of Thrones journey.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/wrzemieniuk/status/2096005621115969684)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-pro-to-build-a-cinematic-game-of-969684/image-70d07ee4ebe2.webp)
 
 ## Run it with GPT-6 Astra
 

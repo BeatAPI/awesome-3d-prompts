@@ -2,7 +2,7 @@
 
 # GPT-6 ASTRA STRUGGLES WITH A FLIGHT SIMULATOR 😭
 
-<a href="https://x.com/adxtyahq/status/2096236137266512181">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-struggles-with-a-flight-simulator-512181/video-d243e36f2cf1.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-struggles-with-a-flight-simulator-512181/poster-8005a1b84096.webp" alt="GPT-6 ASTRA STRUGGLES WITH A FLIGHT SIMULATOR 😭 result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 ASTRA STRUGGLES WITH A FLIGHT SIMULATOR 😭
 - **Category:** Web 3D
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [aditya](https://x.com/adxtyahq/status/2096236137266512181)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** aditya
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -62,9 +62,9 @@ START + RESULTS
 Create a start screen with:
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/adxtyahq/status/2096236137266512181)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-struggles-with-a-flight-simulator-512181/poster-8005a1b84096.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-struggles-with-a-flight-simulator-512181/video-d243e36f2cf1.webm)
 

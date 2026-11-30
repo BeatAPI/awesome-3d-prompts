@@ -2,7 +2,7 @@
 
 # GPT 6 Astra is unreal. I modeled my apartment and made it the map of FPS game
 
-<a href="https://x.com/suleymandolaev/status/2097059667931172965">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-unreal-i-modeled-my-apartment-and-made-it-172965/image-3e517b7e4630.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-unreal-i-modeled-my-apartment-and-made-it-172965/image-3e517b7e4630.webp" alt="GPT 6 Astra is unreal. I modeled my apartment and made it the map of FPS game result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT 6 Astra is unreal. I modeled my apartment and made it the map of FPS game
 - **Category:** Game Engines
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Suleyman Dolaev](https://x.com/suleymandolaev/status/2097059667931172965)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Suleyman Dolaev
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT 6 Astra is unreal. I modeled my apartment and made it the map of FPS game
 I modeled my apartment and made it the map of FPS game
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/suleymandolaev/status/2097059667931172965)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-unreal-i-modeled-my-apartment-and-made-it-172965/image-3e517b7e4630.webp)
 
 ## Run it with GPT-6 Astra
 

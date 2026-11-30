@@ -2,7 +2,7 @@
 
 # I asked GPT-6 astra to oneshot the USS Nimitz, Bismarck, and a Spitfire using the blender MCP
 
-<a href="https://x.com/yang_frog/status/2096091253146526155">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-oneshot-the-uss-nimitz-bismarck-and-526155/image-b8488b965e52.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-oneshot-the-uss-nimitz-bismarck-and-526155/image-b8488b965e52.webp" alt="I asked GPT-6 astra to oneshot the USS Nimitz, Bismarck, and a Spitfire using the blender MCP result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked GPT-6 astra to oneshot the USS Nimitz, Bismarck, and a Spitfire using th
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Bill Yang](https://x.com/yang_frog/status/2096091253146526155)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Bill Yang
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I asked GPT-6 astra to oneshot the USS Nimitz, Bismarck, and a Spitfire using th
 I asked GPT-6 astra to oneshot the USS Nimitz, Bismarck, and a Spitfire using the blender MCP.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/yang_frog/status/2096091253146526155)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-oneshot-the-uss-nimitz-bismarck-and-526155/image-b8488b965e52.webp)
 
 ## Run it with GPT-6 Astra
 

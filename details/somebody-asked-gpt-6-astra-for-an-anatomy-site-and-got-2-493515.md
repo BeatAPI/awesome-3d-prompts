@@ -2,7 +2,7 @@
 
 # SOMEBODY ASKED GPT-6 ASTRA FOR AN ANATOMY SITE AND GOT 2,234 SEPARATELY MODELED BODY PARTS BACK
 
-<a href="https://x.com/slash1sol/status/2096951082685493515">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/somebody-asked-gpt-6-astra-for-an-anatomy-site-and-got-2-493515/video-05e7c96c5c97.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/somebody-asked-gpt-6-astra-for-an-anatomy-site-and-got-2-493515/poster-27a6255ae0fc.webp" alt="SOMEBODY ASKED GPT-6 ASTRA FOR AN ANATOMY SITE AND GOT 2,234 SEPARATELY MODELED BODY PARTS BACK result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ SOMEBODY ASKED GPT-6 ASTRA FOR AN ANATOMY SITE AND GOT 2,234 SEPARATELY MODELED 
 - **Category:** Web 3D
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [slash1s](https://x.com/slash1sol/status/2096951082685493515)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** slash1s
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -23,9 +23,9 @@ SOMEBODY ASKED GPT-6 ASTRA FOR AN ANATOMY SITE AND GOT 2,234 SEPARATELY MODELED 
 > An interactive 3D anatomy site you peel back one layer at a time.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/slash1sol/status/2096951082685493515)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/somebody-asked-gpt-6-astra-for-an-anatomy-site-and-got-2-493515/poster-27a6255ae0fc.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/somebody-asked-gpt-6-astra-for-an-anatomy-site-and-got-2-493515/video-05e7c96c5c97.webm)
 

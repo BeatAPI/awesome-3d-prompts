@@ -2,7 +2,7 @@
 
 # GPT 6 Astra took 20 mins to build this clone
 
-<a href="https://x.com/SahilPanhotra/status/2096184406734188768">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-took-20-mins-to-build-this-clone-188768/video-dbb6ed86f90d.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-took-20-mins-to-build-this-clone-188768/poster-f612e8b98504.webp" alt="GPT 6 Astra took 20 mins to build this clone result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT 6 Astra took 20 mins to build this clone
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Sahil Panhotra | Indie Builder](https://x.com/SahilPanhotra/status/2096184406734188768)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Sahil Panhotra | Indie Builder
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT 6 Astra took 20 mins to build this clone
 build subway surfers clone
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/SahilPanhotra/status/2096184406734188768)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-took-20-mins-to-build-this-clone-188768/poster-f612e8b98504.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-took-20-mins-to-build-this-clone-188768/video-dbb6ed86f90d.webm)
 

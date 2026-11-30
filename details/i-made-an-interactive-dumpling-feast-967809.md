@@ -2,7 +2,7 @@
 
 # I made an interactive dumpling feast🥟
 
-<a href="https://x.com/mech_eng_dev/status/2096019217698967809">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-made-an-interactive-dumpling-feast-967809/video-fd77d3ab1d4a.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-made-an-interactive-dumpling-feast-967809/poster-f1860ca30c06.webp" alt="I made an interactive dumpling feast🥟 result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I made an interactive dumpling feast🥟
 - **Category:** Web 3D
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Gürsel Günacar](https://x.com/mech_eng_dev/status/2096019217698967809)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Gürsel Günacar
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -42,9 +42,9 @@ Include a “Record a bite” button that creates a short automatic tasting with
 Use English throughout. Support mobile, keyboard interaction, and reduced motion. Keep assets local and deliver a fully working experience with polished animation and composition.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/mech_eng_dev/status/2096019217698967809)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-made-an-interactive-dumpling-feast-967809/poster-f1860ca30c06.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-made-an-interactive-dumpling-feast-967809/video-fd77d3ab1d4a.webm)
 

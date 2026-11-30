@@ -2,7 +2,7 @@
 
 # I recreated Townscaper with GPT-6 Astra using @threejs  on @happycapyai
 
-<a href="https://x.com/fMinZhou/status/2096923632920572296">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-recreated-townscaper-with-gpt-6-astra-using-threejs-on-happycapyai-572296/video-6580942b590f.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-recreated-townscaper-with-gpt-6-astra-using-threejs-on-happycapyai-572296/poster-07a5d856ba5b.webp" alt="I recreated Townscaper with GPT-6 Astra using @threejs  on @happycapyai result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I recreated Townscaper with GPT-6 Astra using @threejs  on @happycapyai
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Min Zhou](https://x.com/fMinZhou/status/2096923632920572296)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Min Zhou
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I recreated Townscaper with GPT-6 Astra using @threejs  on @happycapyai
 I recreated Townscaper with GPT-6 Astra using @threejs on @happycapyai
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/fMinZhou/status/2096923632920572296)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-recreated-townscaper-with-gpt-6-astra-using-threejs-on-happycapyai-572296/poster-07a5d856ba5b.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-recreated-townscaper-with-gpt-6-astra-using-threejs-on-happycapyai-572296/video-6580942b590f.webm)
 

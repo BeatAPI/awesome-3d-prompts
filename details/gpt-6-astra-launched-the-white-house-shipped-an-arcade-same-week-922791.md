@@ -2,7 +2,7 @@
 
 # GPT-6 Astra launched. The White House shipped an arcade. Same week.
 
-<a href="https://x.com/say_gm_/status/2095898198413922791">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-launched-the-white-house-shipped-an-arcade-same-week-922791/video-e4da0e9e0ded.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-launched-the-white-house-shipped-an-arcade-same-week-922791/poster-5185eccee675.webp" alt="GPT-6 Astra launched. The White House shipped an arcade. Same week. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra launched. The White House shipped an arcade. Same week.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Good Morning](https://x.com/say_gm_/status/2095898198413922791)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Good Morning
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 Astra launched. The White House shipped an arcade. Same week.
 So we gave Claude Fable 5.1 and GPT-6 Astra one prompt each: build a self-playing arcade game for a G7 country.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/say_gm_/status/2095898198413922791)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-launched-the-white-house-shipped-an-arcade-same-week-922791/poster-5185eccee675.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-launched-the-white-house-shipped-an-arcade-same-week-922791/video-e4da0e9e0ded.webm)
 

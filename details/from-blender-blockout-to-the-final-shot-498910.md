@@ -2,7 +2,7 @@
 
 # From Blender blockout to the final shot. 🎬
 
-<a href="https://x.com/Deevid_AI/status/2095919830423498910">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/from-blender-blockout-to-the-final-shot-498910/video-59bfaf93f9e5.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/from-blender-blockout-to-the-final-shot-498910/poster-72c1c7f2f056.webp" alt="From Blender blockout to the final shot. 🎬 result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ From Blender blockout to the final shot. 🎬
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Deevid AI](https://x.com/Deevid_AI/status/2095919830423498910)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Deevid AI
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ From Blender blockout to the final shot. 🎬
 We used GPT-6 Astra to generate the prompt > built the scene in Blender with a simple white-material render > turned it into the final cinematic video with AI.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/Deevid_AI/status/2095919830423498910)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/from-blender-blockout-to-the-final-shot-498910/poster-72c1c7f2f056.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/from-blender-blockout-to-the-final-shot-498910/video-59bfaf93f9e5.webm)
 

@@ -2,7 +2,7 @@
 
 # build me a working 3D scene
 
-<a href="https://x.com/Kinzf2121/status/2097009469016220129">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/build-me-a-working-3d-scene-220129/video-2527e8fe8f0b.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/build-me-a-working-3d-scene-220129/poster-37fe1c7aaa73.webp" alt="build me a working 3D scene result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ build me a working 3D scene
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Danylo Fedorenko](https://x.com/Kinzf2121/status/2097009469016220129)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Danylo Fedorenko
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ build me a working 3D scene
 build me a working 3D scene
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/Kinzf2121/status/2097009469016220129)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/build-me-a-working-3d-scene-220129/poster-37fe1c7aaa73.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/build-me-a-working-3d-scene-220129/video-2527e8fe8f0b.webm)
 

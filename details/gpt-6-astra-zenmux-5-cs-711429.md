@@ -2,7 +2,7 @@
 
 # GPT-6 Astra 上 ZenMux 了。这次我有个很具体的体验：5 小时，复刻 CS。
 
-<a href="https://x.com/XChatScout/status/2096943289190711429">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-zenmux-5-cs-711429/video-b6507a7cb833.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-zenmux-5-cs-711429/poster-c4d2301da44c.webp" alt="GPT-6 Astra 上 ZenMux 了。这次我有个很具体的体验：5 小时，复刻 CS。 result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra 上 ZenMux 了。这次我有个很具体的体验：5 小时，复�
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Hello AI with Jia](https://x.com/XChatScout/status/2096943289190711429)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Hello AI with Jia
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -23,9 +23,9 @@ GPT-6 Astra 上 ZenMux 了。这次我有个很具体的体验：5 小时，复�
 复刻游戏也挺适合拿来测 coding。目标明确，有现成的参考，最后还得亲自上手验收。代码交出来以后，功能能不能一起跑、改完这里会不会影响那里，都得在实际操作里过一遍。微调那十来轮，本身也是测试的一部分。
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/XChatScout/status/2096943289190711429)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-zenmux-5-cs-711429/poster-c4d2301da44c.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-zenmux-5-cs-711429/video-b6507a7cb833.webm)
 

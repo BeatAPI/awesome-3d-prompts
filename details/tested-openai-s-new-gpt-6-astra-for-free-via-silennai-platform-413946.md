@@ -2,7 +2,7 @@
 
 # tested OpenAI's new GPT-6 Astra for free via @silennai platform (platform . xplabs . ai).
 
-<a href="https://x.com/Motion_Viz/status/2096155883122413946">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/tested-openai-s-new-gpt-6-astra-for-free-via-silennai-platform-413946/video-aa920a74651d.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/tested-openai-s-new-gpt-6-astra-for-free-via-silennai-platform-413946/poster-ac3a2bd9d46c.webp" alt="tested OpenAI's new GPT-6 Astra for free via @silennai platform (platform . xplabs . ai). result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ tested OpenAI's new GPT-6 Astra for free via @silennai platform (platform . xpla
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [MotionViz](https://x.com/Motion_Viz/status/2096155883122413946)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** MotionViz
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ tested OpenAI's new GPT-6 Astra for free via @silennai platform (platform . xpla
 this is complete, multi-file spatial game loop logic generated in one prompt with zero compilation errors.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/Motion_Viz/status/2096155883122413946)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/tested-openai-s-new-gpt-6-astra-for-free-via-silennai-platform-413946/poster-ac3a2bd9d46c.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/tested-openai-s-new-gpt-6-astra-for-free-via-silennai-platform-413946/video-aa920a74651d.webm)
 

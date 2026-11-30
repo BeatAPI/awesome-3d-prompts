@@ -2,7 +2,7 @@
 
 # I am so excited about how good GPT-6 Astra is
 
-<a href="https://x.com/RyanCaldwelll/status/2095889665425297853">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-am-so-excited-about-how-good-gpt-6-astra-is-297853/video-9c44982113e3.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-am-so-excited-about-how-good-gpt-6-astra-is-297853/poster-5e7dc5f13aa7.webp" alt="I am so excited about how good GPT-6 Astra is result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I am so excited about how good GPT-6 Astra is
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Ryan Caldwell](https://x.com/RyanCaldwelll/status/2095889665425297853)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Ryan Caldwell
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I am so excited about how good GPT-6 Astra is
 create a very polished Pokemon clone game in HTML/CSS/JS
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/RyanCaldwelll/status/2095889665425297853)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-am-so-excited-about-how-good-gpt-6-astra-is-297853/poster-5e7dc5f13aa7.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-am-so-excited-about-how-good-gpt-6-astra-is-297853/video-9c44982113e3.webm)
 

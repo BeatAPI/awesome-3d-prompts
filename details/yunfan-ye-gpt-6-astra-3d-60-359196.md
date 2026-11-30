@@ -2,7 +2,7 @@
 
 # 独立开发者 Yunfan Ye 用 GPT-6 Astra 从一张模糊的房源图直接建出 3D 模型，再渲染成一条 60 秒的房源宣传片——一次性生成，没分镜、没剪辑、没人工修图。
 
-<a href="https://x.com/ekcheungAI/status/2096463630317359196">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/yunfan-ye-gpt-6-astra-3d-60-359196/video-e2c4156dcdf2.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/yunfan-ye-gpt-6-astra-3d-60-359196/poster-f13f7905b170.webp" alt="独立开发者 Yunfan Ye 用 GPT-6 Astra 从一张模糊的房源图直接建出 3D 模型，再渲染成一条 60 秒的房源宣传片——一次性生成，没分镜、没剪辑、没人工修图。 result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [EK](https://x.com/ekcheungAI/status/2096463630317359196)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** EK
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -26,9 +26,9 @@ You are an expert cinematographer and animator working in Blender. When creating
 Do visual checks to make sure the 3D model and video look professional quality. Iterate until it is production ready. Target a video length 60 seconds-ish.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/ekcheungAI/status/2096463630317359196)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/yunfan-ye-gpt-6-astra-3d-60-359196/poster-f13f7905b170.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/yunfan-ye-gpt-6-astra-3d-60-359196/video-e2c4156dcdf2.webm)
 

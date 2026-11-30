@@ -2,7 +2,7 @@
 
 # It Created this 10v10 Halo multiplayer game in one prompt
 
-<a href="https://x.com/VikiingAI/status/2095598026916049024">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/it-created-this-10v10-halo-multiplayer-game-in-one-prompt-049024/video-40ad26f3d1c7.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/it-created-this-10v10-halo-multiplayer-game-in-one-prompt-049024/poster-6d6989bf30dd.webp" alt="It Created this 10v10 Halo multiplayer game in one prompt result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ It Created this 10v10 Halo multiplayer game in one prompt
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Halfdan](https://x.com/VikiingAI/status/2095598026916049024)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Halfdan
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ It Created this 10v10 Halo multiplayer game in one prompt
 It Created this 10v10 Halo multiplayer game in one prompt.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/VikiingAI/status/2095598026916049024)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/it-created-this-10v10-halo-multiplayer-game-in-one-prompt-049024/poster-6d6989bf30dd.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/it-created-this-10v10-halo-multiplayer-game-in-one-prompt-049024/video-40ad26f3d1c7.webm)
 

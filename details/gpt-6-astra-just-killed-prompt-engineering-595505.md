@@ -2,7 +2,7 @@
 
 # GPT-6 Astra just killed prompt engineering.
 
-<a href="https://x.com/theSpecialtyNew/status/2096603485118595505">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-just-killed-prompt-engineering-595505/image-f19c4abbbe6c.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-just-killed-prompt-engineering-595505/image-f19c4abbbe6c.webp" alt="GPT-6 Astra just killed prompt engineering. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra just killed prompt engineering.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [The Specialty News](https://x.com/theSpecialtyNew/status/2096603485118595505)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** The Specialty News
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 Astra just killed prompt engineering.
 Former Apple designer Anshu got it to build a playable 3D roguelike from one prompt by giving the AI a live viewport.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/theSpecialtyNew/status/2096603485118595505)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-just-killed-prompt-engineering-595505/image-f19c4abbbe6c.webp)
 
 ## Run it with GPT-6 Astra
 

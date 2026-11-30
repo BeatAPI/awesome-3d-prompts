@@ -2,7 +2,7 @@
 
 # GPT 6 Astra first blender Impressions.
 
-<a href="https://x.com/Conor_D_Dart/status/2096125193580113957">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-first-blender-impressions-113957/video-dd4d6660654e.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-first-blender-impressions-113957/poster-fd2fe102763b.webp" alt="GPT 6 Astra first blender Impressions. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT 6 Astra first blender Impressions.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Conor Dart](https://x.com/Conor_D_Dart/status/2096125193580113957)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Conor Dart
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT 6 Astra first blender Impressions.
 Create a 3d Formula one Model in blender with computer use.   Whats next?
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/Conor_D_Dart/status/2096125193580113957)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-first-blender-impressions-113957/poster-fd2fe102763b.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-first-blender-impressions-113957/video-dd4d6660654e.webm)
 

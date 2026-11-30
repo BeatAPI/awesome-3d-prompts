@@ -2,7 +2,7 @@
 
 # I built this zombie survivor style game with endless weapon combinations using GPT6 Astra in jus
 
-<a href="https://x.com/gugufinalboss/status/2096137313495478475">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-built-this-zombie-survivor-style-game-with-endless-weapon-combinations-using-478475/video-514654b385cd.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-built-this-zombie-survivor-style-game-with-endless-weapon-combinations-using-478475/poster-bf15d4a33be9.webp" alt="I built this zombie survivor style game with endless weapon combinations using GPT6 Astra in jus result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I built this zombie survivor style game with endless weapon combinations using G
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Gus](https://x.com/gugufinalboss/status/2096137313495478475)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Gus
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I built this zombie survivor style game with endless weapon combinations using G
 I built this zombie survivor style game with endless weapon combinations using GPT6 Astra in just a few prompts.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/gugufinalboss/status/2096137313495478475)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-built-this-zombie-survivor-style-game-with-endless-weapon-combinations-using-478475/poster-bf15d4a33be9.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-built-this-zombie-survivor-style-game-with-endless-weapon-combinations-using-478475/video-514654b385cd.webm)
 

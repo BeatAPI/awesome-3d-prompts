@@ -2,7 +2,7 @@
 
 # あのすみません…冗談でGPT-6-Astra Proに「WebGLでパンツァードラグーンのEPISODE1作って」って言ったら24分でとんでもないものが出力されたんですが‥
 
-<a href="https://x.com/yasei_no_otoko/status/2095975195312029889">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-pro-webgl-episode1-24-029889/video-9f4e34f93ded.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-pro-webgl-episode1-24-029889/poster-79e8f7512c1d.webp" alt="あのすみません…冗談でGPT-6-Astra Proに「WebGLでパンツァードラグーンのEPISODE1作って」って言ったら24分でとんでもないものが出力されたんですが‥ result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [野生の男](https://x.com/yasei_no_otoko/status/2095975195312029889)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** 野生の男
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@
 あのすみません…冗談でGPT-6-Astra Proに「WebGLでパンツァードラグーンのEPISODE1作って」って言ったら24分でとんでもないものが出力されたんですが‥
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/yasei_no_otoko/status/2095975195312029889)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-pro-webgl-episode1-24-029889/poster-79e8f7512c1d.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-pro-webgl-episode1-24-029889/video-9f4e34f93ded.webm)
 

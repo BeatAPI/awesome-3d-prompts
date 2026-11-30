@@ -2,7 +2,7 @@
 
 # My wife's 33 weeks pregnant with our baby girl.
 
-<a href="https://x.com/Liam2307/status/2097061152454762878">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/my-wife-s-33-weeks-pregnant-with-our-baby-girl-762878/video-36acdce119ca.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/my-wife-s-33-weeks-pregnant-with-our-baby-girl-762878/poster-e2aae82226d0.webp" alt="My wife's 33 weeks pregnant with our baby girl. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ My wife's 33 weeks pregnant with our baby girl.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Liam Colclough](https://x.com/Liam2307/status/2097061152454762878)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Liam Colclough
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -23,9 +23,9 @@ I wanted to understand what happens between scans, so I used GPT-6 Astra to buil
 Peel back the 3D layers.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/Liam2307/status/2097061152454762878)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/my-wife-s-33-weeks-pregnant-with-our-baby-girl-762878/poster-e2aae82226d0.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/my-wife-s-33-weeks-pregnant-with-our-baby-girl-762878/video-36acdce119ca.webm)
 

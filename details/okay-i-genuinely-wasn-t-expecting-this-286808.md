@@ -2,7 +2,7 @@
 
 # Okay, I genuinely wasn't expecting this 😨
 
-<a href="https://x.com/thebuggeddev/status/2096467585785286808">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/okay-i-genuinely-wasn-t-expecting-this-286808/video-fdaa38367495.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/okay-i-genuinely-wasn-t-expecting-this-286808/poster-c6c876ad9153.webp" alt="Okay, I genuinely wasn't expecting this 😨 result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ Okay, I genuinely wasn't expecting this 😨
 - **Category:** Web 3D
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [The Bugged Dev](https://x.com/thebuggeddev/status/2096467585785286808)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** The Bugged Dev
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ Okay, I genuinely wasn't expecting this 😨
 I just told Astra to build the game and do whatever research it needed to recreate the Wright Flyer as accurately as possible.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/thebuggeddev/status/2096467585785286808)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/okay-i-genuinely-wasn-t-expecting-this-286808/poster-c6c876ad9153.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/okay-i-genuinely-wasn-t-expecting-this-286808/video-fdaa38367495.webm)
 

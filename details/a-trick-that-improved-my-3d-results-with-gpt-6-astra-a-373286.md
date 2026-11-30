@@ -2,7 +2,7 @@
 
 # A trick that improved my 3D results with GPT 6 Astra a lot
 
-<a href="https://x.com/tiagomanel/status/2096920387896373286">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/a-trick-that-improved-my-3d-results-with-gpt-6-astra-a-373286/image-9a88a5a41613.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/a-trick-that-improved-my-3d-results-with-gpt-6-astra-a-373286/image-9a88a5a41613.webp" alt="A trick that improved my 3D results with GPT 6 Astra a lot result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ A trick that improved my 3D results with GPT 6 Astra a lot
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Tiago Antunes](https://x.com/tiagomanel/status/2096920387896373286)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Tiago Antunes
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ A trick that improved my 3D results with GPT 6 Astra a lot
 For complex elements like statues, I asked it to use Image Gen skill first to create a realistic reference, then use that for the 3D modeling (first image).
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/tiagomanel/status/2096920387896373286)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/a-trick-that-improved-my-3d-results-with-gpt-6-astra-a-373286/image-9a88a5a41613.webp)
 
 ## Run it with GPT-6 Astra
 

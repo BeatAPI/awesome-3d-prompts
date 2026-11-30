@@ -2,7 +2,7 @@
 
 # so I asked GPT-6 Astra how What would Ezekiel’s temple vision look like in 3D?
 
-<a href="https://x.com/KrixOnok/status/2096547658164834788">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/so-i-asked-gpt-6-astra-how-what-would-ezekiel-s-temple-834788/image-ade32ded227e.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/so-i-asked-gpt-6-astra-how-what-would-ezekiel-s-temple-834788/image-ade32ded227e.webp" alt="so I asked GPT-6 Astra how What would Ezekiel’s temple vision look like in 3D? result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ so I asked GPT-6 Astra how What would Ezekiel’s temple vision look like in 3D?
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [KrixAi](https://x.com/KrixOnok/status/2096547658164834788)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** KrixAi
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ so I asked GPT-6 Astra how What would Ezekiel’s temple vision look like in 3D?
 so I asked GPT-6 Astra how What would Ezekiel’s temple vision look like in 3D?
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/KrixOnok/status/2096547658164834788)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/so-i-asked-gpt-6-astra-how-what-would-ezekiel-s-temple-834788/image-ade32ded227e.webp)
 
 ## Run it with GPT-6 Astra
 

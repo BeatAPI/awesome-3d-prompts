@@ -2,7 +2,7 @@
 
 # To push it to it's limits, I gave it a prompt to build a real-scale video fly through of nürburg
 
-<a href="https://x.com/reach_vb/status/2095973112097747199">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/to-push-it-to-it-s-limits-i-gave-it-a-prompt-747199/video-8d2925faed74.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/to-push-it-to-it-s-limits-i-gave-it-a-prompt-747199/poster-97cd2a6258e9.webp" alt="To push it to it's limits, I gave it a prompt to build a real-scale video fly through of nürburg result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ To push it to it's limits, I gave it a prompt to build a real-scale video fly th
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Vaibhav (VB) Srivastav](https://x.com/reach_vb/status/2095973112097747199)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Vaibhav (VB) Srivastav
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ To push it to it's limits, I gave it a prompt to build a real-scale video fly th
 To push it to it's limits, I gave it a prompt to build a real-scale video fly through of nürburguring track in blender and it did not disappoint!
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/reach_vb/status/2095973112097747199)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/to-push-it-to-it-s-limits-i-gave-it-a-prompt-747199/poster-97cd2a6258e9.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/to-push-it-to-it-s-limits-i-gave-it-a-prompt-747199/video-8d2925faed74.webm)
 

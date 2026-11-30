@@ -2,7 +2,7 @@
 
 # How I built this house in Blender 🏠
 
-<a href="https://x.com/aisongman/status/2096876083094466863">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/how-i-built-this-house-in-blender-466863/video-47fd53a05e6a.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/how-i-built-this-house-in-blender-466863/poster-6bbb443a6afe.webp" alt="How I built this house in Blender 🏠 result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ How I built this house in Blender 🏠
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [AiSongMan｜AI Workflow Lab](https://x.com/aisongman/status/2096876083094466863)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** AiSongMan｜AI Workflow Lab
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ How I built this house in Blender 🏠
 Build an editable Blender scene through Blender Python API (bpy) based on the reference video. Recreate the architecture, joinery, furniture, planting, materials, lights, and cameras, and make everything match the reference as closely as possible.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/aisongman/status/2096876083094466863)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/how-i-built-this-house-in-blender-466863/poster-6bbb443a6afe.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/how-i-built-this-house-in-blender-466863/video-47fd53a05e6a.webm)
 

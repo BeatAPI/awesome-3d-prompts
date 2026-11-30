@@ -2,7 +2,7 @@
 
 # One prompt for GPT-6 Astra.
 
-<a href="https://x.com/entadion/status/2096320010323136966">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-prompt-for-gpt-6-astra-136966/video-c608f8b3f0ac.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-prompt-for-gpt-6-astra-136966/poster-05933c182cab.webp" alt="One prompt for GPT-6 Astra. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ One prompt for GPT-6 Astra.
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Entadion 🌼](https://x.com/entadion/status/2096320010323136966)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Entadion 🌼
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ One prompt for GPT-6 Astra.
 I built a simple interactive 3D model of the NVIDIA DGX Spark directly in the browser: exploded view, X-ray, components, and airflow.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/entadion/status/2096320010323136966)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-prompt-for-gpt-6-astra-136966/poster-05933c182cab.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-prompt-for-gpt-6-astra-136966/video-c608f8b3f0ac.webm)
 

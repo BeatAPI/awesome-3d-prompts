@@ -2,7 +2,7 @@
 
 # 【GPT-6 Astra】
 
-<a href="https://x.com/asagilf/status/2096124859814437245">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-437245/image-aca12bcf9cdd.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-437245/image-aca12bcf9cdd.webp" alt="【GPT-6 Astra】 result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [asagi](https://x.com/asagilf/status/2096124859814437245)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** asagi
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@
 blender つかってめちゃくちゃオシャレな戸建てRC住宅でお金持ちが港区に立てそうな住宅のモデリングして
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/asagilf/status/2096124859814437245)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-437245/image-aca12bcf9cdd.webp)
 
 ## Run it with GPT-6 Astra
 

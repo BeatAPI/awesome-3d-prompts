@@ -2,7 +2,7 @@
 
 # Create a single-file HTML simulation of abiogenesis and evolution — life emerging from a primord
 
-<a href="https://x.com/yume_arasaki/status/2096040448477515874">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/create-a-single-file-html-simulation-of-abiogenesis-and-evolution-life-emerging-515874/video-0c32d9bd573b.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/create-a-single-file-html-simulation-of-abiogenesis-and-evolution-life-emerging-515874/poster-7167219dd34e.webp" alt="Create a single-file HTML simulation of abiogenesis and evolution — life emerging from a primord result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ Create a single-file HTML simulation of abiogenesis and evolution — life emerg
 - **Category:** Web 3D
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Yume_X](https://x.com/yume_arasaki/status/2096040448477515874)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Yume_X
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -32,9 +32,9 @@ HUD: A small, elegant overlay showing elapsed evolutionary time, population, num
 Single HTML file. No Three.js, no libraries. Raw WebGL and GLSL. Canvas fills the viewport. Make it feel like a nature documentary shot on another planet.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/yume_arasaki/status/2096040448477515874)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/create-a-single-file-html-simulation-of-abiogenesis-and-evolution-life-emerging-515874/poster-7167219dd34e.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/create-a-single-file-html-simulation-of-abiogenesis-and-evolution-life-emerging-515874/video-0c32d9bd573b.webm)
 

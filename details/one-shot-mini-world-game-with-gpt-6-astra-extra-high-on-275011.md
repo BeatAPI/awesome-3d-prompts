@@ -2,7 +2,7 @@
 
 # One-shot mini world game with gpt-6 Astra Extra High on Codex. Here is the prompt
 
-<a href="https://x.com/weijianzhang_/status/2096641728497275011">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-shot-mini-world-game-with-gpt-6-astra-extra-high-on-275011/image-19d8802bfd75.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-shot-mini-world-game-with-gpt-6-astra-extra-high-on-275011/image-19d8802bfd75.webp" alt="One-shot mini world game with gpt-6 Astra Extra High on Codex. Here is the prompt result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ One-shot mini world game with gpt-6 Astra Extra High on Codex. Here is the promp
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Weijian Zhang](https://x.com/weijianzhang_/status/2096641728497275011)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Weijian Zhang
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ One-shot mini world game with gpt-6 Astra Extra High on Codex. Here is the promp
 Let’s create a game called Mini World. It’s a 3D world exploration game with a beautiful, high-quality graphic interface, designed to be fun and easy to play for my four-and-a-half-year-old son. You should be able to zoom in and zoom out. From far away, the world looks like a small ball, but inside it has different regions to explore. One region can look like a forest, another can be a desert, and there can also be oceans where the character can swim around. The game has to feel fun and playable, with a character who can travel around different parts of the world, explore different environments, and discover things along the way. Please treat making this work properly as the main goal. It should be beautifully designed and thoroughly tested in a loop so that the movement, zooming, exploration, swimming, environments, controls, and overall experience all work smoothly together. Keep testing and improving it until everything is working reliably and the game feels polished, intuitive, and enjoyable for a young child.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/weijianzhang_/status/2096641728497275011)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-shot-mini-world-game-with-gpt-6-astra-extra-high-on-275011/image-19d8802bfd75.webp)
 
 ## Run it with GPT-6 Astra
 

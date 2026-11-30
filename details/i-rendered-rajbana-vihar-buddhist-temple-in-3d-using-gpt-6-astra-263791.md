@@ -2,7 +2,7 @@
 
 # I rendered Rajbana Vihar (Buddhist Temple) in 3D using GPT-6 Astra.
 
-<a href="https://x.com/imarikchakma/status/2096860641420263791">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-rendered-rajbana-vihar-buddhist-temple-in-3d-using-gpt-6-astra-263791/video-6b4aeefc100b.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-rendered-rajbana-vihar-buddhist-temple-in-3d-using-gpt-6-astra-263791/poster-738630c23622.webp" alt="I rendered Rajbana Vihar (Buddhist Temple) in 3D using GPT-6 Astra. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I rendered Rajbana Vihar (Buddhist Temple) in 3D using GPT-6 Astra.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Arik Chakma](https://x.com/imarikchakma/status/2096860641420263791)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Arik Chakma
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I rendered Rajbana Vihar (Buddhist Temple) in 3D using GPT-6 Astra.
 I rendered Rajbana Vihar (Buddhist Temple) in 3D using GPT-6 Astra.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/imarikchakma/status/2096860641420263791)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-rendered-rajbana-vihar-buddhist-temple-in-3d-using-gpt-6-astra-263791/poster-738630c23622.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-rendered-rajbana-vihar-buddhist-temple-in-3d-using-gpt-6-astra-263791/video-6b4aeefc100b.webm)
 

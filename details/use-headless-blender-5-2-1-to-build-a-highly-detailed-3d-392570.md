@@ -2,7 +2,7 @@
 
 # use headless Blender 5.2.1 to build a highly detailed 3d model of the mech based on this bluepri
 
-<a href="https://x.com/vatro_vrbanic/status/2095975726558392570">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/use-headless-blender-5-2-1-to-build-a-highly-detailed-3d-392570/video-56bb1e025c4a.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/use-headless-blender-5-2-1-to-build-a-highly-detailed-3d-392570/poster-aea7e0a1042c.webp" alt="use headless Blender 5.2.1 to build a highly detailed 3d model of the mech based on this bluepri result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ use headless Blender 5.2.1 to build a highly detailed 3d model of the mech based
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Vatroslav Vrbanić](https://x.com/vatro_vrbanic/status/2095975726558392570)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Vatroslav Vrbanić
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -25,9 +25,9 @@ only steering:
 pick best suited reference images, don't favor the blueprint just because it was explicitly mentioned.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/vatro_vrbanic/status/2095975726558392570)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/use-headless-blender-5-2-1-to-build-a-highly-detailed-3d-392570/poster-aea7e0a1042c.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/use-headless-blender-5-2-1-to-build-a-highly-detailed-3d-392570/video-56bb1e025c4a.webm)
 

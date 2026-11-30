@@ -2,7 +2,7 @@
 
 # I asked GPT-6 ASTRA to create the best Metal Gear game and this is the result after 24 hours!
 
-<a href="https://x.com/MetalGear_QWC/status/2097081249257152937">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-create-the-best-metal-gear-game-152937/image-edce76ae9367.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-create-the-best-metal-gear-game-152937/image-edce76ae9367.webp" alt="I asked GPT-6 ASTRA to create the best Metal Gear game and this is the result after 24 hours! result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked GPT-6 ASTRA to create the best Metal Gear game and this is the result af
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Everything Metal Gear ❗](https://x.com/MetalGear_QWC/status/2097081249257152937)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Everything Metal Gear ❗
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I asked GPT-6 ASTRA to create the best Metal Gear game and this is the result af
 I asked GPT-6 ASTRA to create the best Metal Gear game and this is the result after 24 hours!
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/MetalGear_QWC/status/2097081249257152937)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-create-the-best-metal-gear-game-152937/image-edce76ae9367.webp)
 
 ## Run it with GPT-6 Astra
 

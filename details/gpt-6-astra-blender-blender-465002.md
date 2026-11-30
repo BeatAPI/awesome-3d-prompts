@@ -2,7 +2,7 @@
 
 # GPT-6 Astraでスチームパンク系の都市をBlenderで作ってみた。もちろんBlenderで、馬を作ったり、仕事したりしながら。最初に画像イメージを作り、そこから色々肉付けていった。指
 
-<a href="https://x.com/kiyoshi_shin/status/2096959037963465002">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-blender-blender-465002/video-a1fcd033d300.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-blender-blender-465002/poster-cf3318d8e18a.webp" alt="GPT-6 Astraでスチームパンク系の都市をBlenderで作ってみた。もちろんBlenderで、馬を作ったり、仕事したりしながら。最初に画像イメージを作り、そこから色々肉付けていった。指 result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astraでスチームパンク系の都市をBlenderで作ってみた。�
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [新清士@AIコンテンツ開発者](https://x.com/kiyoshi_shin/status/2096959037963465002)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** 新清士@AIコンテンツ開発者
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 Astraでスチームパンク系の都市をBlenderで作ってみた。�
 GPT-6 Astraでスチームパンク系の都市をBlenderで作ってみた。もちろんBlenderで、馬を作ったり、仕事したりしながら。最初に画像イメージを作り、そこから色々肉付けていった。指示や修正した回数は結構多い。とはいえ、Blenderはすべて裏側で直接操作なし。
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/kiyoshi_shin/status/2096959037963465002)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-blender-blender-465002/poster-cf3318d8e18a.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-blender-blender-465002/video-a1fcd033d300.webm)
 

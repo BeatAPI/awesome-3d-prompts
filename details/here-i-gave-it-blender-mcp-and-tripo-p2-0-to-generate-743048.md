@@ -2,7 +2,7 @@
 
 # Here I gave it Blender MCP and Tripo P2.0 to generate optimized 3D models and put them together
 
-<a href="https://x.com/Stefan_3D_AI/status/2096481425050743048">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/here-i-gave-it-blender-mcp-and-tripo-p2-0-to-generate-743048/video-e693a22f4169.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/here-i-gave-it-blender-mcp-and-tripo-p2-0-to-generate-743048/poster-1452a4de7906.webp" alt="Here I gave it Blender MCP and Tripo P2.0 to generate optimized 3D models and put them together result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ Here I gave it Blender MCP and Tripo P2.0 to generate optimized 3D models and pu
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Stefan 3D AI](https://x.com/Stefan_3D_AI/status/2096481425050743048)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Stefan 3D AI
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ Here I gave it Blender MCP and Tripo P2.0 to generate optimized 3D models and pu
 Here I gave it Blender MCP and Tripo P2.0 to generate optimized 3D models and put them together, rig and animate.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/Stefan_3D_AI/status/2096481425050743048)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/here-i-gave-it-blender-mcp-and-tripo-p2-0-to-generate-743048/poster-1452a4de7906.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/here-i-gave-it-blender-mcp-and-tripo-p2-0-to-generate-743048/video-e693a22f4169.webm)
 

@@ -37,7 +37,8 @@ test('generated details surface every result with stable public media links', as
     if (item.result.video_public_url) {
       assert.match(detail, new RegExp(item.result.video_public_url.replaceAll('.', '\\.')));
     }
-    assert.match(detail, new RegExp(item.source.url.replaceAll('.', '\\.')));
+    assert.doesNotMatch(detail, /https:\/\/x\.com\//);
+    assert.match(detail, /BeatAPI Media/);
   }
   assert.match(readme, /Featured 36/);
   const catalog = await readFile(new URL('catalog/README.md', root), 'utf8');

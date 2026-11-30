@@ -2,7 +2,7 @@
 
 # GPT-6 Astraえぐい
 
-<a href="https://x.com/Dstudio_ai/status/2096420704636019105">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-019105/video-3ffc7a96697f.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-019105/poster-b4e5483bf520.webp" alt="GPT-6 Astraえぐい result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astraえぐい
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Nano(ナノ)](https://x.com/Dstudio_ai/status/2096420704636019105)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Nano(ナノ)
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -23,9 +23,9 @@ GPT-6 Astraえぐい
 もう普通にBlenderは使えるね
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/Dstudio_ai/status/2096420704636019105)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-019105/poster-b4e5483bf520.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-019105/video-3ffc7a96697f.webm)
 

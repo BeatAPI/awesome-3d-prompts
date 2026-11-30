@@ -2,7 +2,7 @@
 
 # I asked GPT-6 Astra to create a Honkai Star Rail character, and the results are amazing!
 
-<a href="https://x.com/Wurmplize/status/2097236088754728979">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-create-a-honkai-star-rail-character-728979/video-16ceb4707aa7.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-create-a-honkai-star-rail-character-728979/poster-5e7da2896abf.webp" alt="I asked GPT-6 Astra to create a Honkai Star Rail character, and the results are amazing! result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked GPT-6 Astra to create a Honkai Star Rail character, and the results are 
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Wurmplize](https://x.com/Wurmplize/status/2097236088754728979)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Wurmplize
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I asked GPT-6 Astra to create a Honkai Star Rail character, and the results are 
 I asked GPT-6 Astra to create a Honkai Star Rail character, and the results are amazing!
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/Wurmplize/status/2097236088754728979)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-create-a-honkai-star-rail-character-728979/poster-5e7da2896abf.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-create-a-honkai-star-rail-character-728979/video-16ceb4707aa7.webm)
 

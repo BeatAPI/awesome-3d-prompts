@@ -2,7 +2,7 @@
 
 # OpenAIのCodex開発者が公開した、
 
-<a href="https://x.com/SuguruKun_ai/status/2096121723783688597">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/openai-codex-688597/video-101376ab7665.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/openai-codex-688597/poster-934b982469e6.webp" alt="OpenAIのCodex開発者が公開した、 result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ OpenAIのCodex開発者が公開した、
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [すぐる | ChatGPTガチ勢 𝕏](https://x.com/SuguruKun_ai/status/2096121723783688597)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** すぐる | ChatGPTガチ勢 𝕏
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ OpenAIのCodex開発者が公開した、
 BlenderのシーンからUnreal Engine 5で歩ける家まで、人がやったのは最初の数プロンプトだけ...という異常さ
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/SuguruKun_ai/status/2096121723783688597)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/openai-codex-688597/poster-934b982469e6.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/openai-codex-688597/video-101376ab7665.webm)
 

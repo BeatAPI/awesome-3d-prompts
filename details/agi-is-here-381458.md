@@ -2,7 +2,7 @@
 
 # AGI is here.
 
-<a href="https://x.com/KushDaddyOG101/status/2097076033564381458">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/agi-is-here-381458/video-5f57315ebe71.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/agi-is-here-381458/poster-bfa5a808b9d4.webp" alt="AGI is here. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ AGI is here.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [KD101](https://x.com/KushDaddyOG101/status/2097076033564381458)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** KD101
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -23,9 +23,9 @@ I was trying to teach my son about physics and @SpaceX, so I asked @OpenAI’s G
 We ended up with an addictive Super Heavy catch game built around SpaceX’s Louisiana renderings and published rocket dimensions, with gravity, drag, thrust and fuel burn modeled.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/KushDaddyOG101/status/2097076033564381458)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/agi-is-here-381458/poster-bfa5a808b9d4.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/agi-is-here-381458/video-5f57315ebe71.webm)
 

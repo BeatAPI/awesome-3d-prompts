@@ -2,7 +2,7 @@
 
 # GPT-6 Astra + Higgsfield + Blender + Cinema 4D = a new era for product visualization.
 
-<a href="https://x.com/XenStudiosUK/status/2097064044146397560">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-higgsfield-blender-cinema-4d-a-new-era-for-product-397560/image-2eb0f0897f82.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-higgsfield-blender-cinema-4d-a-new-era-for-product-397560/image-2eb0f0897f82.webp" alt="GPT-6 Astra + Higgsfield + Blender + Cinema 4D = a new era for product visualization. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra + Higgsfield + Blender + Cinema 4D = a new era for product visualiza
 - **Category:** Product Visualization
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Xen Studios](https://x.com/XenStudiosUK/status/2097064044146397560)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Xen Studios
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 Astra + Higgsfield + Blender + Cinema 4D = a new era for product visualiza
 Starting from a four-angle reference image, we built a clean, textured and animation-ready 3D model of our health wearable—complete with optimized topology, separated components and Redshift materials.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/XenStudiosUK/status/2097064044146397560)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-higgsfield-blender-cinema-4d-a-new-era-for-product-397560/image-2eb0f0897f82.webp)
 
 ## Run it with GPT-6 Astra
 

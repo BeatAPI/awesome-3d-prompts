@@ -2,7 +2,7 @@
 
 # I built this flight sim where I can fly over Tbilisi, and 95% of this game was built in a SINGLE
 
-<a href="https://x.com/codestantine/status/2095598327115260368">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-built-this-flight-sim-where-i-can-fly-over-tbilisi-and-260368/video-6cbb9fdc4a24.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-built-this-flight-sim-where-i-can-fly-over-tbilisi-and-260368/poster-3f5e5d769e19.webp" alt="I built this flight sim where I can fly over Tbilisi, and 95% of this game was built in a SINGLE result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I built this flight sim where I can fly over Tbilisi, and 95% of this game was b
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [konstantine](https://x.com/codestantine/status/2095598327115260368)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** konstantine
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I built this flight sim where I can fly over Tbilisi, and 95% of this game was b
 I built this flight sim where I can fly over Tbilisi, and 95% of this game was built in a SINGLE request with Astra on Ultra mode.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/codestantine/status/2095598327115260368)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-built-this-flight-sim-where-i-can-fly-over-tbilisi-and-260368/poster-3f5e5d769e19.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-built-this-flight-sim-where-i-can-fly-over-tbilisi-and-260368/video-6cbb9fdc4a24.webm)
 

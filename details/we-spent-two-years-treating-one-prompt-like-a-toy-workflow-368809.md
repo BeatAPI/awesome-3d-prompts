@@ -2,7 +2,7 @@
 
 # We spent two years treating “one prompt” like a toy workflow.
 
-<a href="https://x.com/irinatoxi/status/2096164527339368809">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/we-spent-two-years-treating-one-prompt-like-a-toy-workflow-368809/video-d3815978df39.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/we-spent-two-years-treating-one-prompt-like-a-toy-workflow-368809/poster-3fc9d34b0a97.webp" alt="We spent two years treating “one prompt” like a toy workflow. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ We spent two years treating “one prompt” like a toy workflow.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Rina](https://x.com/irinatoxi/status/2096164527339368809)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Rina
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ We spent two years treating “one prompt” like a toy workflow.
 Now GPT-6 Astra gets one prompt and comes back a few minutes later with a near-1:1 Space Shuttle Discovery rebuilt inside Blender.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/irinatoxi/status/2096164527339368809)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/we-spent-two-years-treating-one-prompt-like-a-toy-workflow-368809/poster-3fc9d34b0a97.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/we-spent-two-years-treating-one-prompt-like-a-toy-workflow-368809/video-d3815978df39.webm)
 

@@ -2,7 +2,7 @@
 
 # 建议收藏：吃透 GPT-6 ASTRA 3D设计工作流只需要一张图！
 
-<a href="https://x.com/NFT_Chen/status/2096933995271557598">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-3d-557598/image-c877d69208d8.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-3d-557598/image-c877d69208d8.webp" alt="建议收藏：吃透 GPT-6 ASTRA 3D设计工作流只需要一张图！ result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [SuSu_酥酥👅](https://x.com/NFT_Chen/status/2096933995271557598)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** SuSu_酥酥👅
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -23,9 +23,9 @@
 把多视图丢进去，让它理解前后左右俯仰的几何关系。约 10 分钟出外观模型，可下 FBX / Blender 源文件。机身按 600×440×850mm 重建，细节有简化。
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/NFT_Chen/status/2096933995271557598)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-3d-557598/image-c877d69208d8.webp)
 
 ## Run it with GPT-6 Astra
 

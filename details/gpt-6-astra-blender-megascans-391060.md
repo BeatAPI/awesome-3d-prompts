@@ -2,7 +2,7 @@
 
 # GPT-6 AstraでのBlenderモデリングが、劇流行りしてますが、そもそもmegascansのアセットだけを使って森を作ってもらえば、すぐフォトリアルになるんじゃないかと思ってやってみ
 
-<a href="https://x.com/onihachi/status/2096778157999391060">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-blender-megascans-391060/video-4731f03a2c65.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-blender-megascans-391060/poster-6e854456d73a.webp" alt="GPT-6 AstraでのBlenderモデリングが、劇流行りしてますが、そもそもmegascansのアセットだけを使って森を作ってもらえば、すぐフォトリアルになるんじゃないかと思ってやってみ result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 AstraでのBlenderモデリングが、劇流行りしてますが、そ�
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Michiyoshi Shirota](https://x.com/onihachi/status/2096778157999391060)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Michiyoshi Shirota
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 AstraでのBlenderモデリングが、劇流行りしてますが、そ�
 GPT-6 AstraでのBlenderモデリングが、劇流行りしてますが、そもそもmegascansのアセットだけを使って森を作ってもらえば、すぐフォトリアルになるんじゃないかと思ってやってみました。結構良い結果になりました。参照で渡したのは添付の画像だけです。これならastraじゃなくてもできるのかな。
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/onihachi/status/2096778157999391060)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-blender-megascans-391060/poster-6e854456d73a.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-blender-megascans-391060/video-4731f03a2c65.webm)
 

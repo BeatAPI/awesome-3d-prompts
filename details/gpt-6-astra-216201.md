@@ -2,7 +2,7 @@
 
 # GPT 6 Astra やばいな…
 
-<a href="https://x.com/Yuupapa_free/status/2096432585111216201">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-216201/video-f05d7f5322cb.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-216201/poster-a3cfc13f6615.webp" alt="GPT 6 Astra やばいな… result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT 6 Astra やばいな…
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [結パパ](https://x.com/Yuupapa_free/status/2096432585111216201)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** 結パパ
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT 6 Astra やばいな…
 Blender を使って、ピクトグラムで学校の中を走る 15 秒の動画を作ってって言っただけで、このクオリティが出てきた。
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/Yuupapa_free/status/2096432585111216201)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-216201/poster-a3cfc13f6615.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-216201/video-f05d7f5322cb.webm)
 

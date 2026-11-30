@@ -2,7 +2,7 @@
 
 # I told GPT-6 Astra that I was working on a train video game in Unreal Engine and needed it to cr
 
-<a href="https://x.com/sir_franco_/status/2096793896906830124">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-told-gpt-6-astra-that-i-was-working-on-a-train-830124/image-358cd272a891.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-told-gpt-6-astra-that-i-was-working-on-a-train-830124/image-358cd272a891.webp" alt="I told GPT-6 Astra that I was working on a train video game in Unreal Engine and needed it to cr result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I told GPT-6 Astra that I was working on a train video game in Unreal Engine and
 - **Category:** Game Engines
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Franco](https://x.com/sir_franco_/status/2096793896906830124)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Franco
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I told GPT-6 Astra that I was working on a train video game in Unreal Engine and
 I told GPT-6 Astra that I was working on a train video game in Unreal Engine and needed it to create two track pieces, one straight and one curved, with optional ballast.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/sir_franco_/status/2096793896906830124)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-told-gpt-6-astra-that-i-was-working-on-a-train-830124/image-358cd272a891.webp)
 
 ## Run it with GPT-6 Astra
 

@@ -2,7 +2,7 @@
 
 # Build a new 3D city scene for me. I want several type of buildings (diff heights) and cars there
 
-<a href="https://x.com/AndrewWalko/status/2095987508475834641">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/build-a-new-3d-city-scene-for-me-i-want-several-type-834641/video-f8d8ed010410.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/build-a-new-3d-city-scene-for-me-i-want-several-type-834641/poster-c31bc1cfb314.webp" alt="Build a new 3D city scene for me. I want several type of buildings (diff heights) and cars there result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ Build a new 3D city scene for me. I want several type of buildings (diff heights
 - **Category:** Game Engines
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Andrew Walko](https://x.com/AndrewWalko/status/2095987508475834641)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Andrew Walko
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ Build a new 3D city scene for me. I want several type of buildings (diff heights
 Build a new 3D city scene for me. I want several type of buildings (diff heights) and cars there. Also use roads, billboards and other elements that belong to a big city. Everything you need is in this folder Assets/ithappy/Cartoon_City_Free.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/AndrewWalko/status/2095987508475834641)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/build-a-new-3d-city-scene-for-me-i-want-several-type-834641/poster-c31bc1cfb314.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/build-a-new-3d-city-scene-for-me-i-want-several-type-834641/video-f8d8ed010410.webm)
 

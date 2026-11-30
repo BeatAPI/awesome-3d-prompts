@@ -2,7 +2,7 @@
 
 # One prompt → scene code → Blender → full 3D render, fully autonomous.
 
-<a href="https://x.com/theamitnikhade/status/2095767377300664770">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-prompt-scene-code-blender-full-3d-render-fully-autonomous-664770/video-12cc6044cb44.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-prompt-scene-code-blender-full-3d-render-fully-autonomous-664770/poster-a89a63744862.webp" alt="One prompt → scene code → Blender → full 3D render, fully autonomous. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ One prompt → scene code → Blender → full 3D render, fully autonomous.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Amit nikhade](https://x.com/theamitnikhade/status/2095767377300664770)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Amit nikhade
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ One prompt → scene code → Blender → full 3D render, fully autonomous.
 One prompt → scene code → Blender → full 3D render, fully autonomous.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/theamitnikhade/status/2095767377300664770)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-prompt-scene-code-blender-full-3d-render-fully-autonomous-664770/poster-a89a63744862.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-prompt-scene-code-blender-full-3d-render-fully-autonomous-664770/video-12cc6044cb44.webm)
 

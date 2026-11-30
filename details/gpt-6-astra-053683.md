@@ -2,7 +2,7 @@
 
 # GPT-6 Astraに「ブラウザで動くクロノ・トリガー風のゲーム作って」って指示しただけでこのレベルのものが出てきた・・・
 
-<a href="https://x.com/hideki_climax/status/2096269008505053683">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-053683/video-05f91e4d820c.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-053683/poster-acd88b2d8bad.webp" alt="GPT-6 Astraに「ブラウザで動くクロノ・トリガー風のゲーム作って」って指示しただけでこのレベルのものが出てきた・・・ result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astraに「ブラウザで動くクロノ・トリガー風のゲーム作
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [セカヤサ@AI×Web制作💻小林 秀樹](https://x.com/hideki_climax/status/2096269008505053683)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** セカヤサ@AI×Web制作💻小林 秀樹
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 Astraに「ブラウザで動くクロノ・トリガー風のゲーム作
 GPT-6 Astraに「ブラウザで動くクロノ・トリガー風のゲーム作って」って指示しただけでこのレベルのものが出てきた・・・
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/hideki_climax/status/2096269008505053683)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-053683/poster-acd88b2d8bad.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-053683/video-05f91e4d820c.webm)
 

@@ -2,7 +2,7 @@
 
 # One prompt GPT-6 Astra Generated A complete 3D underwater exploration game: swimming, ruins, obj
 
-<a href="https://x.com/0x0SojalSec/status/2095642771193553000">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-prompt-gpt-6-astra-generated-a-complete-3d-underwater-exploration-game-553000/video-9a372e413f3e.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-prompt-gpt-6-astra-generated-a-complete-3d-underwater-exploration-game-553000/poster-28d2b878b123.webp" alt="One prompt GPT-6 Astra Generated A complete 3D underwater exploration game: swimming, ruins, obj result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ One prompt GPT-6 Astra Generated A complete 3D underwater exploration game: swim
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Md Ismail Šojal 🕷️](https://x.com/0x0SojalSec/status/2095642771193553000)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Md Ismail Šojal 🕷️
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ One prompt GPT-6 Astra Generated A complete 3D underwater exploration game: swim
 One prompt GPT-6 Astra Generated A complete 3D underwater exploration game: swimming, ruins, objectives, UI, custom 3D assets, and original sound.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/0x0SojalSec/status/2095642771193553000)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-prompt-gpt-6-astra-generated-a-complete-3d-underwater-exploration-game-553000/poster-28d2b878b123.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-prompt-gpt-6-astra-generated-a-complete-3d-underwater-exploration-game-553000/video-9a372e413f3e.webm)
 

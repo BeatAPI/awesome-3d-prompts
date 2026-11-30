@@ -2,7 +2,7 @@
 
 # Using GPT-6 Astra with Blender, I just made something that made me very emotional: a Mac app sim
 
-<a href="https://x.com/DeryaTR_/status/2096062355692048605">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/using-gpt-6-astra-with-blender-i-just-made-something-that-made-048605/video-bd7f0ba70f88.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/using-gpt-6-astra-with-blender-i-just-made-something-that-made-048605/poster-946a6367b8de.webp" alt="Using GPT-6 Astra with Blender, I just made something that made me very emotional: a Mac app sim result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ Using GPT-6 Astra with Blender, I just made something that made me very emotiona
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Derya Unutmaz, MD](https://x.com/DeryaTR_/status/2096062355692048605)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Derya Unutmaz, MD
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ Using GPT-6 Astra with Blender, I just made something that made me very emotiona
 Using GPT-6 Astra with Blender, I just made something that made me very emotional: a Mac app simulation of my very first computer, the Sinclair ZX Spectrum 48K, which I used more than 40 years ago!
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/DeryaTR_/status/2096062355692048605)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/using-gpt-6-astra-with-blender-i-just-made-something-that-made-048605/poster-946a6367b8de.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/using-gpt-6-astra-with-blender-i-just-made-something-that-made-048605/video-bd7f0ba70f88.webm)
 

@@ -2,7 +2,7 @@
 
 # Ibrahim says he simply asked Astra to build something like CrossOver specifically to run AoE4 on
 
-<a href="https://x.com/AGTPinsights/status/2096422381560476021">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/ibrahim-says-he-simply-asked-astra-to-build-something-like-crossover-specifically-476021/image-afaef50dc7d1.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/ibrahim-says-he-simply-asked-astra-to-build-something-like-crossover-specifically-476021/image-afaef50dc7d1.webp" alt="Ibrahim says he simply asked Astra to build something like CrossOver specifically to run AoE4 on result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ Ibrahim says he simply asked Astra to build something like CrossOver specificall
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [AGTP](https://x.com/AGTPinsights/status/2096422381560476021)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** AGTP
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ Ibrahim says he simply asked Astra to build something like CrossOver specificall
 Ibrahim says he simply asked Astra to build something like CrossOver specifically to run AoE4 on Mac, since fps was very low.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/AGTPinsights/status/2096422381560476021)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/ibrahim-says-he-simply-asked-astra-to-build-something-like-crossover-specifically-476021/image-afaef50dc7d1.webp)
 
 ## Run it with GPT-6 Astra
 

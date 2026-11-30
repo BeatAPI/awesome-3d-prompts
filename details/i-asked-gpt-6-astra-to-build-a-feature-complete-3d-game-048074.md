@@ -2,7 +2,7 @@
 
 # I asked GPT-6 Astra to build a feature-complete 3D game from scratch with no other guidance, sug
 
-<a href="https://x.com/DevGuyRash/status/2096340625126048074">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-a-feature-complete-3d-game-048074/video-da291535fa52.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-a-feature-complete-3d-game-048074/poster-3ae18badfbdf.webp" alt="I asked GPT-6 Astra to build a feature-complete 3D game from scratch with no other guidance, sug result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked GPT-6 Astra to build a feature-complete 3D game from scratch with no oth
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [DevGuyRash](https://x.com/DevGuyRash/status/2096340625126048074)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** DevGuyRash
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I asked GPT-6 Astra to build a feature-complete 3D game from scratch with no oth
 I asked GPT-6 Astra to build a feature-complete 3D game from scratch with no other guidance, suggestions, or even ideas on what to build.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/DevGuyRash/status/2096340625126048074)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-a-feature-complete-3d-game-048074/poster-3ae18badfbdf.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-a-feature-complete-3d-game-048074/video-da291535fa52.webm)
 

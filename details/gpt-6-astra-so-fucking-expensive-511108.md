@@ -2,7 +2,7 @@
 
 # gpt 6 astra so fucking expensive！
 
-<a href="https://x.com/YomiAISlight/status/2096814136315511108">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-so-fucking-expensive-511108/video-4defed899fb6.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-so-fucking-expensive-511108/poster-d751eb0c735c.webp" alt="gpt 6 astra so fucking expensive！ result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ gpt 6 astra so fucking expensive！
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Yomi](https://x.com/YomiAISlight/status/2096814136315511108)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Yomi
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ gpt 6 astra so fucking expensive！
 I gave Codex 7 photos of me and asked it to control Blender to create a GTA V–style character.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/YomiAISlight/status/2096814136315511108)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-so-fucking-expensive-511108/poster-d751eb0c735c.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-so-fucking-expensive-511108/video-4defed899fb6.webm)
 

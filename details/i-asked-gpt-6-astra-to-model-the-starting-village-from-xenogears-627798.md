@@ -2,7 +2,7 @@
 
 # I asked GPT 6 Astra to model the starting village from Xenogears, from my phone using remote
 
-<a href="https://x.com/JeffDraws/status/2096380719572627798">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-model-the-starting-village-from-xenogears-627798/image-2503e18e4057.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-model-the-starting-village-from-xenogears-627798/image-2503e18e4057.webp" alt="I asked GPT 6 Astra to model the starting village from Xenogears, from my phone using remote result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked GPT 6 Astra to model the starting village from Xenogears, from my phone 
 - **Category:** Product Visualization
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [JeffDraws](https://x.com/JeffDraws/status/2096380719572627798)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** JeffDraws
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -23,9 +23,9 @@ I asked GPT 6 Astra to model the starting village from Xenogears, from my phone 
 It opens blender, researches the map, builds it accurately and gives me some base cinematic shot with HDRI lighting.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/JeffDraws/status/2096380719572627798)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-model-the-starting-village-from-xenogears-627798/image-2503e18e4057.webp)
 
 ## Run it with GPT-6 Astra
 

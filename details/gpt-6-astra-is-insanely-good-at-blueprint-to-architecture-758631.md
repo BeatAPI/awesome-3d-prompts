@@ -2,7 +2,7 @@
 
 # GPT-6 Astra is insanely good at blueprint-to-architecture.
 
-<a href="https://x.com/higgsfield_ai/status/2096284092593758631">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-insanely-good-at-blueprint-to-architecture-758631/video-05343674176d.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-insanely-good-at-blueprint-to-architecture-758631/poster-df6a09468e8d.webp" alt="GPT-6 Astra is insanely good at blueprint-to-architecture. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra is insanely good at blueprint-to-architecture.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Higgsfield AI 🧩](https://x.com/higgsfield_ai/status/2096284092593758631)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Higgsfield AI 🧩
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 Astra is insanely good at blueprint-to-architecture.
 We gave it one floor plan > GPT-6 Astra generated the scene code > Higgsfield built the location model in Blender and rendered it with Cycles.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/higgsfield_ai/status/2096284092593758631)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-insanely-good-at-blueprint-to-architecture-758631/poster-df6a09468e8d.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-insanely-good-at-blueprint-to-architecture-758631/video-05343674176d.webm)
 

@@ -2,7 +2,7 @@
 
 # GPT-6 Astra is an absolute beast at building 3D games
 
-<a href="https://x.com/Im_IrushiK/status/2096280064019353891">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-an-absolute-beast-at-building-3d-games-353891/video-f68fbe03495e.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-an-absolute-beast-at-building-3d-games-353891/poster-37b7c576df98.webp" alt="GPT-6 Astra is an absolute beast at building 3D games result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra is an absolute beast at building 3D games
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Irushi](https://x.com/Im_IrushiK/status/2096280064019353891)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Irushi
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 Astra is an absolute beast at building 3D games
 It one shot a full BMX racing game with Astra on High reasoning- Downhill bike physics, tricks,jumps,crashes,dynamic rain,cinematic cameras,insane boost effects.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/Im_IrushiK/status/2096280064019353891)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-an-absolute-beast-at-building-3d-games-353891/poster-37b7c576df98.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-an-absolute-beast-at-building-3d-games-353891/video-f68fbe03495e.webm)
 

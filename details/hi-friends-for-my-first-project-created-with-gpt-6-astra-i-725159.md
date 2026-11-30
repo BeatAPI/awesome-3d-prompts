@@ -2,7 +2,7 @@
 
 # Hi Friends, for my first project created with GPT-6 Astra, I built the entire city of Seoul in 3
 
-<a href="https://x.com/synabreu/status/2096557555086725159">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/hi-friends-for-my-first-project-created-with-gpt-6-astra-i-725159/video-69f3f1006f59.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/hi-friends-for-my-first-project-created-with-gpt-6-astra-i-725159/poster-97986207bad1.webp" alt="Hi Friends, for my first project created with GPT-6 Astra, I built the entire city of Seoul in 3 result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ Hi Friends, for my first project created with GPT-6 Astra, I built the entire ci
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [synabreu](https://x.com/synabreu/status/2096557555086725159)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** synabreu
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ Hi Friends, for my first project created with GPT-6 Astra, I built the entire ci
 Hi Friends, for my first project created with GPT-6 Astra, I built the entire city of Seoul in 3D—a small revolution in digital geography!
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/synabreu/status/2096557555086725159)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/hi-friends-for-my-first-project-created-with-gpt-6-astra-i-725159/poster-97986207bad1.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/hi-friends-for-my-first-project-created-with-gpt-6-astra-i-725159/video-69f3f1006f59.webm)
 

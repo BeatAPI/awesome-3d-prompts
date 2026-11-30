@@ -2,7 +2,7 @@
 
 # @theo just one shotted an ai slop fish app with GPT-6 Astra
 
-<a href="https://x.com/nickaldn/status/2096595129108930871">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/theo-just-one-shotted-an-ai-slop-fish-app-with-gpt-6-930871/video-274371c1d7e4.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/theo-just-one-shotted-an-ai-slop-fish-app-with-gpt-6-930871/poster-48ea8039c982.webp" alt="@theo just one shotted an ai slop fish app with GPT-6 Astra result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Servicer Of Software](https://x.com/nickaldn/status/2096595129108930871)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Servicer Of Software
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@
 so i just stole the idea, name, and copied one prompt and asked Astra to generate me a full game and WOW its crazy
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/nickaldn/status/2096595129108930871)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/theo-just-one-shotted-an-ai-slop-fish-app-with-gpt-6-930871/poster-48ea8039c982.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/theo-just-one-shotted-an-ai-slop-fish-app-with-gpt-6-930871/video-274371c1d7e4.webm)
 

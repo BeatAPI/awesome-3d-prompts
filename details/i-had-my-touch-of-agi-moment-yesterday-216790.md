@@ -2,7 +2,7 @@
 
 # I had my “touch of AGI” moment yesterday.
 
-<a href="https://x.com/DanielGri/status/2096852983468216790">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-had-my-touch-of-agi-moment-yesterday-216790/image-3a11467c8e7b.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-had-my-touch-of-agi-moment-yesterday-216790/image-3a11467c8e7b.webp" alt="I had my “touch of AGI” moment yesterday. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I had my “touch of AGI” moment yesterday.
 - **Category:** CAD & 3D Printing
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Daniel Griesser](https://x.com/DanielGri/status/2096852983468216790)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Daniel Griesser
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I had my “touch of AGI” moment yesterday.
 I told it to use computer use in Fusion 360.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/DanielGri/status/2096852983468216790)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-had-my-touch-of-agi-moment-yesterday-216790/image-3a11467c8e7b.webp)
 
 ## Run it with GPT-6 Astra
 

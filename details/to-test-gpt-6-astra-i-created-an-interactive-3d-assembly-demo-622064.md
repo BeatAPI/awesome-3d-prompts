@@ -2,7 +2,7 @@
 
 # To test GPT-6 Astra, I created an interactive 3D assembly demo of the Tesla Model X using it.
 
-<a href="https://x.com/Bennydury/status/2096797928698622064">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/to-test-gpt-6-astra-i-created-an-interactive-3d-assembly-demo-622064/video-8627b669364e.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/to-test-gpt-6-astra-i-created-an-interactive-3d-assembly-demo-622064/poster-24dc6cbe96ae.webp" alt="To test GPT-6 Astra, I created an interactive 3D assembly demo of the Tesla Model X using it. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ To test GPT-6 Astra, I created an interactive 3D assembly demo of the Tesla Mode
 - **Category:** Product Visualization
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Benlee星球观察室](https://x.com/Bennydury/status/2096797928698622064)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Benlee星球观察室
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ To test GPT-6 Astra, I created an interactive 3D assembly demo of the Tesla Mode
 To test GPT-6 Astra, I created an interactive 3D assembly demo of the Tesla Model X using it.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/Bennydury/status/2096797928698622064)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/to-test-gpt-6-astra-i-created-an-interactive-3d-assembly-demo-622064/poster-24dc6cbe96ae.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/to-test-gpt-6-astra-i-created-an-interactive-3d-assembly-demo-622064/video-8627b669364e.webm)
 

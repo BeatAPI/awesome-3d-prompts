@@ -2,7 +2,7 @@
 
 # This is not a 3D render. It is a working four-stroke engine you can take apart in the browser.
 
-<a href="https://x.com/Feraser8/status/2097227711680786884">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/this-is-not-a-3d-render-it-is-a-working-four-stroke-786884/video-d4c6ffa4b38a.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/this-is-not-a-3d-render-it-is-a-working-four-stroke-786884/poster-2206d1e6c26e.webp" alt="This is not a 3D render. It is a working four-stroke engine you can take apart in the browser. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ This is not a 3D render. It is a working four-stroke engine you can take apart i
 - **Category:** CAD & 3D Printing
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Feraser](https://x.com/Feraser8/status/2097227711680786884)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Feraser
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -23,9 +23,9 @@ I gave GPT-6 Astra one brief: turn an engine into interactive software.
 The model is schematic, not manufacturing CAD.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/Feraser8/status/2097227711680786884)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/this-is-not-a-3d-render-it-is-a-working-four-stroke-786884/poster-2206d1e6c26e.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/this-is-not-a-3d-render-it-is-a-working-four-stroke-786884/video-d4c6ffa4b38a.webm)
 

@@ -2,7 +2,7 @@
 
 # someone built this entire 3D city scene in Unity with one prompt to GPT-6 Astra
 
-<a href="https://x.com/rewind02/status/2096660367489298509">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/someone-built-this-entire-3d-city-scene-in-unity-with-one-prompt-298509/video-8ee110f941d1.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/someone-built-this-entire-3d-city-scene-in-unity-with-one-prompt-298509/poster-76f161510b4b.webp" alt="someone built this entire 3D city scene in Unity with one prompt to GPT-6 Astra result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ someone built this entire 3D city scene in Unity with one prompt to GPT-6 Astra
 - **Category:** Game Engines
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [rewind](https://x.com/rewind02/status/2096660367489298509)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** rewind
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ someone built this entire 3D city scene in Unity with one prompt to GPT-6 Astra
 build a 3D city scene, several building types at different heights, cars, roads, billboards, and other big-city elements, everything you need is in Assets/[your folder]
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/rewind02/status/2096660367489298509)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/someone-built-this-entire-3d-city-scene-in-unity-with-one-prompt-298509/poster-76f161510b4b.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/someone-built-this-entire-3d-city-scene-in-unity-with-one-prompt-298509/video-8ee110f941d1.webm)
 

@@ -2,7 +2,7 @@
 
 # @OpenAIDevs I asked GPT-6 Astra to build a Gothic cathedral with Three.js and Blender.
 
-<a href="https://x.com/chloeww0426/status/2096606326692684156">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/openaidevs-i-asked-gpt-6-astra-to-build-a-gothic-cathedral-with-684156/video-c56e76396519.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/openaidevs-i-asked-gpt-6-astra-to-build-a-gothic-cathedral-with-684156/poster-fab167d703da.webp" alt="@OpenAIDevs I asked GPT-6 Astra to build a Gothic cathedral with Three.js and Blender. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Yi](https://x.com/chloeww0426/status/2096606326692684156)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Yi
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@
 @OpenAIDevs I asked GPT-6 Astra to build a Gothic cathedral with Three.js and Blender.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/chloeww0426/status/2096606326692684156)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/openaidevs-i-asked-gpt-6-astra-to-build-a-gothic-cathedral-with-684156/poster-fab167d703da.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/openaidevs-i-asked-gpt-6-astra-to-build-a-gothic-cathedral-with-684156/video-c56e76396519.webm)
 

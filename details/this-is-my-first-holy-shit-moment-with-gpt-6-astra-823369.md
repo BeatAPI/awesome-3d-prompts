@@ -2,7 +2,7 @@
 
 # This is my first "Holy Shit" moment with GPT-6 Astra
 
-<a href="https://x.com/tonyBflako/status/2097147556274823369">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/this-is-my-first-holy-shit-moment-with-gpt-6-astra-823369/video-bc219a1547e3.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/this-is-my-first-holy-shit-moment-with-gpt-6-astra-823369/poster-0807dd681664.webp" alt="This is my first &quot;Holy Shit&quot; moment with GPT-6 Astra result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ This is my first "Holy Shit" moment with GPT-6 Astra
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [tony](https://x.com/tonyBflako/status/2097147556274823369)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** tony
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ This is my first "Holy Shit" moment with GPT-6 Astra
 I asked GPT-6 Astra to create a ROBLOX game, and the results are stunning!
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/tonyBflako/status/2097147556274823369)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/this-is-my-first-holy-shit-moment-with-gpt-6-astra-823369/poster-0807dd681664.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/this-is-my-first-holy-shit-moment-with-gpt-6-astra-823369/video-bc219a1547e3.webm)
 

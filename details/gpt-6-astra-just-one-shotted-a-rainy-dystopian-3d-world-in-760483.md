@@ -2,7 +2,7 @@
 
 # GPT-6 Astra just one-shotted a rainy dystopian 3D world in 45 minutes.
 
-<a href="https://x.com/0x0SojalSec/status/2096513957414760483">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-just-one-shotted-a-rainy-dystopian-3d-world-in-760483/video-2c7222a5cb55.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-just-one-shotted-a-rainy-dystopian-3d-world-in-760483/poster-dff00f5d26e9.webp" alt="GPT-6 Astra just one-shotted a rainy dystopian 3D world in 45 minutes. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra just one-shotted a rainy dystopian 3D world in 45 minutes.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Md Ismail Šojal 🕷️](https://x.com/0x0SojalSec/status/2096513957414760483)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Md Ismail Šojal 🕷️
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 Astra just one-shotted a rainy dystopian 3D world in 45 minutes.
 This entire scene models, textures, lighting, 60fps came from one prompt and Astra.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/0x0SojalSec/status/2096513957414760483)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-just-one-shotted-a-rainy-dystopian-3d-world-in-760483/poster-dff00f5d26e9.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-just-one-shotted-a-rainy-dystopian-3d-world-in-760483/video-2c7222a5cb55.webm)
 

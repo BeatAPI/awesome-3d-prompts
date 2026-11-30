@@ -2,7 +2,7 @@
 
 # I built a Chrome extension that turns YouTube into a 3D cassette player.
 
-<a href="https://x.com/meaningmean_/status/2096785553111036262">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-built-a-chrome-extension-that-turns-youtube-into-a-3d-cassette-036262/video-acd096fe0a42.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-built-a-chrome-extension-that-turns-youtube-into-a-3d-cassette-036262/poster-8665e383f72d.webp" alt="I built a Chrome extension that turns YouTube into a 3D cassette player. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I built a Chrome extension that turns YouTube into a 3D cassette player.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [otter](https://x.com/meaningmean_/status/2096785553111036262)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** otter
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I built a Chrome extension that turns YouTube into a 3D cassette player.
 I built a Chrome extension that turns YouTube into a 3D cassette player.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/meaningmean_/status/2096785553111036262)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-built-a-chrome-extension-that-turns-youtube-into-a-3d-cassette-036262/poster-8665e383f72d.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-built-a-chrome-extension-that-turns-youtube-into-a-3d-cassette-036262/video-acd096fe0a42.webm)
 

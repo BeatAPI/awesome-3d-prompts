@@ -2,7 +2,7 @@
 
 # @OpenAIDevs I asked GPT-6 Astra Ultra to recreate: Girl with a Pearl Earring in full 3D using Bl
 
-<a href="https://x.com/diegocabezas01/status/2096363788517663147">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/openaidevs-i-asked-gpt-6-astra-ultra-to-recreate-girl-with-a-663147/video-81da035d2621.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/openaidevs-i-asked-gpt-6-astra-ultra-to-recreate-girl-with-a-663147/poster-32ba35e30e5e.webp" alt="@OpenAIDevs I asked GPT-6 Astra Ultra to recreate: Girl with a Pearl Earring in full 3D using Bl result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Diego | AI 🚀 - e/acc](https://x.com/diegocabezas01/status/2096363788517663147)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Diego | AI 🚀 - e/acc
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@
 @OpenAIDevs I asked GPT-6 Astra Ultra to recreate: Girl with a Pearl Earring in full 3D using Blender via Computer Use
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/diegocabezas01/status/2096363788517663147)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/openaidevs-i-asked-gpt-6-astra-ultra-to-recreate-girl-with-a-663147/poster-32ba35e30e5e.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/openaidevs-i-asked-gpt-6-astra-ultra-to-recreate-girl-with-a-663147/video-81da035d2621.webm)
 

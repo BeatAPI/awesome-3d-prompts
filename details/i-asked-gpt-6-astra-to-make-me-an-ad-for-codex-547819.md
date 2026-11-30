@@ -2,7 +2,7 @@
 
 # I asked GPT-6 Astra to make me an ad for codex micro in OpenAI style.
 
-<a href="https://x.com/blueemi99/status/2097031518715547819">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-make-me-an-ad-for-codex-547819/video-f45523d8846e.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-make-me-an-ad-for-codex-547819/poster-99280da24fe9.webp" alt="I asked GPT-6 Astra to make me an ad for codex micro in OpenAI style. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked GPT-6 Astra to make me an ad for codex micro in OpenAI style.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [bluedev](https://x.com/blueemi99/status/2097031518715547819)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** bluedev
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -23,9 +23,9 @@ I asked GPT-6 Astra to make me an ad for codex micro in OpenAI style.
 It made the audio, it made the 3d model by itself using blender mcp, from photo references it found, then made the ad with the model.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/blueemi99/status/2097031518715547819)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-make-me-an-ad-for-codex-547819/poster-99280da24fe9.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-make-me-an-ad-for-codex-547819/video-f45523d8846e.webm)
 

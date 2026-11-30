@@ -2,7 +2,7 @@
 
 # GPT-6 Astra Max One Shot: Recreate multiplayer garys mod dark rp in 3js as accurately as you can
 
-<a href="https://x.com/devanmetz/status/2096994663970263195">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-max-one-shot-recreate-multiplayer-garys-mod-dark-rp-263195/video-25dd76f72f65.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-max-one-shot-recreate-multiplayer-garys-mod-dark-rp-263195/poster-5a0545a53ac3.webp" alt="GPT-6 Astra Max One Shot: Recreate multiplayer garys mod dark rp in 3js as accurately as you can result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra Max One Shot: Recreate multiplayer garys mod dark rp in 3js as accur
 - **Category:** Web 3D
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Devan Metz](https://x.com/devanmetz/status/2096994663970263195)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Devan Metz
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -23,9 +23,9 @@ GPT-6 Astra Max One Shot: Recreate multiplayer garys mod dark rp in 3js as accur
 deploy it to https://t.co/H409StcJDD, use my browser, make it ready for launch, remove server player cap, make a video for my x post that will make people want to engage and play the game.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/devanmetz/status/2096994663970263195)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-max-one-shot-recreate-multiplayer-garys-mod-dark-rp-263195/poster-5a0545a53ac3.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-max-one-shot-recreate-multiplayer-garys-mod-dark-rp-263195/video-25dd76f72f65.webm)
 

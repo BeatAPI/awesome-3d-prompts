@@ -2,7 +2,7 @@
 
 # Type one prompt, get a multiplayer open-world game you can actually deploy.
 
-<a href="https://x.com/sahilvermaai/status/2097005275404275996">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/type-one-prompt-get-a-multiplayer-open-world-game-you-can-actually-275996/video-f63a671abcab.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/type-one-prompt-get-a-multiplayer-open-world-game-you-can-actually-275996/poster-29de2ce43f81.webp" alt="Type one prompt, get a multiplayer open-world game you can actually deploy. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ Type one prompt, get a multiplayer open-world game you can actually deploy.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Sahil Verma](https://x.com/sahilvermaai/status/2097005275404275996)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Sahil Verma
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ Type one prompt, get a multiplayer open-world game you can actually deploy.
 Type one prompt, get a multiplayer open-world game you can actually deploy.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/sahilvermaai/status/2097005275404275996)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/type-one-prompt-get-a-multiplayer-open-world-game-you-can-actually-275996/poster-29de2ce43f81.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/type-one-prompt-get-a-multiplayer-open-world-game-you-can-actually-275996/video-f63a671abcab.webm)
 

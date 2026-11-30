@@ -2,7 +2,7 @@
 
 # wtf i told gpt-6 astra to make a photorealistic 3d model of ur mom
 
-<a href="https://x.com/yungcontent/status/2096664538708054375">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/wtf-i-told-gpt-6-astra-to-make-a-photorealistic-3d-model-054375/video-a4fbb8deab18.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/wtf-i-told-gpt-6-astra-to-make-a-photorealistic-3d-model-054375/poster-db2c05c05b10.webp" alt="wtf i told gpt-6 astra to make a photorealistic 3d model of ur mom result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ wtf i told gpt-6 astra to make a photorealistic 3d model of ur mom
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [bloomy btw !! 🌸](https://x.com/yungcontent/status/2096664538708054375)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** bloomy btw !! 🌸
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ wtf i told gpt-6 astra to make a photorealistic 3d model of ur mom
 wtf i told gpt-6 astra to make a photorealistic 3d model of ur mom
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/yungcontent/status/2096664538708054375)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/wtf-i-told-gpt-6-astra-to-make-a-photorealistic-3d-model-054375/poster-db2c05c05b10.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/wtf-i-told-gpt-6-astra-to-make-a-photorealistic-3d-model-054375/video-a4fbb8deab18.webm)
 

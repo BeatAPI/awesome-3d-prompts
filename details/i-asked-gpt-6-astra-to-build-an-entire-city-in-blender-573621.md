@@ -2,7 +2,7 @@
 
 # I asked GPT-6 Astra to build an entire city in Blender.
 
-<a href="https://x.com/Loofyb0i/status/2095941061390573621">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-an-entire-city-in-blender-573621/video-02d292c0fa56.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-an-entire-city-in-blender-573621/poster-42c82d4c4691.webp" alt="I asked GPT-6 Astra to build an entire city in Blender. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked GPT-6 Astra to build an entire city in Blender.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Loofy](https://x.com/Loofyb0i/status/2095941061390573621)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Loofy
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I asked GPT-6 Astra to build an entire city in Blender.
 I asked GPT-6 Astra to build an entire city in Blender.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/Loofyb0i/status/2095941061390573621)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-an-entire-city-in-blender-573621/poster-42c82d4c4691.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-an-entire-city-in-blender-573621/video-02d292c0fa56.webm)
 

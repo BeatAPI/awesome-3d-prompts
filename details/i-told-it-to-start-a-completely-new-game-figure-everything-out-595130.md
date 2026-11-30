@@ -2,7 +2,7 @@
 
 # I told it to start a completely new game, figure everything out on its own, and just play
 
-<a href="https://x.com/DeryaTR_/status/2096791759166595130">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-told-it-to-start-a-completely-new-game-figure-everything-out-595130/video-593cc7037dc2.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-told-it-to-start-a-completely-new-game-figure-everything-out-595130/poster-68e9bbc1ce83.webp" alt="I told it to start a completely new game, figure everything out on its own, and just play result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I told it to start a completely new game, figure everything out on its own, and 
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Derya Unutmaz, MD](https://x.com/DeryaTR_/status/2096791759166595130)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Derya Unutmaz, MD
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I told it to start a completely new game, figure everything out on its own, and 
 I told it to start a completely new game, figure everything out on its own, and just play.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/DeryaTR_/status/2096791759166595130)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-told-it-to-start-a-completely-new-game-figure-everything-out-595130/poster-68e9bbc1ce83.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-told-it-to-start-a-completely-new-game-figure-everything-out-595130/video-593cc7037dc2.webm)
 

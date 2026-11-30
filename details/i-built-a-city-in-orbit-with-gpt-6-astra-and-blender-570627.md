@@ -2,7 +2,7 @@
 
 # I built a city in orbit with GPT-6 Astra and Blender.
 
-<a href="https://x.com/cxk4r4/status/2096790889968570627">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-built-a-city-in-orbit-with-gpt-6-astra-and-blender-570627/image-0a212cf5e53e.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-built-a-city-in-orbit-with-gpt-6-astra-and-blender-570627/image-0a212cf5e53e.webp" alt="I built a city in orbit with GPT-6 Astra and Blender. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I built a city in orbit with GPT-6 Astra and Blender.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [abed](https://x.com/cxk4r4/status/2096790889968570627)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** abed
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I built a city in orbit with GPT-6 Astra and Blender.
 I built a city in orbit with GPT-6 Astra and Blender.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/cxk4r4/status/2096790889968570627)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-built-a-city-in-orbit-with-gpt-6-astra-and-blender-570627/image-0a212cf5e53e.webp)
 
 ## Run it with GPT-6 Astra
 

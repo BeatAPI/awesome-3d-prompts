@@ -2,7 +2,7 @@
 
 # I used GPT-6 Astra to create a 3D model of the vocal tract and larynx for speech and tts and sin
 
-<a href="https://x.com/Darbybailey/status/2096791633719083111">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-create-a-3d-model-of-the-083111/video-d736720205e1.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-create-a-3d-model-of-the-083111/poster-0ebc9a643354.webp" alt="I used GPT-6 Astra to create a 3D model of the vocal tract and larynx for speech and tts and sin result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I used GPT-6 Astra to create a 3D model of the vocal tract and larynx for speech
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Darby 🖍️💫](https://x.com/Darbybailey/status/2096791633719083111)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Darby 🖍️💫
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I used GPT-6 Astra to create a 3D model of the vocal tract and larynx for speech
 I used GPT-6 Astra to create a 3D model of the vocal tract and larynx for speech and tts and singing modeling
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/Darbybailey/status/2096791633719083111)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-create-a-3d-model-of-the-083111/poster-0ebc9a643354.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-create-a-3d-model-of-the-083111/video-d736720205e1.webm)
 

@@ -2,7 +2,7 @@
 
 # I asked GPT-6 Astra to recreate Les Invalides in Paris using Blender, then bring it into Unreal
 
-<a href="https://x.com/emmanuelguillo/status/2096265936294584788">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-recreate-les-invalides-in-paris-using-584788/video-4f04f7049335.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-recreate-les-invalides-in-paris-using-584788/poster-1d9bc4d6e70c.webp" alt="I asked GPT-6 Astra to recreate Les Invalides in Paris using Blender, then bring it into Unreal result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked GPT-6 Astra to recreate Les Invalides in Paris using Blender, then bring
 - **Category:** Game Engines
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Emmanuel Guillo](https://x.com/emmanuelguillo/status/2096265936294584788)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Emmanuel Guillo
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I asked GPT-6 Astra to recreate Les Invalides in Paris using Blender, then bring
 I asked GPT-6 Astra to recreate Les Invalides in Paris using Blender, then bring it into Unreal Engine for a short aerial video.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/emmanuelguillo/status/2096265936294584788)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-recreate-les-invalides-in-paris-using-584788/poster-1d9bc4d6e70c.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-recreate-les-invalides-in-paris-using-584788/video-4f04f7049335.webm)
 

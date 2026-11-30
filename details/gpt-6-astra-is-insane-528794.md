@@ -2,7 +2,7 @@
 
 # GPT-6 Astra is insane.
 
-<a href="https://x.com/06wj/status/2096187384505528794">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-insane-528794/video-a770c8d31194.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-insane-528794/poster-5b992112858e.webp" alt="GPT-6 Astra is insane. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra is insane.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [06wj](https://x.com/06wj/status/2096187384505528794)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** 06wj
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -23,9 +23,9 @@ I gave it one prompt and photos of my LEGO Hogwarts Castle from different angles
 It rebuilt the castle in Blender, piece by piece—then turned it into an interactive web game where you can assemble it from scratch.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/06wj/status/2096187384505528794)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-insane-528794/poster-5b992112858e.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-insane-528794/video-a770c8d31194.webm)
 

@@ -2,7 +2,7 @@
 
 # Okay, this is genuinely impressive.
 
-<a href="https://x.com/Emanuel_Andre7/status/2096528986390085696">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/okay-this-is-genuinely-impressive-085696/video-aa264cd45884.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/okay-this-is-genuinely-impressive-085696/poster-6ba239cbfe98.webp" alt="Okay, this is genuinely impressive. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ Okay, this is genuinely impressive.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Emanuel AOF](https://x.com/Emanuel_Andre7/status/2096528986390085696)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Emanuel AOF
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -23,9 +23,9 @@ I asked GPT-6 Astra to help me understand my own ankle pain.
 It gave me a full interactive 3D atlas — bones, ligaments, tendons, real motion axes, sliders for plantarflexion and inversion, and a live readout of what each ligament is doing.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/Emanuel_Andre7/status/2096528986390085696)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/okay-this-is-genuinely-impressive-085696/poster-6ba239cbfe98.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/okay-this-is-genuinely-impressive-085696/video-aa264cd45884.webm)
 

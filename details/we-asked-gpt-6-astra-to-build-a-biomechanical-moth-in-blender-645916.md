@@ -2,7 +2,7 @@
 
 # We asked GPT-6 Astra to build a biomechanical moth in Blender.
 
-<a href="https://x.com/higgsfield_ai/status/2097069074790645916">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/we-asked-gpt-6-astra-to-build-a-biomechanical-moth-in-blender-645916/video-0e1361b59556.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/we-asked-gpt-6-astra-to-build-a-biomechanical-moth-in-blender-645916/poster-b8b7fd3d9066.webp" alt="We asked GPT-6 Astra to build a biomechanical moth in Blender. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ We asked GPT-6 Astra to build a biomechanical moth in Blender.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Higgsfield AI 🧩](https://x.com/higgsfield_ai/status/2097069074790645916)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Higgsfield AI 🧩
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ We asked GPT-6 Astra to build a biomechanical moth in Blender.
 We asked GPT-6 Astra to build a biomechanical moth in Blender.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/higgsfield_ai/status/2097069074790645916)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/we-asked-gpt-6-astra-to-build-a-biomechanical-moth-in-blender-645916/poster-b8b7fd3d9066.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/we-asked-gpt-6-astra-to-build-a-biomechanical-moth-in-blender-645916/video-0e1361b59556.webm)
 

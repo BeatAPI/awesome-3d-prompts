@@ -2,7 +2,7 @@
 
 # I asked GPT-6 Astra to code a 3D bust of Napoleon with @threejs
 
-<a href="https://x.com/leploutos/status/2096234355395903672">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-code-a-3d-bust-of-napoleon-903672/video-cd5ec0b5f592.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-code-a-3d-bust-of-napoleon-903672/poster-b2df1bf54bab.webp" alt="I asked GPT-6 Astra to code a 3D bust of Napoleon with @threejs result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked GPT-6 Astra to code a 3D bust of Napoleon with @threejs
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Le PLOUTOS](https://x.com/leploutos/status/2096234355395903672)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Le PLOUTOS
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I asked GPT-6 Astra to code a 3D bust of Napoleon with @threejs
 I asked GPT-6 Astra to code a 3D bust of Napoleon with @threejs
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/leploutos/status/2096234355395903672)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-code-a-3d-bust-of-napoleon-903672/poster-b2df1bf54bab.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-code-a-3d-bust-of-napoleon-903672/video-cd5ec0b5f592.webm)
 

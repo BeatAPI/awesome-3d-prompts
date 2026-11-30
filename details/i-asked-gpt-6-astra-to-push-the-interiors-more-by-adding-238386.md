@@ -2,7 +2,7 @@
 
 # I asked GPT-6 Astra to push the interiors more by adding textures, more complex geometry, and HD
 
-<a href="https://x.com/sir_franco_/status/2097027608760238386">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-push-the-interiors-more-by-adding-238386/image-635e2ac17d2d.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-push-the-interiors-more-by-adding-238386/image-635e2ac17d2d.webp" alt="I asked GPT-6 Astra to push the interiors more by adding textures, more complex geometry, and HD result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked GPT-6 Astra to push the interiors more by adding textures, more complex 
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Franco](https://x.com/sir_franco_/status/2097027608760238386)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Franco
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -23,9 +23,9 @@ I asked GPT-6 Astra to push the interiors more by adding textures, more complex 
 I'm still amazed by what Astra can do with Blender.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/sir_franco_/status/2097027608760238386)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-push-the-interiors-more-by-adding-238386/image-635e2ac17d2d.webp)
 
 ## Run it with GPT-6 Astra
 

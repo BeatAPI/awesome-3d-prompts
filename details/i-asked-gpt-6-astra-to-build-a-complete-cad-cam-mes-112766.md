@@ -2,7 +2,7 @@
 
 # I asked GPT-6 Astra to build a complete CAD/CAM/MES system so our clients can quickly design and
 
-<a href="https://x.com/alfonsotames/status/2096698742439112766">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-a-complete-cad-cam-mes-112766/video-bd0fb53ca6ea.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-a-complete-cad-cam-mes-112766/poster-4f0d34109087.webp" alt="I asked GPT-6 Astra to build a complete CAD/CAM/MES system so our clients can quickly design and result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked GPT-6 Astra to build a complete CAD/CAM/MES system so our clients can qu
 - **Category:** CAD & 3D Printing
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Alfonso Tamés](https://x.com/alfonsotames/status/2096698742439112766)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Alfonso Tamés
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I asked GPT-6 Astra to build a complete CAD/CAM/MES system so our clients can qu
 I asked GPT-6 Astra to build a complete CAD/CAM/MES system so our clients can quickly design and order cheap parts from our web site.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/alfonsotames/status/2096698742439112766)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-a-complete-cad-cam-mes-112766/poster-4f0d34109087.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-a-complete-cad-cam-mes-112766/video-bd0fb53ca6ea.webm)
 

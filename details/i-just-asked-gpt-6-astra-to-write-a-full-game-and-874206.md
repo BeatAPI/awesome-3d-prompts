@@ -2,7 +2,7 @@
 
 # I just asked gpt-6 astra to write a full game, and it made this all in one-shot!
 
-<a href="https://x.com/Aryvyo/status/2095826582006874206">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-just-asked-gpt-6-astra-to-write-a-full-game-and-874206/image-3aa85584c37e.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-just-asked-gpt-6-astra-to-write-a-full-game-and-874206/image-3aa85584c37e.webp" alt="I just asked gpt-6 astra to write a full game, and it made this all in one-shot! result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I just asked gpt-6 astra to write a full game, and it made this all in one-shot!
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Aryas](https://x.com/Aryvyo/status/2095826582006874206)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Aryas
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I just asked gpt-6 astra to write a full game, and it made this all in one-shot!
 I just asked gpt-6 astra to write a full game, and it made this all in one-shot!
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/Aryvyo/status/2095826582006874206)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-just-asked-gpt-6-astra-to-write-a-full-game-and-874206/image-3aa85584c37e.webp)
 
 ## Run it with GPT-6 Astra
 

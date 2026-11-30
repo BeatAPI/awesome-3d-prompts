@@ -2,7 +2,7 @@
 
 # One prompt → an entire playable game? 🎮
 
-<a href="https://x.com/AnanyaK90791/status/2096392863496171825">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-prompt-an-entire-playable-game-171825/video-69b49b37d4b3.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-prompt-an-entire-playable-game-171825/poster-7eda8bfb7f7e.webp" alt="One prompt → an entire playable game? 🎮 result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ One prompt → an entire playable game? 🎮
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [The AI Pathway](https://x.com/AnanyaK90791/status/2096392863496171825)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** The AI Pathway
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ One prompt → an entire playable game? 🎮
 One prompt → an entire playable game?
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/AnanyaK90791/status/2096392863496171825)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-prompt-an-entire-playable-game-171825/poster-7eda8bfb7f7e.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-prompt-an-entire-playable-game-171825/video-69b49b37d4b3.webm)
 

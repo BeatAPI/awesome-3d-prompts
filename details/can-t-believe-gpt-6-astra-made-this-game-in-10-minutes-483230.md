@@ -2,7 +2,7 @@
 
 # Can’t believe GPT-6 Astra made this game in 10 minutes with just one prompt.
 
-<a href="https://x.com/MargiShah_18/status/2096757175389483230">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/can-t-believe-gpt-6-astra-made-this-game-in-10-minutes-483230/video-16c2c229d3dc.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/can-t-believe-gpt-6-astra-made-this-game-in-10-minutes-483230/poster-e618c35140b5.webp" alt="Can’t believe GPT-6 Astra made this game in 10 minutes with just one prompt. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ Can’t believe GPT-6 Astra made this game in 10 minutes with just one prompt.
 - **Category:** Web 3D
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Margi Shah](https://x.com/MargiShah_18/status/2096757175389483230)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Margi Shah
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ Can’t believe GPT-6 Astra made this game in 10 minutes with just one prompt.
 Can’t believe GPT-6 Astra made this game in 10 minutes with just one prompt.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/MargiShah_18/status/2096757175389483230)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/can-t-believe-gpt-6-astra-made-this-game-in-10-minutes-483230/poster-e618c35140b5.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/can-t-believe-gpt-6-astra-made-this-game-in-10-minutes-483230/video-16c2c229d3dc.webm)
 

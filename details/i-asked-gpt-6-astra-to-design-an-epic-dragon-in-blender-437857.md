@@ -2,7 +2,7 @@
 
 # I asked GPT-6 Astra to design an epic dragon in Blender and gave it creative freedom
 
-<a href="https://x.com/edwartnoyola/status/2096134057331437857">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-design-an-epic-dragon-in-blender-437857/image-a42b5de554b3.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-design-an-epic-dragon-in-blender-437857/image-a42b5de554b3.webp" alt="I asked GPT-6 Astra to design an epic dragon in Blender and gave it creative freedom result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked GPT-6 Astra to design an epic dragon in Blender and gave it creative fre
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Edward Noyola](https://x.com/edwartnoyola/status/2096134057331437857)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Edward Noyola
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I asked GPT-6 Astra to design an epic dragon in Blender and gave it creative fre
 I asked GPT-6 Astra to design an epic dragon in Blender and gave it creative freedom.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/edwartnoyola/status/2096134057331437857)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-design-an-epic-dragon-in-blender-437857/image-a42b5de554b3.webp)
 
 ## Run it with GPT-6 Astra
 

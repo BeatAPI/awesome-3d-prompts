@@ -2,7 +2,7 @@
 
 # Hakm built an Attack on Titan game, Tim Jayas built a colossus battle game, and Aniket J used As
 
-<a href="https://x.com/AGTPinsights/status/2096067071670972566">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/hakm-built-an-attack-on-titan-game-tim-jayas-built-a-colossus-972566/image-6944458c20ef.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/hakm-built-an-attack-on-titan-game-tim-jayas-built-a-colossus-972566/image-6944458c20ef.webp" alt="Hakm built an Attack on Titan game, Tim Jayas built a colossus battle game, and Aniket J used As result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ Hakm built an Attack on Titan game, Tim Jayas built a colossus battle game, and 
 - **Category:** Game Engines
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [AGTP](https://x.com/AGTPinsights/status/2096067071670972566)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** AGTP
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ Hakm built an Attack on Titan game, Tim Jayas built a colossus battle game, and 
 Hakm built an Attack on Titan game, Tim Jayas built a colossus battle game, and Aniket J used Astra to build a Pacific Rim style mecha battle game from one prompt.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/AGTPinsights/status/2096067071670972566)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/hakm-built-an-attack-on-titan-game-tim-jayas-built-a-colossus-972566/image-6944458c20ef.webp)
 
 ## Run it with GPT-6 Astra
 

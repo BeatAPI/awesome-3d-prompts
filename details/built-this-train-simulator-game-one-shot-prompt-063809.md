@@ -2,7 +2,7 @@
 
 # Built this Train simulator game one shot prompt
 
-<a href="https://x.com/ASh466390/status/2096117245131063809">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/built-this-train-simulator-game-one-shot-prompt-063809/video-f3b10033bbaf.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/built-this-train-simulator-game-one-shot-prompt-063809/poster-0d80b4720301.webp" alt="Built this Train simulator game one shot prompt result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ Built this Train simulator game one shot prompt
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [A Santhosh](https://x.com/ASh466390/status/2096117245131063809)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** A Santhosh
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ Built this Train simulator game one shot prompt
 Built this Train simulator game one shot prompt
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/ASh466390/status/2096117245131063809)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/built-this-train-simulator-game-one-shot-prompt-063809/poster-0d80b4720301.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/built-this-train-simulator-game-one-shot-prompt-063809/video-f3b10033bbaf.webm)
 

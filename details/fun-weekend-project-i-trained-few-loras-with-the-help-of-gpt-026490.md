@@ -2,7 +2,7 @@
 
 # fun weekend project, i trained few LoRAs with the help of GPT-6 Astra for H3 Max by fal.
 
-<a href="https://x.com/egebese/status/2096638827595026490">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/fun-weekend-project-i-trained-few-loras-with-the-help-of-gpt-026490/video-bbb355501b55.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/fun-weekend-project-i-trained-few-loras-with-the-help-of-gpt-026490/poster-a5e249b12010.webp" alt="fun weekend project, i trained few LoRAs with the help of GPT-6 Astra for H3 Max by fal. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ fun weekend project, i trained few LoRAs with the help of GPT-6 Astra for H3 Max
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Ege Beşe](https://x.com/egebese/status/2096638827595026490)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Ege Beşe
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ fun weekend project, i trained few LoRAs with the help of GPT-6 Astra for H3 Max
 i asked it to create me blender scenes for each LoRA with blender MCP.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/egebese/status/2096638827595026490)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/fun-weekend-project-i-trained-few-loras-with-the-help-of-gpt-026490/poster-a5e249b12010.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/fun-weekend-project-i-trained-few-loras-with-the-help-of-gpt-026490/video-bbb355501b55.webm)
 

@@ -2,7 +2,7 @@
 
 # 我使用GPT 6-Astra创造出了Pokepia的场景，调整了两轮提示词，共计耗时了一个小时，消耗了12%的周额度。
 
-<a href="https://x.com/LerSentAI/status/2096092845962637622">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-pokepia-12-637622/video-9060cbd146f4.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-pokepia-12-637622/poster-da6ee5cb4362.webp" alt="我使用GPT 6-Astra创造出了Pokepia的场景，调整了两轮提示词，共计耗时了一个小时，消耗了12%的周额度。 result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [LerSent](https://x.com/LerSentAI/status/2096092845962637622)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** LerSent
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@
 我使用GPT 6-Astra创造出了Pokepia的场景，调整了两轮提示词，共计耗时了一个小时，消耗了12%的周额度。
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/LerSentAI/status/2096092845962637622)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-pokepia-12-637622/poster-da6ee5cb4362.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-pokepia-12-637622/video-9060cbd146f4.webm)
 

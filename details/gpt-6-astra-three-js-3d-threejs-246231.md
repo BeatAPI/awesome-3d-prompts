@@ -2,7 +2,7 @@
 
 # GPT-6 Astra + Three.js ，只使用简单的提示词就构建了一个3D解谜游戏的完整关卡和游戏机制。整个过程我几乎没有干预，只在最后导入增加了音频素材。@threejs
 
-<a href="https://x.com/TvWoo/status/2096505740643246231">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-three-js-3d-threejs-246231/video-b8c0c68fa2df.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-three-js-3d-threejs-246231/poster-6ca5639634cd.webp" alt="GPT-6 Astra + Three.js ，只使用简单的提示词就构建了一个3D解谜游戏的完整关卡和游戏机制。整个过程我几乎没有干预，只在最后导入增加了音频素材。@threejs result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra + Three.js ，只使用简单的提示词就构建了一个3D解谜�
 - **Category:** Web 3D
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Steve的花园儿](https://x.com/TvWoo/status/2096505740643246231)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Steve的花园儿
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 Astra + Three.js ，只使用简单的提示词就构建了一个3D解谜�
 GPT-6 Astra + Three.js ，只使用简单的提示词就构建了一个3D解谜游戏的完整关卡和游戏机制。整个过程我几乎没有干预，只在最后导入增加了音频素材。@threejs
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/TvWoo/status/2096505740643246231)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-three-js-3d-threejs-246231/poster-6ca5639634cd.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-three-js-3d-threejs-246231/video-b8c0c68fa2df.webm)
 

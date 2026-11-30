@@ -2,7 +2,7 @@
 
 # Astra’s leap, in one video.
 
-<a href="https://x.com/world_0618/status/2096960373136224273">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/astra-s-leap-in-one-video-224273/video-3bbb43c846e0.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/astra-s-leap-in-one-video-224273/poster-4306cdfa32af.webp" alt="Astra’s leap, in one video. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ Astra’s leap, in one video.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [谢世杰｜AI游民](https://x.com/world_0618/status/2096960373136224273)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** 谢世杰｜AI游民
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ Astra’s leap, in one video.
 Make an HTML game exactly like the one in this video.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/world_0618/status/2096960373136224273)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/astra-s-leap-in-one-video-224273/poster-4306cdfa32af.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/astra-s-leap-in-one-video-224273/video-3bbb43c846e0.webm)
 

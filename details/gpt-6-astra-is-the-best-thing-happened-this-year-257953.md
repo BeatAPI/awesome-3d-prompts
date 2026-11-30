@@ -2,7 +2,7 @@
 
 # GPT 6 ASTRA IS THE BEST THING HAPPENED THIS YEAR.
 
-<a href="https://x.com/noctav1a/status/2096107343268257953">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-the-best-thing-happened-this-year-257953/image-c83430d8dda6.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-the-best-thing-happened-this-year-257953/image-c83430d8dda6.webp" alt="GPT 6 ASTRA IS THE BEST THING HAPPENED THIS YEAR. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT 6 ASTRA IS THE BEST THING HAPPENED THIS YEAR.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [NOCTAVIA™](https://x.com/noctav1a/status/2096107343268257953)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** NOCTAVIA™
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT 6 ASTRA IS THE BEST THING HAPPENED THIS YEAR.
 I asked to recreate a 3D playable character based on a Noctavia NFT and this is the result.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/noctav1a/status/2096107343268257953)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-the-best-thing-happened-this-year-257953/image-c83430d8dda6.webp)
 
 ## Run it with GPT-6 Astra
 

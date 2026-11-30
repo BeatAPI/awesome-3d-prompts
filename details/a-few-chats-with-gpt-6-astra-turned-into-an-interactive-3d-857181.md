@@ -2,7 +2,7 @@
 
 # 💥 A few chats with GPT-6 Astra turned into an interactive 3D Chinese courtyard!
 
-<a href="https://x.com/MrLarus/status/2096971051334857181">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/a-few-chats-with-gpt-6-astra-turned-into-an-interactive-3d-857181/video-59479f233d0b.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/a-few-chats-with-gpt-6-astra-turned-into-an-interactive-3d-857181/poster-2ba2af73f300.webp" alt="💥 A few chats with GPT-6 Astra turned into an interactive 3D Chinese courtyard! result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@
 - **Category:** Web 3D
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Larus Canus](https://x.com/MrLarus/status/2096971051334857181)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Larus Canus
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -28,9 +28,9 @@ Support orbit controls, zoom, WASD navigation, day/night switching, and a roof t
 Create an original interface that leaves the scene unobstructed. Build in stages, inspect the results in the browser, fix issues, and deliver the runnable project, source files, and setup instructions.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/MrLarus/status/2096971051334857181)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/a-few-chats-with-gpt-6-astra-turned-into-an-interactive-3d-857181/poster-2ba2af73f300.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/a-few-chats-with-gpt-6-astra-turned-into-an-interactive-3d-857181/video-59479f233d0b.webm)
 

@@ -2,7 +2,7 @@
 
 # GPT-6 Astra + Cinema 4D + Higgsfield = 3D animation on another level.
 
-<a href="https://x.com/higgsfield_ai/status/2096325376809341069">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-cinema-4d-higgsfield-3d-animation-on-another-level-341069/video-8412db6d49d5.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-cinema-4d-higgsfield-3d-animation-on-another-level-341069/poster-6a0eebb0df26.webp" alt="GPT-6 Astra + Cinema 4D + Higgsfield = 3D animation on another level. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra + Cinema 4D + Higgsfield = 3D animation on another level.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Higgsfield AI 🧩](https://x.com/higgsfield_ai/status/2096325376809341069)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Higgsfield AI 🧩
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 Astra + Cinema 4D + Higgsfield = 3D animation on another level.
 We created this full 3D kart-racing animation from a single prompt.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/higgsfield_ai/status/2096325376809341069)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-cinema-4d-higgsfield-3d-animation-on-another-level-341069/poster-6a0eebb0df26.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-cinema-4d-higgsfield-3d-animation-on-another-level-341069/video-8412db6d49d5.webm)
 

@@ -2,7 +2,7 @@
 
 # GPT-6 Astra（高）にスーパーファミコンROM形式でマリオカートっぽいゲームを作ってもらいました🏎️
 
-<a href="https://x.com/iwao0/status/2096961494043050155">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-rom-050155/video-426436105ea0.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-rom-050155/poster-b7bbd70c3aef.webp" alt="GPT-6 Astra（高）にスーパーファミコンROM形式でマリオカートっぽいゲームを作ってもらいました🏎️ result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra（高）にスーパーファミコンROM形式でマリオカート
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [岩尾](https://x.com/iwao0/status/2096961494043050155)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** 岩尾
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 Astra（高）にスーパーファミコンROM形式でマリオカート
 GPT-6 Astra（高）にスーパーファミコンROM形式でマリオカートっぽいゲームを作ってもらいました🏎️
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/iwao0/status/2096961494043050155)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-rom-050155/poster-b7bbd70c3aef.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-rom-050155/video-426436105ea0.webm)
 

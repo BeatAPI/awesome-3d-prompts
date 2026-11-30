@@ -2,7 +2,7 @@
 
 # I made this high-fidelity browser-based 3D project demo using GPT-6 Astra in web chat mode.
 
-<a href="https://x.com/shiguaqi1001/status/2096032353059766729">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-made-this-high-fidelity-browser-based-3d-project-demo-using-gpt-766729/video-7061d15afb43.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-made-this-high-fidelity-browser-based-3d-project-demo-using-gpt-766729/poster-015819610fa6.webp" alt="I made this high-fidelity browser-based 3D project demo using GPT-6 Astra in web chat mode. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I made this high-fidelity browser-based 3D project demo using GPT-6 Astra in web
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [shiguaqi](https://x.com/shiguaqi1001/status/2096032353059766729)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** shiguaqi
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I made this high-fidelity browser-based 3D project demo using GPT-6 Astra in web
 I made this high-fidelity browser-based 3D project demo using GPT-6 Astra in web chat mode.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/shiguaqi1001/status/2096032353059766729)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-made-this-high-fidelity-browser-based-3d-project-demo-using-gpt-766729/poster-015819610fa6.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-made-this-high-fidelity-browser-based-3d-project-demo-using-gpt-766729/video-7061d15afb43.webm)
 

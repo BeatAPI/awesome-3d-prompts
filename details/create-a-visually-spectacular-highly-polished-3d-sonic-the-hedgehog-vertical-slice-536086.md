@@ -2,7 +2,7 @@
 
 # Create a visually spectacular, highly polished 3D Sonic the Hedgehog vertical slice in Godot. Do
 
-<a href="https://x.com/AiBattle_/status/2096056285896536086">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/create-a-visually-spectacular-highly-polished-3d-sonic-the-hedgehog-vertical-slice-536086/image-9d273ba9580a.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/create-a-visually-spectacular-highly-polished-3d-sonic-the-hedgehog-vertical-slice-536086/image-9d273ba9580a.webp" alt="Create a visually spectacular, highly polished 3D Sonic the Hedgehog vertical slice in Godot. Do result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ Create a visually spectacular, highly polished 3D Sonic the Hedgehog vertical sl
 - **Category:** Game Engines
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [AiBattle](https://x.com/AiBattle_/status/2096056285896536086)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** AiBattle
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -51,9 +51,9 @@ The highest priority is joyful control and AAA Graphics. The player should const
 When details are unspecified, choose whatever produces the most impressive, energetic, polished, and unmistakably Sonic-like result possible in Godot.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/AiBattle_/status/2096056285896536086)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/create-a-visually-spectacular-highly-polished-3d-sonic-the-hedgehog-vertical-slice-536086/image-9d273ba9580a.webp)
 
 ## Run it with GPT-6 Astra
 

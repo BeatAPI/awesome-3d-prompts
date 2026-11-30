@@ -2,7 +2,7 @@
 
 # GPT-6 Astra is seriously insane.
 
-<a href="https://x.com/Superlob_com/status/2096584379682476163">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-seriously-insane-476163/video-37851ada7e18.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-seriously-insane-476163/poster-ba476c82cffe.webp" alt="GPT-6 Astra is seriously insane. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra is seriously insane.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Superlob](https://x.com/Superlob_com/status/2096584379682476163)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Superlob
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 Astra is seriously insane.
 Make me a GTA-style open-world game set around Cheonggyecheon in Seoul.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/Superlob_com/status/2096584379682476163)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-seriously-insane-476163/poster-ba476c82cffe.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-seriously-insane-476163/video-37851ada7e18.webm)
 

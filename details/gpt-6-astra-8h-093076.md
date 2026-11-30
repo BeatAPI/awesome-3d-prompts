@@ -2,7 +2,7 @@
 
 # GPT-6 Astra 连续运行 8h 的成果（还在继续制作影片中……
 
-<a href="https://x.com/ZHO_ZHO_ZHO/status/2096195128927093076">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-8h-093076/video-647498695b35.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-8h-093076/poster-acc2884d3cda.webp" alt="GPT-6 Astra 连续运行 8h 的成果（还在继续制作影片中…… result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra 连续运行 8h 的成果（还在继续制作影片中……
 - **Category:** CAD & 3D Printing
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [-Zho-](https://x.com/ZHO_ZHO_ZHO/status/2096195128927093076)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** -Zho-
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -39,9 +39,9 @@ GPT-6 Astra 连续运行 8h 的成果（还在继续制作影片中……
 未完成：2个成片和高精度模型
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/ZHO_ZHO_ZHO/status/2096195128927093076)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-8h-093076/poster-acc2884d3cda.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-8h-093076/video-647498695b35.webm)
 

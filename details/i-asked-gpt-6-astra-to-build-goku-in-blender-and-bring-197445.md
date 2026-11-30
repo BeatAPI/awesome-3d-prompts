@@ -2,7 +2,7 @@
 
 # I asked GPT-6 Astra to build Goku in Blender and bring him into Godot. ⚡
 
-<a href="https://x.com/oddjolt/status/2096499208845197445">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-goku-in-blender-and-bring-197445/video-4f800c60ba14.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-goku-in-blender-and-bring-197445/poster-455f1d210250.webp" alt="I asked GPT-6 Astra to build Goku in Blender and bring him into Godot. ⚡ result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked GPT-6 Astra to build Goku in Blender and bring him into Godot. ⚡
 - **Category:** Game Engines
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [OddJolt](https://x.com/oddjolt/status/2096499208845197445)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** OddJolt
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I asked GPT-6 Astra to build Goku in Blender and bring him into Godot. ⚡
 I asked GPT-6 Astra to build Goku in Blender and bring him into Godot.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/oddjolt/status/2096499208845197445)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-goku-in-blender-and-bring-197445/poster-455f1d210250.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-goku-in-blender-and-bring-197445/video-4f800c60ba14.webm)
 

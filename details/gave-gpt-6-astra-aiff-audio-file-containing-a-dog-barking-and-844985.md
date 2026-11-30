@@ -2,7 +2,7 @@
 
 # gave GPT-6 Astra .aiff audio file containing a dog barking and asked it to reconstruct the space
 
-<a href="https://x.com/literallydenis/status/2095989219390844985">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gave-gpt-6-astra-aiff-audio-file-containing-a-dog-barking-and-844985/video-3a03959b5645.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gave-gpt-6-astra-aiff-audio-file-containing-a-dog-barking-and-844985/poster-949367da0093.webp" alt="gave GPT-6 Astra .aiff audio file containing a dog barking and asked it to reconstruct the space result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ gave GPT-6 Astra .aiff audio file containing a dog barking and asked it to recon
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Denis Shiryaev 💙💛](https://x.com/literallydenis/status/2095989219390844985)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Denis Shiryaev 💙💛
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -23,9 +23,9 @@ gave GPT-6 Astra .aiff audio file containing a dog barking and asked it to recon
 For a 2-minute clip, it’s not bad, but it’s not a 3D map (yet)
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/literallydenis/status/2095989219390844985)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gave-gpt-6-astra-aiff-audio-file-containing-a-dog-barking-and-844985/poster-949367da0093.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gave-gpt-6-astra-aiff-audio-file-containing-a-dog-barking-and-844985/video-3a03959b5645.webm)
 

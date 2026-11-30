@@ -2,7 +2,7 @@
 
 # GPT-6 ASTRA BUILT NEED FOR SPEED FROM ONE PROMPT.
 
-<a href="https://x.com/noclipepe/status/2096364501788475797">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-built-need-for-speed-from-one-prompt-475797/video-d8b57eee6af4.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-built-need-for-speed-from-one-prompt-475797/poster-95d1b50d77e6.webp" alt="GPT-6 ASTRA BUILT NEED FOR SPEED FROM ONE PROMPT. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 ASTRA BUILT NEED FOR SPEED FROM ONE PROMPT.
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [noclipepe](https://x.com/noclipepe/status/2096364501788475797)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** noclipepe
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 ASTRA BUILT NEED FOR SPEED FROM ONE PROMPT.
 I asked Astra to build a fully playable 3D street-racing game from scratch via @aimlapi.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/noclipepe/status/2096364501788475797)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-built-need-for-speed-from-one-prompt-475797/poster-95d1b50d77e6.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-built-need-for-speed-from-one-prompt-475797/video-d8b57eee6af4.webm)
 

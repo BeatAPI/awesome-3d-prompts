@@ -2,7 +2,7 @@
 
 # GPT 6 Astra one shot this room 3D scan. This is the new app I started working for #shipaton
 
-<a href="https://x.com/CodeWithKarma/status/2096795134579073236">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-one-shot-this-room-3d-scan-this-is-the-073236/video-7928731f27b8.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-one-shot-this-room-3d-scan-this-is-the-073236/poster-990daeb4157e.webp" alt="GPT 6 Astra one shot this room 3D scan. This is the new app I started working for #shipaton result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT 6 Astra one shot this room 3D scan. This is the new app I started working fo
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Karma](https://x.com/CodeWithKarma/status/2096795134579073236)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Karma
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT 6 Astra one shot this room 3D scan. This is the new app I started working fo
 GPT 6 Astra one shot this room 3D scan.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/CodeWithKarma/status/2096795134579073236)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-one-shot-this-room-3d-scan-this-is-the-073236/poster-990daeb4157e.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-one-shot-this-room-3d-scan-this-is-the-073236/video-7928731f27b8.webm)
 

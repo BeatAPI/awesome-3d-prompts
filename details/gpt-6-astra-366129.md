@@ -2,7 +2,7 @@
 
 # GPT-6 Astraで渋谷スクランブル交差点の制作途中結果。
 
-<a href="https://x.com/Aster_ReOrigin/status/2096413389111366129">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-366129/image-3e2cabe41e9f.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-366129/image-3e2cabe41e9f.webp" alt="GPT-6 Astraで渋谷スクランブル交差点の制作途中結果。 result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astraで渋谷スクランブル交差点の制作途中結果。
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Aster@Roblox Creator](https://x.com/Aster_ReOrigin/status/2096413389111366129)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Aster@Roblox Creator
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 Astraで渋谷スクランブル交差点の制作途中結果。
 一枚目が参考画像、二枚目がBlenderで作ってもらったものです。
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/Aster_ReOrigin/status/2096413389111366129)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-366129/image-3e2cabe41e9f.webp)
 
 ## Run it with GPT-6 Astra
 

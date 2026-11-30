@@ -2,7 +2,7 @@
 
 # HOLY SHIT! I asked GPT-6 Astra to make a simple 3D shooter using threejs. And here's the result
 
-<a href="https://x.com/DemetriusZhomir/status/2096723280186986744">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/holy-shit-i-asked-gpt-6-astra-to-make-a-simple-3d-986744/video-650bb1dc0127.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/holy-shit-i-asked-gpt-6-astra-to-make-a-simple-3d-986744/poster-78c738c49300.webp" alt="HOLY SHIT! I asked GPT-6 Astra to make a simple 3D shooter using threejs. And here's the result result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ HOLY SHIT! I asked GPT-6 Astra to make a simple 3D shooter using threejs. And he
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [This is Dmitry Zhomir](https://x.com/DemetriusZhomir/status/2096723280186986744)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** This is Dmitry Zhomir
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ HOLY SHIT! I asked GPT-6 Astra to make a simple 3D shooter using threejs. And he
 I asked GPT-6 Astra to make a simple 3D shooter using threejs.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/DemetriusZhomir/status/2096723280186986744)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/holy-shit-i-asked-gpt-6-astra-to-make-a-simple-3d-986744/poster-78c738c49300.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/holy-shit-i-asked-gpt-6-astra-to-make-a-simple-3d-986744/video-650bb1dc0127.webm)
 

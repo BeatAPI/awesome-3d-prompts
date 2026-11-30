@@ -2,7 +2,7 @@
 
 # The Egg by Andy Weir
 
-<a href="https://x.com/yungcontent/status/2097198172661813344">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/the-egg-by-andy-weir-813344/video-9df57e6f7432.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/the-egg-by-andy-weir-813344/poster-9854e9cac903.webp" alt="The Egg by Andy Weir result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ The Egg by Andy Weir
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [bloomy btw !! 🌸](https://x.com/yungcontent/status/2097198172661813344)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** bloomy btw !! 🌸
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ The Egg by Andy Weir
 asked gpt-6 astra to oneshot animate a short film of it in blender
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/yungcontent/status/2097198172661813344)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/the-egg-by-andy-weir-813344/poster-9854e9cac903.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/the-egg-by-andy-weir-813344/video-9df57e6f7432.webm)
 

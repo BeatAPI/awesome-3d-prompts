@@ -2,7 +2,7 @@
 
 # I recreated Toronto's Nathan Phillips Square and made a BMX game in it using GPT 6 Astra + Blender
 
-<a href="https://x.com/berman_to/status/2097071876015071676">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-recreated-toronto-s-nathan-phillips-square-and-made-a-bmx-game-071676/video-829367c07d57.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-recreated-toronto-s-nathan-phillips-square-and-made-a-bmx-game-071676/poster-5f1da4663104.webp" alt="I recreated Toronto's Nathan Phillips Square and made a BMX game in it using GPT 6 Astra + Blender result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I recreated Toronto's Nathan Phillips Square and made a BMX game in it using GPT
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [berman](https://x.com/berman_to/status/2097071876015071676)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** berman
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I recreated Toronto's Nathan Phillips Square and made a BMX game in it using GPT
 I recreated Toronto's Nathan Phillips Square and made a BMX game in it using GPT 6 Astra + Blender
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/berman_to/status/2097071876015071676)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-recreated-toronto-s-nathan-phillips-square-and-made-a-bmx-game-071676/poster-5f1da4663104.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-recreated-toronto-s-nathan-phillips-square-and-made-a-bmx-game-071676/video-829367c07d57.webm)
 

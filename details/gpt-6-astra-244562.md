@@ -2,7 +2,7 @@
 
 # GPT-6 Astraでファミコンゲーム作ってみました
 
-<a href="https://x.com/studiokent1/status/2096609074641244562">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-244562/video-2e2706103344.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-244562/poster-035771c70164.webp" alt="GPT-6 Astraでファミコンゲーム作ってみました result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astraでファミコンゲーム作ってみました
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [STUDIO KENT（ゲーム音楽ギタリスト）](https://x.com/studiokent1/status/2096609074641244562)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** STUDIO KENT（ゲーム音楽ギタリスト）
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 Astraでファミコンゲーム作ってみました
 GPT-6 Astraでファミコンゲーム作ってみました
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/studiokent1/status/2096609074641244562)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-244562/poster-035771c70164.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-244562/video-2e2706103344.webm)
 

@@ -2,7 +2,7 @@
 
 # GPT-6 Astra is insane.
 
-<a href="https://x.com/pcmac_hq/status/2096593423213978072">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-insane-978072/video-38e1a5798fce.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-insane-978072/poster-2ed312310f0a.webp" alt="GPT-6 Astra is insane. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra is insane.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [P.MAC🌬️](https://x.com/pcmac_hq/status/2096593423213978072)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** P.MAC🌬️
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 Astra is insane.
 One prompt generates a 3D concept of a software-defined radio PCB.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/pcmac_hq/status/2096593423213978072)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-insane-978072/poster-2ed312310f0a.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-insane-978072/video-38e1a5798fce.webm)
 

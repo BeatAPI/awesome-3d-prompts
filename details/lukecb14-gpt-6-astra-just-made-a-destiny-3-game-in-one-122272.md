@@ -2,7 +2,7 @@
 
 # @LukeCB14 GPT-6 Astra just made a Destiny 3 game in one prompt!
 
-<a href="https://x.com/Reagent_Sparky/status/2097093863966122272">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/lukecb14-gpt-6-astra-just-made-a-destiny-3-game-in-one-122272/image-e6dbdfa95a24.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/lukecb14-gpt-6-astra-just-made-a-destiny-3-game-in-one-122272/image-e6dbdfa95a24.webp" alt="@LukeCB14 GPT-6 Astra just made a Destiny 3 game in one prompt! result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Sparky](https://x.com/Reagent_Sparky/status/2097093863966122272)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Sparky
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@
 @LukeCB14 GPT-6 Astra just made a Destiny 3 game in one prompt!
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/Reagent_Sparky/status/2097093863966122272)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/lukecb14-gpt-6-astra-just-made-a-destiny-3-game-in-one-122272/image-e6dbdfa95a24.webp)
 
 ## Run it with GPT-6 Astra
 

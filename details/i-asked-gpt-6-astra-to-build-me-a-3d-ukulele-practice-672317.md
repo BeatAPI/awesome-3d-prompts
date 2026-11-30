@@ -2,7 +2,7 @@
 
 # I asked GPT-6 Astra to build me a 3D ukulele practice room with Three.js.
 
-<a href="https://x.com/Peter05704721/status/2096425300565672317">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-me-a-3d-ukulele-practice-672317/video-c43b01eb2a74.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-me-a-3d-ukulele-practice-672317/poster-c221cb0fd532.webp" alt="I asked GPT-6 Astra to build me a 3D ukulele practice room with Three.js. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked GPT-6 Astra to build me a 3D ukulele practice room with Three.js.
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Peter](https://x.com/Peter05704721/status/2096425300565672317)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Peter
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I asked GPT-6 Astra to build me a 3D ukulele practice room with Three.js.
 I asked GPT-6 Astra to build me a 3D ukulele practice room with Three.js.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/Peter05704721/status/2096425300565672317)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-me-a-3d-ukulele-practice-672317/poster-c221cb0fd532.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-me-a-3d-ukulele-practice-672317/video-c43b01eb2a74.webm)
 

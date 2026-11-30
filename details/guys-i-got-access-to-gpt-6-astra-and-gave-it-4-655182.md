@@ -2,7 +2,7 @@
 
 # Guys, I got access to GPT-6-Astra and gave it 4 reference photos of Sexyy Red and a one shot pro
 
-<a href="https://x.com/DinnerIsDelayed/status/2096043741626655182">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/guys-i-got-access-to-gpt-6-astra-and-gave-it-4-655182/video-72d02ba59556.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/guys-i-got-access-to-gpt-6-astra-and-gave-it-4-655182/poster-bb9573ac8277.webp" alt="Guys, I got access to GPT-6-Astra and gave it 4 reference photos of Sexyy Red and a one shot pro result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ Guys, I got access to GPT-6-Astra and gave it 4 reference photos of Sexyy Red an
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Will | Engineer & Founder](https://x.com/DinnerIsDelayed/status/2096043741626655182)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Will | Engineer & Founder
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ Guys, I got access to GPT-6-Astra and gave it 4 reference photos of Sexyy Red an
 Guys, I got access to GPT-6-Astra and gave it 4 reference photos of Sexyy Red and a one shot prompt to render a photorealistic model of her in Blender.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/DinnerIsDelayed/status/2096043741626655182)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/guys-i-got-access-to-gpt-6-astra-and-gave-it-4-655182/poster-bb9573ac8277.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/guys-i-got-access-to-gpt-6-astra-and-gave-it-4-655182/video-72d02ba59556.webm)
 

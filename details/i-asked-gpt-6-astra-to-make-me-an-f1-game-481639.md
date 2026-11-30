@@ -2,7 +2,7 @@
 
 # I asked GPT-6 Astra to make me an F1 game.
 
-<a href="https://x.com/arrakis_ai/status/2097124880999481639">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-make-me-an-f1-game-481639/video-256e5124f996.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-make-me-an-f1-game-481639/poster-aa4954bc3696.webp" alt="I asked GPT-6 Astra to make me an F1 game. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked GPT-6 Astra to make me an F1 game.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [CHOI](https://x.com/arrakis_ai/status/2097124880999481639)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** CHOI
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I asked GPT-6 Astra to make me an F1 game.
 I asked GPT-6 Astra to make me an F1 game.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/arrakis_ai/status/2097124880999481639)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-make-me-an-f1-game-481639/poster-aa4954bc3696.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-make-me-an-f1-game-481639/video-256e5124f996.webm)
 

@@ -2,7 +2,7 @@
 
 # every major release i run my own tictactoe-bench.
 
-<a href="https://x.com/eliasstravik/status/2095961834163433840">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/every-major-release-i-run-my-own-tictactoe-bench-433840/video-d0c90c5a156f.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/every-major-release-i-run-my-own-tictactoe-bench-433840/poster-9c0b04353a47.webp" alt="every major release i run my own tictactoe-bench. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ every major release i run my own tictactoe-bench.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Elias Stråvik](https://x.com/eliasstravik/status/2095961834163433840)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Elias Stråvik
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ every major release i run my own tictactoe-bench.
 build a beautiful and minimalistic tictactoe game
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/eliasstravik/status/2095961834163433840)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/every-major-release-i-run-my-own-tictactoe-bench-433840/poster-9c0b04353a47.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/every-major-release-i-run-my-own-tictactoe-bench-433840/video-d0c90c5a156f.webm)
 

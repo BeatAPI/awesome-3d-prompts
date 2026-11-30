@@ -2,7 +2,7 @@
 
 # GPT-6 Astraのモデル性能評価
 
-<a href="https://x.com/StelsRay2/status/2096083014845636816">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-636816/image-af4ea8d84147.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-636816/image-af4ea8d84147.webp" alt="GPT-6 Astraのモデル性能評価 result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astraのモデル性能評価
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [ステスロス@2号機](https://x.com/StelsRay2/status/2096083014845636816)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** ステスロス@2号機
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -23,9 +23,9 @@ GPT-6 Astraのモデル性能評価
 blenderを使用してデザインや見た目重視の近未来バイク、近未来戦車、それに合う撮影用背景のモデルを作成して複数カットのスクショを撮って MCPも使えるはずだけど一番クォリティーを出せる使い方を任せる
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/StelsRay2/status/2096083014845636816)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-636816/image-af4ea8d84147.webp)
 
 ## Run it with GPT-6 Astra
 

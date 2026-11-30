@@ -2,7 +2,7 @@
 
 # GPT-6 Astra just built a playable Pokémon Tibia in the browser with ONE prompt
 
-<a href="https://x.com/gabrielgdutra/status/2096713342731600240">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-just-built-a-playable-pok-mon-tibia-in-the-600240/video-4cc2b28f346b.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-just-built-a-playable-pok-mon-tibia-in-the-600240/poster-f2363af34923.webp" alt="GPT-6 Astra just built a playable Pokémon Tibia in the browser with ONE prompt result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra just built a playable Pokémon Tibia in the browser with ONE prompt
 - **Category:** Web 3D
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Gabriel Dutra](https://x.com/gabrielgdutra/status/2096713342731600240)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Gabriel Dutra
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 Astra just built a playable Pokémon Tibia in the browser with ONE prompt
 GPT-6 Astra just built a playable Pokémon Tibia in the browser with ONE prompt.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/gabrielgdutra/status/2096713342731600240)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-just-built-a-playable-pok-mon-tibia-in-the-600240/poster-f2363af34923.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-just-built-a-playable-pok-mon-tibia-in-the-600240/video-4cc2b28f346b.webm)
 

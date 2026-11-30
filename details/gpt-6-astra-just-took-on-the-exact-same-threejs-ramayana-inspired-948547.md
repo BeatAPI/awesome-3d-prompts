@@ -2,7 +2,7 @@
 
 # GPT-6 Astra just took on the exact same @threejs  Ramayana inspired prompt I used to test Fable 5.1.
 
-<a href="https://x.com/BuildFastWithAI/status/2096150942894948547">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-just-took-on-the-exact-same-threejs-ramayana-inspired-948547/video-2384124dbed0.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-just-took-on-the-exact-same-threejs-ramayana-inspired-948547/poster-2b96f7166bbd.webp" alt="GPT-6 Astra just took on the exact same @threejs  Ramayana inspired prompt I used to test Fable 5.1. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra just took on the exact same @threejs  Ramayana inspired prompt I use
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Build Fast with AI](https://x.com/BuildFastWithAI/status/2096150942894948547)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Build Fast with AI
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 Astra just took on the exact same @threejs  Ramayana inspired prompt I use
 GPT-6 Astra just took on the exact same @threejs Ramayana inspired prompt I used to test Fable 5.1.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/BuildFastWithAI/status/2096150942894948547)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-just-took-on-the-exact-same-threejs-ramayana-inspired-948547/poster-2b96f7166bbd.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-just-took-on-the-exact-same-threejs-ramayana-inspired-948547/video-2384124dbed0.webm)
 

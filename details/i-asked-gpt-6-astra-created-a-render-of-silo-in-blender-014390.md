@@ -2,7 +2,7 @@
 
 # I asked GPT 6 Astra created a render of Silo in blender
 
-<a href="https://x.com/pallavmac/status/2096640904132014390">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-created-a-render-of-silo-in-blender-014390/video-9c13fda44bd2.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-created-a-render-of-silo-in-blender-014390/poster-8972a4cedd62.webp" alt="I asked GPT 6 Astra created a render of Silo in blender result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked GPT 6 Astra created a render of Silo in blender
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Pallav Agarwal](https://x.com/pallavmac/status/2096640904132014390)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Pallav Agarwal
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I asked GPT 6 Astra created a render of Silo in blender
 I asked GPT 6 Astra created a render of Silo in blender.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/pallavmac/status/2096640904132014390)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-created-a-render-of-silo-in-blender-014390/poster-8972a4cedd62.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-created-a-render-of-silo-in-blender-014390/video-9c13fda44bd2.webm)
 

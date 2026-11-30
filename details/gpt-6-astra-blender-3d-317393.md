@@ -2,7 +2,7 @@
 
 # gpt-6 astraにblenderを操作してもらって美少女の3Dモデルを作ってもらいました。
 
-<a href="https://x.com/8guitar_player/status/2097148768630317393">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-blender-3d-317393/image-a1bdccec62be.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-blender-3d-317393/image-a1bdccec62be.webp" alt="gpt-6 astraにblenderを操作してもらって美少女の3Dモデルを作ってもらいました。 result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ gpt-6 astraにblenderを操作してもらって美少女の3Dモデルを作っ
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [ギタープレイヤー@重金属雌小鬼](https://x.com/8guitar_player/status/2097148768630317393)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** ギタープレイヤー@重金属雌小鬼
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ gpt-6 astraにblenderを操作してもらって美少女の3Dモデルを作っ
 gpt-6 astraにblenderを操作してもらって美少女の3Dモデルを作ってもらいました。
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/8guitar_player/status/2097148768630317393)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-blender-3d-317393/image-a1bdccec62be.webp)
 
 ## Run it with GPT-6 Astra
 

@@ -2,7 +2,7 @@
 
 # 遊んでる時間がなくて、想定しないCodexリセットが活用できないのが悔しくて、GPT-6 Astra（Medium）の検証で以下のプロンプトを実行してみた。うーん、ソツがない。
 
-<a href="https://x.com/TaroKichijo/status/2097167383576383502">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/codex-gpt-6-astra-medium-383502/image-a607396c2d9a.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/codex-gpt-6-astra-medium-383502/image-a607396c2d9a.webp" alt="遊んでる時間がなくて、想定しないCodexリセットが活用できないのが悔しくて、GPT-6 Astra（Medium）の検証で以下のプロンプトを実行してみた。うーん、ソツがない。 result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Kichitaro (Kichi Shotaro)](https://x.com/TaroKichijo/status/2097167383576383502)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Kichitaro (Kichi Shotaro)
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@
 『img2threejs/img2threejs を使って、立体的なSkyrimにあるような村の地形を作って。参考画像は自分で作ってください。』
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/TaroKichijo/status/2097167383576383502)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/codex-gpt-6-astra-medium-383502/image-a607396c2d9a.webp)
 
 ## Run it with GPT-6 Astra
 

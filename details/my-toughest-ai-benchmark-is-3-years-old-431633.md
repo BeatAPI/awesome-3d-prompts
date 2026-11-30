@@ -2,7 +2,7 @@
 
 # My toughest AI benchmark is 3 years old
 
-<a href="https://x.com/imoutoftokensFR/status/2096713852314431633">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/my-toughest-ai-benchmark-is-3-years-old-431633/video-528a5dd72b4e.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/my-toughest-ai-benchmark-is-3-years-old-431633/poster-7674791b42c7.webp" alt="My toughest AI benchmark is 3 years old result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ My toughest AI benchmark is 3 years old
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [imoutoftokens](https://x.com/imoutoftokensFR/status/2096713852314431633)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** imoutoftokens
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ My toughest AI benchmark is 3 years old
 GPT-6 Astra built this game for my son from one prompt in 27 minutes
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/imoutoftokensFR/status/2096713852314431633)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/my-toughest-ai-benchmark-is-3-years-old-431633/poster-7674791b42c7.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/my-toughest-ai-benchmark-is-3-years-old-431633/video-528a5dd72b4e.webm)
 

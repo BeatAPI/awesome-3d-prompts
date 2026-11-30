@@ -2,7 +2,7 @@
 
 # I gave it one photo of the Houses of Parliament and a simple prompt, and 10 minutes later it pro
 
-<a href="https://x.com/kayf2010/status/2096372028752240765">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-it-one-photo-of-the-houses-of-parliament-and-a-240765/image-c77041557d9b.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-it-one-photo-of-the-houses-of-parliament-and-a-240765/image-c77041557d9b.webp" alt="I gave it one photo of the Houses of Parliament and a simple prompt, and 10 minutes later it pro result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I gave it one photo of the Houses of Parliament and a simple prompt, and 10 minu
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Kayode fashola](https://x.com/kayf2010/status/2096372028752240765)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Kayode fashola
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I gave it one photo of the Houses of Parliament and a simple prompt, and 10 minu
 I gave it one photo of the Houses of Parliament and a simple prompt, and 10 minutes later it produced a detailed Blender model.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/kayf2010/status/2096372028752240765)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-it-one-photo-of-the-houses-of-parliament-and-a-240765/image-c77041557d9b.webp)
 
 ## Run it with GPT-6 Astra
 

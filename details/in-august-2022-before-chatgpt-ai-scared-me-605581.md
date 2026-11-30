@@ -2,7 +2,7 @@
 
 # In August 2022, before ChatGPT, AI scared me.
 
-<a href="https://x.com/avysotsky/status/2096453673530605581">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/in-august-2022-before-chatgpt-ai-scared-me-605581/video-5a582150ae9c.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/in-august-2022-before-chatgpt-ai-scared-me-605581/poster-fdabe88d3967.webp" alt="In August 2022, before ChatGPT, AI scared me. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ In August 2022, before ChatGPT, AI scared me.
 - **Category:** Product Visualization
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Artem Vysotsky](https://x.com/avysotsky/status/2096453673530605581)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Artem Vysotsky
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ In August 2022, before ChatGPT, AI scared me.
 Then I asked ChatGPT to make a flythrough of the 3D model for a game video.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/avysotsky/status/2096453673530605581)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/in-august-2022-before-chatgpt-ai-scared-me-605581/poster-fdabe88d3967.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/in-august-2022-before-chatgpt-ai-scared-me-605581/video-5a582150ae9c.webm)
 

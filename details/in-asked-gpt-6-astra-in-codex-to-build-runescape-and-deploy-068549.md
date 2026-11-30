@@ -2,7 +2,7 @@
 
 # In asked GPT-6 Astra in Codex to build RuneScape and deploy it to a ChatGPT Site.
 
-<a href="https://x.com/TheRohanVarma/status/2096744577332068549">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/in-asked-gpt-6-astra-in-codex-to-build-runescape-and-deploy-068549/video-5a522c5495e4.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/in-asked-gpt-6-astra-in-codex-to-build-runescape-and-deploy-068549/poster-75fb9c2f4243.webp" alt="In asked GPT-6 Astra in Codex to build RuneScape and deploy it to a ChatGPT Site. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ In asked GPT-6 Astra in Codex to build RuneScape and deploy it to a ChatGPT Site
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Rohan Varma](https://x.com/TheRohanVarma/status/2096744577332068549)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Rohan Varma
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ In asked GPT-6 Astra in Codex to build RuneScape and deploy it to a ChatGPT Site
 I want to make a nice 30 second video that will perform well on twitter, show casing the game that we created here - could you make that video?
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/TheRohanVarma/status/2096744577332068549)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/in-asked-gpt-6-astra-in-codex-to-build-runescape-and-deploy-068549/poster-75fb9c2f4243.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/in-asked-gpt-6-astra-in-codex-to-build-runescape-and-deploy-068549/video-5a522c5495e4.webm)
 

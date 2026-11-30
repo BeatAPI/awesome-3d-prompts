@@ -2,7 +2,7 @@
 
 # I asked GPT-6 Astra to build a Ferrari F40 from scratch in Blender.
 
-<a href="https://x.com/zwb44/status/2096146847098126640">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-a-ferrari-f40-from-scratch-126640/video-98b12b9de771.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-a-ferrari-f40-from-scratch-126640/poster-5534778e2f3b.webp" alt="I asked GPT-6 Astra to build a Ferrari F40 from scratch in Blender. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked GPT-6 Astra to build a Ferrari F40 from scratch in Blender.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [zcw](https://x.com/zwb44/status/2096146847098126640)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** zcw
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I asked GPT-6 Astra to build a Ferrari F40 from scratch in Blender.
 I asked GPT-6 Astra to build a Ferrari F40 from scratch in Blender.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/zwb44/status/2096146847098126640)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-a-ferrari-f40-from-scratch-126640/poster-5534778e2f3b.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-a-ferrari-f40-from-scratch-126640/video-98b12b9de771.webm)
 

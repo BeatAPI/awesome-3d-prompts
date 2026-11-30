@@ -2,7 +2,7 @@
 
 # I asked GPT-6 Astra to build Diagon Alley for me in Blender, and had it walk me through the proc
 
-<a href="https://x.com/koldo2k/status/2096348588930461731">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-diagon-alley-for-me-in-461731/video-cc44ac260b8e.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-diagon-alley-for-me-in-461731/poster-71d4117e55c5.webp" alt="I asked GPT-6 Astra to build Diagon Alley for me in Blender, and had it walk me through the proc result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked GPT-6 Astra to build Diagon Alley for me in Blender, and had it walk me 
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Koldo Huici](https://x.com/koldo2k/status/2096348588930461731)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Koldo Huici
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I asked GPT-6 Astra to build Diagon Alley for me in Blender, and had it walk me 
 I asked GPT-6 Astra to build Diagon Alley for me in Blender, and had it walk me through the process step by step with the camera movement.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/koldo2k/status/2096348588930461731)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-diagon-alley-for-me-in-461731/poster-71d4117e55c5.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-diagon-alley-for-me-in-461731/video-cc44ac260b8e.webm)
 

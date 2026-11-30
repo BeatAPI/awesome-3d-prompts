@@ -2,7 +2,7 @@
 
 # sorry, what?
 
-<a href="https://x.com/SolipsRenatus/status/2096032918112182751">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/sorry-what-182751/image-b02565d1162f.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/sorry-what-182751/image-b02565d1162f.webp" alt="sorry, what? result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ sorry, what?
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Solipsnitsyn Renatus](https://x.com/SolipsRenatus/status/2096032918112182751)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Solipsnitsyn Renatus
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ sorry, what?
 create a fully detailed pirate ship asset in blender
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/SolipsRenatus/status/2096032918112182751)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/sorry-what-182751/image-b02565d1162f.webp)
 
 ## Run it with GPT-6 Astra
 

@@ -2,7 +2,7 @@
 
 # Goddamn, GPT-6 Astra is something really Astraordinary
 
-<a href="https://x.com/thebuggeddev/status/2096141728487178503">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/goddamn-gpt-6-astra-is-something-really-astraordinary-178503/video-cf6a61c0f282.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/goddamn-gpt-6-astra-is-something-really-astraordinary-178503/poster-ba7ba3c51534.webp" alt="Goddamn, GPT-6 Astra is something really Astraordinary result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ Goddamn, GPT-6 Astra is something really Astraordinary
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [The Bugged Dev](https://x.com/thebuggeddev/status/2096141728487178503)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** The Bugged Dev
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ Goddamn, GPT-6 Astra is something really Astraordinary
 I gave it a 3D model and asked it to auto rig the character and add animations like walking, running and a few Kung Fu moves...
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/thebuggeddev/status/2096141728487178503)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/goddamn-gpt-6-astra-is-something-really-astraordinary-178503/poster-ba7ba3c51534.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/goddamn-gpt-6-astra-is-something-really-astraordinary-178503/video-cf6a61c0f282.webm)
 

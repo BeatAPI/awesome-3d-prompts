@@ -2,7 +2,7 @@
 
 # I told GPT 6 Astra to create a game in a 3D world using my custom Rust game lib, and three.js
 
-<a href="https://x.com/captainvacuum/status/2096073167127412890">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-told-gpt-6-astra-to-create-a-game-in-a-3d-412890/image-bb32c65912cc.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-told-gpt-6-astra-to-create-a-game-in-a-3d-412890/image-bb32c65912cc.webp" alt="I told GPT 6 Astra to create a game in a 3D world using my custom Rust game lib, and three.js result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I told GPT 6 Astra to create a game in a 3D world using my custom Rust game lib,
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Captain Vacuum](https://x.com/captainvacuum/status/2096073167127412890)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Captain Vacuum
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I told GPT 6 Astra to create a game in a 3D world using my custom Rust game lib,
 I told GPT 6 Astra to create a game in a 3D world using my custom Rust game lib, and three.js.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/captainvacuum/status/2096073167127412890)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-told-gpt-6-astra-to-create-a-game-in-a-3d-412890/image-bb32c65912cc.webp)
 
 ## Run it with GPT-6 Astra
 

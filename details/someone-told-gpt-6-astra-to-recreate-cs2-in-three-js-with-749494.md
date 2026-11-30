@@ -2,7 +2,7 @@
 
 # Someone told GPT-6 Astra to recreate CS2 in Three.js with basically one prompt
 
-<a href="https://x.com/cs2files/status/2096526852097749494">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/someone-told-gpt-6-astra-to-recreate-cs2-in-three-js-with-749494/video-7f93ca2f5e23.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/someone-told-gpt-6-astra-to-recreate-cs2-in-three-js-with-749494/poster-424dc4eef72b.webp" alt="Someone told GPT-6 Astra to recreate CS2 in Three.js with basically one prompt result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ Someone told GPT-6 Astra to recreate CS2 in Three.js with basically one prompt
 - **Category:** Web 3D
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [CS2 Files](https://x.com/cs2files/status/2096526852097749494)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** CS2 Files
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ Someone told GPT-6 Astra to recreate CS2 in Three.js with basically one prompt
 make me cs2 in three.js, make no mistakes.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/cs2files/status/2096526852097749494)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/someone-told-gpt-6-astra-to-recreate-cs2-in-three-js-with-749494/poster-424dc4eef72b.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/someone-told-gpt-6-astra-to-recreate-cs2-in-three-js-with-749494/video-7f93ca2f5e23.webm)
 

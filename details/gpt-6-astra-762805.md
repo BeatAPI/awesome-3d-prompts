@@ -2,7 +2,7 @@
 
 # GPT-6 Astraであっという間にゲームが完成！🎮
 
-<a href="https://x.com/SSSS_CRYPTOMAN/status/2096248797873762805">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-762805/video-6e567d10b93c.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-762805/poster-e8437a0fce19.webp" alt="GPT-6 Astraであっという間にゲームが完成！🎮 result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astraであっという間にゲームが完成！🎮
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [SSSS.CRYPTOMAN⚡️AI](https://x.com/SSSS_CRYPTOMAN/status/2096248797873762805)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** SSSS.CRYPTOMAN⚡️AI
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 Astraであっという間にゲームが完成！🎮
 「蒼穹紅蓮隊風のシューティングゲーム作って」
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/SSSS_CRYPTOMAN/status/2096248797873762805)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-762805/poster-e8437a0fce19.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-762805/video-6e567d10b93c.webm)
 

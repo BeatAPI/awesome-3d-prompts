@@ -2,7 +2,7 @@
 
 # 1 shotted this w/ GPT-6 Astra
 
-<a href="https://x.com/d4m1n/status/2096258259459964963">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/1-shotted-this-w-gpt-6-astra-964963/video-90bce189147d.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/1-shotted-this-w-gpt-6-astra-964963/poster-37602db5b169.webp" alt="1 shotted this w/ GPT-6 Astra result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Dan ⚡️](https://x.com/d4m1n/status/2096258259459964963)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Dan ⚡️
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -24,9 +24,9 @@ can we create an overall video presenting the concept of AdCar TV?
 make an intro video of 30-60s showing nice visuals (maybe the 3d of the car)? and really cool car animations / branded stuff, showing off the site etc. Use ffmpeg, remotion and qwen 3 tts for voice, and install whatever makes sense, and come up with a cool arboard first and then make the video. there is some music and car sounds in the codebase already.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/d4m1n/status/2096258259459964963)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/1-shotted-this-w-gpt-6-astra-964963/poster-37602db5b169.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/1-shotted-this-w-gpt-6-astra-964963/video-90bce189147d.webm)
 

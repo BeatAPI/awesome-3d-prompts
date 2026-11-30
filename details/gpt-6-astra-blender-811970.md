@@ -2,7 +2,7 @@
 
 # GPT-6 AstraにBlenderを接続して
 
-<a href="https://x.com/gagarot200/status/2096094868770811970">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-blender-811970/video-e8a67980eed2.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-blender-811970/poster-18388ce142b6.webp" alt="GPT-6 AstraにBlenderを接続して result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 AstraにBlenderを接続して
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [ガガロット](https://x.com/gagarot200/status/2096094868770811970)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** ガガロット
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 AstraにBlenderを接続して
 Codexの画像生成スキルで狙った画風のコンセプト画を出し、ゲーム内スクショがその画に近づくまで反復。60fps
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/gagarot200/status/2096094868770811970)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-blender-811970/poster-18388ce142b6.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-blender-811970/video-e8a67980eed2.webm)
 

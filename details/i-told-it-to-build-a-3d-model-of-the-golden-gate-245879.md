@@ -2,7 +2,7 @@
 
 # I told it to build a 3D model of the Golden Gate Bridge
 
-<a href="https://x.com/john_rodrigues_/status/2096664695168245879">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-told-it-to-build-a-3d-model-of-the-golden-gate-245879/video-ff3d5505d334.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-told-it-to-build-a-3d-model-of-the-golden-gate-245879/poster-7a491a3e5cb4.webp" alt="I told it to build a 3D model of the Golden Gate Bridge result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I told it to build a 3D model of the Golden Gate Bridge
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [John Rodrigues](https://x.com/john_rodrigues_/status/2096664695168245879)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** John Rodrigues
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I told it to build a 3D model of the Golden Gate Bridge
 I told it to build a 3D model of the Golden Gate Bridge.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/john_rodrigues_/status/2096664695168245879)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-told-it-to-build-a-3d-model-of-the-golden-gate-245879/poster-7a491a3e5cb4.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-told-it-to-build-a-3d-model-of-the-golden-gate-245879/video-ff3d5505d334.webm)
 

@@ -2,7 +2,7 @@
 
 # Build an F1 game with online multiplayer. Make the models in Blender
 
-<a href="https://x.com/bytesworms/status/2096649912066650168">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/build-an-f1-game-with-online-multiplayer-make-the-models-in-blender-650168/image-2e66dbfd5d8b.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/build-an-f1-game-with-online-multiplayer-make-the-models-in-blender-650168/image-2e66dbfd5d8b.webp" alt="Build an F1 game with online multiplayer. Make the models in Blender result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ Build an F1 game with online multiplayer. Make the models in Blender
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [bytesworms](https://x.com/bytesworms/status/2096649912066650168)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** bytesworms
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ Build an F1 game with online multiplayer. Make the models in Blender
 Build an F1 game with online multiplayer. Make the models in Blender.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/bytesworms/status/2096649912066650168)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/build-an-f1-game-with-online-multiplayer-make-the-models-in-blender-650168/image-2e66dbfd5d8b.webp)
 
 ## Run it with GPT-6 Astra
 

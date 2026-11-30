@@ -2,7 +2,7 @@
 
 # GPT-6 Astra is incredible at 3D animation.
 
-<a href="https://x.com/kircastudio/status/2096933468257054754">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-incredible-at-3d-animation-054754/video-07dbc79a851b.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-incredible-at-3d-animation-054754/poster-04e41d87c1aa.webp" alt="GPT-6 Astra is incredible at 3D animation. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra is incredible at 3D animation.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Yigit Kirca](https://x.com/kircastudio/status/2096933468257054754)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Yigit Kirca
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 Astra is incredible at 3D animation.
 I made this entire scene in Blender from 1 text prompt.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/kircastudio/status/2096933468257054754)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-incredible-at-3d-animation-054754/poster-04e41d87c1aa.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-incredible-at-3d-animation-054754/video-07dbc79a851b.webm)
 

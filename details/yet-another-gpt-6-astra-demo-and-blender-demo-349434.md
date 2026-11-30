@@ -2,7 +2,7 @@
 
 # Yet another GPT 6 Astra demo and blender demo.
 
-<a href="https://x.com/doomdave/status/2096335588727349434">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/yet-another-gpt-6-astra-demo-and-blender-demo-349434/video-6864fd509d19.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/yet-another-gpt-6-astra-demo-and-blender-demo-349434/poster-b7f4d589b2ad.webp" alt="Yet another GPT 6 Astra demo and blender demo. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ Yet another GPT 6 Astra demo and blender demo.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Sarang Borude](https://x.com/doomdave/status/2096335588727349434)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Sarang Borude
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -23,9 +23,9 @@ I asked Astra to make me a dragon from a reference image and then export a 10 se
 This is my first experiment where I asked Astra to used blender in headless mode and it wrote python scripts.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/doomdave/status/2096335588727349434)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/yet-another-gpt-6-astra-demo-and-blender-demo-349434/poster-b7f4d589b2ad.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/yet-another-gpt-6-astra-demo-and-blender-demo-349434/video-6864fd509d19.webm)
 

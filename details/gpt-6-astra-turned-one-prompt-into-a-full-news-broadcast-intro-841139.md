@@ -2,7 +2,7 @@
 
 # GPT-6 Astra turned one prompt into a full news broadcast intro in Blender using Higgsfield.
 
-<a href="https://x.com/higgsfield_ai/status/2096320620862841139">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-turned-one-prompt-into-a-full-news-broadcast-intro-841139/video-a89446ff9721.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-turned-one-prompt-into-a-full-news-broadcast-intro-841139/poster-64a5cbfb7ab8.webp" alt="GPT-6 Astra turned one prompt into a full news broadcast intro in Blender using Higgsfield. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra turned one prompt into a full news broadcast intro in Blender using 
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Higgsfield AI 🧩](https://x.com/higgsfield_ai/status/2096320620862841139)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Higgsfield AI 🧩
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 Astra turned one prompt into a full news broadcast intro in Blender using 
 GPT-6 Astra turned one prompt into a full news broadcast intro in Blender using Higgsfield.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/higgsfield_ai/status/2096320620862841139)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-turned-one-prompt-into-a-full-news-broadcast-intro-841139/poster-64a5cbfb7ab8.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-turned-one-prompt-into-a-full-news-broadcast-intro-841139/video-a89446ff9721.webm)
 

@@ -2,7 +2,7 @@
 
 # I transformed my 2D character logo into a 3D animated one with GPT-6 Astra in 10 mins with one p
 
-<a href="https://x.com/anthonyriera/status/2096559197999501724">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-transformed-my-2d-character-logo-into-a-3d-animated-one-with-501724/video-e39296106423.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-transformed-my-2d-character-logo-into-a-3d-animated-one-with-501724/poster-bb452a23be94.webp" alt="I transformed my 2D character logo into a 3D animated one with GPT-6 Astra in 10 mins with one p result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I transformed my 2D character logo into a 3D animated one with GPT-6 Astra in 10
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Anthony Riera](https://x.com/anthonyriera/status/2096559197999501724)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Anthony Riera
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I transformed my 2D character logo into a 3D animated one with GPT-6 Astra in 10
 I transformed my 2D character logo into a 3D animated one with GPT-6 Astra in 10 mins with one prompt 💀
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/anthonyriera/status/2096559197999501724)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-transformed-my-2d-character-logo-into-a-3d-animated-one-with-501724/poster-bb452a23be94.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-transformed-my-2d-character-logo-into-a-3d-animated-one-with-501724/video-e39296106423.webm)
 

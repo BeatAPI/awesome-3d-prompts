@@ -2,7 +2,7 @@
 
 # I gave GPT-6 Astra a 38 page PDF of blueprints and renders of a cabin
 
-<a href="https://x.com/LukeW/status/2096318130507436073">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-gpt-6-astra-a-38-page-pdf-of-blueprints-and-436073/video-e247d873c8fc.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-gpt-6-astra-a-38-page-pdf-of-blueprints-and-436073/poster-492b3d3fb10b.webp" alt="I gave GPT-6 Astra a 38 page PDF of blueprints and renders of a cabin result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I gave GPT-6 Astra a 38 page PDF of blueprints and renders of a cabin
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Luke Wroblewski](https://x.com/LukeW/status/2096318130507436073)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Luke Wroblewski
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -23,9 +23,9 @@ I gave GPT-6 Astra a 38 page PDF of blueprints and renders of a cabin.
 ~10min and I had a to-scale 3D walkthrough of interior and exterior.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/LukeW/status/2096318130507436073)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-gpt-6-astra-a-38-page-pdf-of-blueprints-and-436073/poster-492b3d3fb10b.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-gpt-6-astra-a-38-page-pdf-of-blueprints-and-436073/video-e247d873c8fc.webm)
 

@@ -2,7 +2,7 @@
 
 # 📝【自分用メモ】GPT-6 Astraの「PCやソフト操作」追加20選
 
-<a href="https://x.com/tetumemo/status/2096470599963136058">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-pc-20-136058/video-a2ec0d4122b3.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-pc-20-136058/poster-b8b18fb9cf85.webp" alt="📝【自分用メモ】GPT-6 Astraの「PCやソフト操作」追加20選 result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [テツメモ｜AI図解×検証｜Newsletter](https://x.com/tetumemo/status/2096470599963136058)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** テツメモ｜AI図解×検証｜Newsletter
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -33,9 +33,9 @@ Take control of my computer using GPT-6 Astra and do the following:
 9. turn it into a cartoon
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/tetumemo/status/2096470599963136058)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-pc-20-136058/poster-b8b18fb9cf85.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-pc-20-136058/video-a2ec0d4122b3.webm)
 

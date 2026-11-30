@@ -2,7 +2,7 @@
 
 # 我让 GPT-6 Astra 做了个游戏，然后让它自己玩、自己录屏，再剪一段开发实录。
 
-<a href="https://x.com/Nin19536/status/2097163153276796943">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-796943/video-8dd49c8f39f1.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-796943/poster-ecdb7271beb2.webp" alt="我让 GPT-6 Astra 做了个游戏，然后让它自己玩、自己录屏，再剪一段开发实录。 result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@
 - **Category:** Game Engines
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Ran.627](https://x.com/Nin19536/status/2097163153276796943)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Ran.627
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@
 我让 GPT-6 Astra 做了个游戏，然后让它自己玩、自己录屏，再剪一段开发实录。
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/Nin19536/status/2097163153276796943)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-796943/poster-ecdb7271beb2.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-796943/video-8dd49c8f39f1.webm)
 

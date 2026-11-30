@@ -2,7 +2,7 @@
 
 # I asked GPT-6 Astra Ultra to generate Max Payne 2 for Android and it literally just one shotted
 
-<a href="https://x.com/0xAnshuman/status/2096478363733086371">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-ultra-to-generate-max-payne-2-for-086371/video-0faa1aacb910.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-ultra-to-generate-max-payne-2-for-086371/poster-22d70cc425e4.webp" alt="I asked GPT-6 Astra Ultra to generate Max Payne 2 for Android and it literally just one shotted result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked GPT-6 Astra Ultra to generate Max Payne 2 for Android and it literally j
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [anshuman](https://x.com/0xAnshuman/status/2096478363733086371)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** anshuman
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I asked GPT-6 Astra Ultra to generate Max Payne 2 for Android and it literally j
 I asked GPT-6 Astra Ultra to generate Max Payne 2 for Android and it literally just one shotted the whole game in just 2.3 GB size.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/0xAnshuman/status/2096478363733086371)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-ultra-to-generate-max-payne-2-for-086371/poster-22d70cc425e4.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-ultra-to-generate-max-payne-2-for-086371/video-0faa1aacb910.webm)
 

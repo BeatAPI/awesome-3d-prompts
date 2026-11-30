@@ -2,7 +2,7 @@
 
 # GPT-6 ASTRA ONE-SHOTTED THIS GAME IN 43 MINUTES.
 
-<a href="https://x.com/zeuuss_01/status/2096337879173591171">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-one-shotted-this-game-in-43-minutes-591171/video-52d732a9803a.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-one-shotted-this-game-in-43-minutes-591171/poster-aa1fce33273b.webp" alt="GPT-6 ASTRA ONE-SHOTTED THIS GAME IN 43 MINUTES. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 ASTRA ONE-SHOTTED THIS GAME IN 43 MINUTES.
 - **Category:** Web 3D
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [ZEUS⚡️](https://x.com/zeuuss_01/status/2096337879173591171)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** ZEUS⚡️
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -220,9 +220,9 @@ that fourth group is the one nobody writes. those five are from a
 game I shipped in august. without them the model rebuilds it.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/zeuuss_01/status/2096337879173591171)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-one-shotted-this-game-in-43-minutes-591171/poster-aa1fce33273b.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-one-shotted-this-game-in-43-minutes-591171/video-52d732a9803a.webm)
 

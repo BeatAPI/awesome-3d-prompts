@@ -2,7 +2,7 @@
 
 # I built the Above the Grey Fog (Tarot Club) scene from Lord of the Mysteries into an interactive
 
-<a href="https://x.com/TsinsiSun/status/2097225513681223751">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-built-the-above-the-grey-fog-tarot-club-scene-from-lord-223751/video-54e5dc0aa35d.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-built-the-above-the-grey-fog-tarot-club-scene-from-lord-223751/poster-73e4e8bbb6ec.webp" alt="I built the Above the Grey Fog (Tarot Club) scene from Lord of the Mysteries into an interactive result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I built the Above the Grey Fog (Tarot Club) scene from Lord of the Mysteries int
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Gloria_TsinsiSun](https://x.com/TsinsiSun/status/2097225513681223751)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Gloria_TsinsiSun
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I built the Above the Grey Fog (Tarot Club) scene from Lord of the Mysteries int
 I built the Above the Grey Fog (Tarot Club) scene from Lord of the Mysteries into an interactive 3D world using GPT-6, Astral, and Blender!
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/TsinsiSun/status/2097225513681223751)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-built-the-above-the-grey-fog-tarot-club-scene-from-lord-223751/poster-73e4e8bbb6ec.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-built-the-above-the-grey-fog-tarot-club-scene-from-lord-223751/video-54e5dc0aa35d.webm)
 

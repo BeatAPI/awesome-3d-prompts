@@ -2,7 +2,7 @@
 
 # GPT-6 Astra looks ready to shake up the game industry.
 
-<a href="https://x.com/bbfu0382/status/2095772780692447578">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-looks-ready-to-shake-up-the-game-industry-447578/video-432aee98e6aa.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-looks-ready-to-shake-up-the-game-industry-447578/poster-ba5efac8a1b2.webp" alt="GPT-6 Astra looks ready to shake up the game industry. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra looks ready to shake up the game industry.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Neurobin](https://x.com/bbfu0382/status/2095772780692447578)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Neurobin
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 Astra looks ready to shake up the game industry.
 With a single prompt, I created a survival game set in Turkey and inspired by The Long Dark:
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/bbfu0382/status/2095772780692447578)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-looks-ready-to-shake-up-the-game-industry-447578/poster-ba5efac8a1b2.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-looks-ready-to-shake-up-the-game-industry-447578/video-432aee98e6aa.webm)
 

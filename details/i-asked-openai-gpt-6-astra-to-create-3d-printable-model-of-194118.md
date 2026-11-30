@@ -2,7 +2,7 @@
 
 # I asked @openai GPT 6 Astra to create 3d printable model of Cybertruck.
 
-<a href="https://x.com/sgtpatel/status/2096685771688194118">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-openai-gpt-6-astra-to-create-3d-printable-model-of-194118/image-02b0b536274b.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-openai-gpt-6-astra-to-create-3d-printable-model-of-194118/image-02b0b536274b.webp" alt="I asked @openai GPT 6 Astra to create 3d printable model of Cybertruck. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked @openai GPT 6 Astra to create 3d printable model of Cybertruck.
 - **Category:** CAD & 3D Printing
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Sergeant Patel](https://x.com/sgtpatel/status/2096685771688194118)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Sergeant Patel
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I asked @openai GPT 6 Astra to create 3d printable model of Cybertruck.
 I asked @openai GPT 6 Astra to create 3d printable model of Cybertruck.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/sgtpatel/status/2096685771688194118)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-openai-gpt-6-astra-to-create-3d-printable-model-of-194118/image-02b0b536274b.webp)
 
 ## Run it with GPT-6 Astra
 

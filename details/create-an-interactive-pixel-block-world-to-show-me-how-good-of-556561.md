@@ -2,7 +2,7 @@
 
 # create an interactive pixel block world to show me how good of a model you are. I want a chinese
 
-<a href="https://x.com/PhilipNora7/status/2095978925029556561">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/create-an-interactive-pixel-block-world-to-show-me-how-good-of-556561/video-b48d89b59ff3.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/create-an-interactive-pixel-block-world-to-show-me-how-good-of-556561/poster-9aa26396a347.webp" alt="create an interactive pixel block world to show me how good of a model you are. I want a chinese result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ create an interactive pixel block world to show me how good of a model you are. 
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Pn](https://x.com/PhilipNora7/status/2095978925029556561)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Pn
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ create an interactive pixel block world to show me how good of a model you are. 
 create an interactive pixel block world to show me how good of a model you are. I want a chinese temple surrounded by pink cherry blossom trees. The entire land should be isolated on its own floating island with waterfalls and mountain landscape surrounding the temple. Do not ask for any input from me, I want you to build this all on your own and make the decisions yourself. Make it so I can change between day and night with a simple switch
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/PhilipNora7/status/2095978925029556561)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/create-an-interactive-pixel-block-world-to-show-me-how-good-of-556561/poster-9aa26396a347.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/create-an-interactive-pixel-block-world-to-show-me-how-good-of-556561/video-b48d89b59ff3.webm)
 

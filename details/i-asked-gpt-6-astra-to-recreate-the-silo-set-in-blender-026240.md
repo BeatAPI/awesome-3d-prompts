@@ -2,7 +2,7 @@
 
 # I asked GPT-6 Astra to recreate the Silo set in Blender.
 
-<a href="https://x.com/ZentrixHQ/status/2096840049690026240">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-recreate-the-silo-set-in-blender-026240/video-cd76b1767d30.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-recreate-the-silo-set-in-blender-026240/poster-5651a7eb8f74.webp" alt="I asked GPT-6 Astra to recreate the Silo set in Blender. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked GPT-6 Astra to recreate the Silo set in Blender.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Zentrix⌚️](https://x.com/ZentrixHQ/status/2096840049690026240)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Zentrix⌚️
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I asked GPT-6 Astra to recreate the Silo set in Blender.
 I asked GPT-6 Astra to recreate the Silo set in Blender.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/ZentrixHQ/status/2096840049690026240)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-recreate-the-silo-set-in-blender-026240/poster-5651a7eb8f74.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-recreate-the-silo-set-in-blender-026240/video-cd76b1767d30.webm)
 

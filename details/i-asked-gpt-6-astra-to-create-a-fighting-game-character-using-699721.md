@@ -2,7 +2,7 @@
 
 # I asked GPT-6 Astra to create a fighting game character using computer use, then went to sleep.
 
-<a href="https://x.com/NhelvUsername/status/2096680473644699721">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-create-a-fighting-game-character-using-699721/image-31b0f054f55d.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-create-a-fighting-game-character-using-699721/image-31b0f054f55d.webp" alt="I asked GPT-6 Astra to create a fighting game character using computer use, then went to sleep. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked GPT-6 Astra to create a fighting game character using computer use, then
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [NhelvY is crying](https://x.com/NhelvUsername/status/2096680473644699721)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** NhelvY is crying
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I asked GPT-6 Astra to create a fighting game character using computer use, then
 I asked GPT-6 Astra to create a fighting game character using computer use, then went to sleep.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/NhelvUsername/status/2096680473644699721)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-create-a-fighting-game-character-using-699721/image-31b0f054f55d.webp)
 
 ## Run it with GPT-6 Astra
 

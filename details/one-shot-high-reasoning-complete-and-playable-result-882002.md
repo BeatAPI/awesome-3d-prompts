@@ -2,7 +2,7 @@
 
 # → One shot, high reasoning, complete and playable result
 
-<a href="https://x.com/RoundtableSpace/status/2096421878931882002">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-shot-high-reasoning-complete-and-playable-result-882002/video-6a7b12859de5.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-shot-high-reasoning-complete-and-playable-result-882002/poster-90f535465cba.webp" alt="→ One shot, high reasoning, complete and playable result result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [0xMarioNawfal](https://x.com/RoundtableSpace/status/2096421878931882002)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** 0xMarioNawfal
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@
 → One shot, high reasoning, complete and playable result
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/RoundtableSpace/status/2096421878931882002)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-shot-high-reasoning-complete-and-playable-result-882002/poster-90f535465cba.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/one-shot-high-reasoning-complete-and-playable-result-882002/video-6a7b12859de5.webm)
 

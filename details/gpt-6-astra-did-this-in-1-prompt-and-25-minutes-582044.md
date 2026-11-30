@@ -2,7 +2,7 @@
 
 # GPT-6 Astra did this in 1 prompt and 25 minutes.
 
-<a href="https://x.com/superalesha/status/2095967568825582044">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-did-this-in-1-prompt-and-25-minutes-582044/video-fc855c118d9b.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-did-this-in-1-prompt-and-25-minutes-582044/poster-68d906c7b792.webp" alt="GPT-6 Astra did this in 1 prompt and 25 minutes. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra did this in 1 prompt and 25 minutes.
 - **Category:** Web 3D
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Alexey Fateev](https://x.com/superalesha/status/2095967568825582044)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Alexey Fateev
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 Astra did this in 1 prompt and 25 minutes.
 Make me the most insane and blast of a high-speed anti-gravity combat racer you can possibly build on ThreeJS + Web shaders bro! The most important things are blistering sense of speed, tight drifting, boost mechanics, track elevation drops, motion blur, and jaw-dropping neon shader lighting. It's an intense futuristic raceway high above a strange world where aggressive AI racers battle for first place. Must have smooth camera banking into turns, shield/weapon pickups, and punchy air-brake physics. 3 craft types: a featherlight glass-cannon speeder, an agile balanced interceptor, and a heavy armored ramming tank. This is a Wipeout / Redout style AAA arcade racer in the browser. Do it right bro, I believe in you! An unusual setting for the game, pick it yourself. Please don't read the memory, don't read anything. Start from a blank slate.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/superalesha/status/2095967568825582044)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-did-this-in-1-prompt-and-25-minutes-582044/poster-68d906c7b792.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-did-this-in-1-prompt-and-25-minutes-582044/video-fc855c118d9b.webm)
 

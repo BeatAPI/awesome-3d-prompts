@@ -2,7 +2,7 @@
 
 # i gave GPT 6 ASTRA one prompt. it used blender on my mac and made this in 15 minutes.
 
-<a href="https://x.com/kerobt/status/2096034774020190506">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-gpt-6-astra-one-prompt-it-used-blender-on-my-190506/image-9327a2fe94de.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-gpt-6-astra-one-prompt-it-used-blender-on-my-190506/image-9327a2fe94de.webp" alt="i gave GPT 6 ASTRA one prompt. it used blender on my mac and made this in 15 minutes. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ i gave GPT 6 ASTRA one prompt. it used blender on my mac and made this in 15 min
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Kerem](https://x.com/kerobt/status/2096034774020190506)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Kerem
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -23,9 +23,9 @@ i gave GPT 6 ASTRA one prompt.
 it used blender on my mac and made this in 15 minutes.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/kerobt/status/2096034774020190506)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-gpt-6-astra-one-prompt-it-used-blender-on-my-190506/image-9327a2fe94de.webp)
 
 ## Run it with GPT-6 Astra
 

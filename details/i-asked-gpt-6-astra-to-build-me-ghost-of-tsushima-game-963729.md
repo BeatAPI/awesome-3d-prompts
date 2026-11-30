@@ -2,7 +2,7 @@
 
 # I asked Gpt 6 Astra to build me "Ghost of Tsushima" game
 
-<a href="https://x.com/karankendre/status/2096577524855963729">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-me-ghost-of-tsushima-game-963729/video-e641605fb4ff.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-me-ghost-of-tsushima-game-963729/poster-c429192b27d2.webp" alt="I asked Gpt 6 Astra to build me &quot;Ghost of Tsushima&quot; game result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked Gpt 6 Astra to build me "Ghost of Tsushima" game
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Karan](https://x.com/karankendre/status/2096577524855963729)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Karan
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I asked Gpt 6 Astra to build me "Ghost of Tsushima" game
 I asked Gpt 6 Astra to build me "Ghost of Tsushima" game
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/karankendre/status/2096577524855963729)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-me-ghost-of-tsushima-game-963729/poster-c429192b27d2.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-me-ghost-of-tsushima-game-963729/video-e641605fb4ff.webm)
 

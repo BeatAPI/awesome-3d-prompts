@@ -2,7 +2,7 @@
 
 # I used GPT-6 Astra to built an interactive 3D human brain you can explode layer by layer.
 
-<a href="https://x.com/CodeByPoonam/status/2096982409648730148">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-built-an-interactive-3d-human-brain-730148/video-4ee98287571e.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-built-an-interactive-3d-human-brain-730148/poster-1fca2bede512.webp" alt="I used GPT-6 Astra to built an interactive 3D human brain you can explode layer by layer. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I used GPT-6 Astra to built an interactive 3D human brain you can explode layer 
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Poonam Soni](https://x.com/CodeByPoonam/status/2096982409648730148)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Poonam Soni
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I used GPT-6 Astra to built an interactive 3D human brain you can explode layer 
 I used GPT-6 Astra to built an interactive 3D human brain you can explode layer by layer.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/CodeByPoonam/status/2096982409648730148)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-built-an-interactive-3d-human-brain-730148/poster-1fca2bede512.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-built-an-interactive-3d-human-brain-730148/video-4ee98287571e.webm)
 

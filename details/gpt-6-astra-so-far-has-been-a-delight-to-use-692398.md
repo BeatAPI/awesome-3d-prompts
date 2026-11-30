@@ -2,7 +2,7 @@
 
 # Gpt-6 Astra so far has been a delight to use
 
-<a href="https://x.com/den_spirin/status/2095963199069692398">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-so-far-has-been-a-delight-to-use-692398/video-31339b549adb.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-so-far-has-been-a-delight-to-use-692398/poster-cc365d85103f.webp" alt="Gpt-6 Astra so far has been a delight to use result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ Gpt-6 Astra so far has been a delight to use
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Denis Spirin](https://x.com/den_spirin/status/2095963199069692398)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Denis Spirin
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ Gpt-6 Astra so far has been a delight to use
 Yesterday I asked it to make me a Brotato-like game and went to sleep
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/den_spirin/status/2095963199069692398)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-so-far-has-been-a-delight-to-use-692398/poster-cc365d85103f.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-so-far-has-been-a-delight-to-use-692398/video-31339b549adb.webm)
 

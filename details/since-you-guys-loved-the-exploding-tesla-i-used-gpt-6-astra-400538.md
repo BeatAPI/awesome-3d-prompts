@@ -2,7 +2,7 @@
 
 # Since you guys loved the exploding Tesla… I used GPT-6 Astra to build a 3D website that breaks d
 
-<a href="https://x.com/Mohd_Jishan0/status/2096423862288400538">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/since-you-guys-loved-the-exploding-tesla-i-used-gpt-6-astra-400538/video-37f8173adbc7.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/since-you-guys-loved-the-exploding-tesla-i-used-gpt-6-astra-400538/poster-c47bd451a28f.webp" alt="Since you guys loved the exploding Tesla… I used GPT-6 Astra to build a 3D website that breaks d result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ Since you guys loved the exploding Tesla… I used GPT-6 Astra to build a 3D web
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Cyber Leaks](https://x.com/Mohd_Jishan0/status/2096423862288400538)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Cyber Leaks
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ Since you guys loved the exploding Tesla… I used GPT-6 Astra to build a 3D web
 Since you guys loved the exploding Tesla… I used GPT-6 Astra to build a 3D website that breaks down the male anatomy into 2,234 individually modeled pieces!
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/Mohd_Jishan0/status/2096423862288400538)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/since-you-guys-loved-the-exploding-tesla-i-used-gpt-6-astra-400538/poster-c47bd451a28f.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/since-you-guys-loved-the-exploding-tesla-i-used-gpt-6-astra-400538/video-37f8173adbc7.webm)
 

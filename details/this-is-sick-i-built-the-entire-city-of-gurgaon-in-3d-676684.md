@@ -2,7 +2,7 @@
 
 # This is sick! I built the entire city of Gurgaon in 3D using GPT-6 Astra
 
-<a href="https://x.com/GulatiYajat/status/2096659142534676684">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/this-is-sick-i-built-the-entire-city-of-gurgaon-in-3d-676684/video-f18bc44f6643.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/this-is-sick-i-built-the-entire-city-of-gurgaon-in-3d-676684/poster-6ff5610113cb.webp" alt="This is sick! I built the entire city of Gurgaon in 3D using GPT-6 Astra result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ This is sick! I built the entire city of Gurgaon in 3D using GPT-6 Astra
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Yajat Gulati](https://x.com/GulatiYajat/status/2096659142534676684)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Yajat Gulati
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ This is sick! I built the entire city of Gurgaon in 3D using GPT-6 Astra
 I built the entire city of Gurgaon in 3D using GPT-6 Astra
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/GulatiYajat/status/2096659142534676684)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/this-is-sick-i-built-the-entire-city-of-gurgaon-in-3d-676684/poster-6ff5610113cb.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/this-is-sick-i-built-the-entire-city-of-gurgaon-in-3d-676684/video-f18bc44f6643.webm)
 

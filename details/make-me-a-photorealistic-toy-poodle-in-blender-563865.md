@@ -2,7 +2,7 @@
 
 # make me a photorealistic toy poodle in Blender
 
-<a href="https://x.com/ashjanderson/status/2096304638282563865">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/make-me-a-photorealistic-toy-poodle-in-blender-563865/image-ecbb0bf83d3b.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/make-me-a-photorealistic-toy-poodle-in-blender-563865/image-ecbb0bf83d3b.webp" alt="make me a photorealistic toy poodle in Blender result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ make me a photorealistic toy poodle in Blender
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Ash Anderson](https://x.com/ashjanderson/status/2096304638282563865)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Ash Anderson
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ make me a photorealistic toy poodle in Blender
 make me a photorealistic toy poodle in Blender
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/ashjanderson/status/2096304638282563865)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/make-me-a-photorealistic-toy-poodle-in-blender-563865/image-ecbb0bf83d3b.webp)
 
 ## Run it with GPT-6 Astra
 

@@ -2,7 +2,7 @@
 
 # since you guys loved the exploding tesla..
 
-<a href="https://x.com/ashebytes/status/2096221988763173186">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/since-you-guys-loved-the-exploding-tesla-173186/video-b04adc68894d.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/since-you-guys-loved-the-exploding-tesla-173186/poster-8a07c6d92457.webp" alt="since you guys loved the exploding tesla.. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ since you guys loved the exploding tesla..
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [ashe](https://x.com/ashebytes/status/2096221988763173186)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** ashe
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ since you guys loved the exploding tesla..
 I used GPT-6 Astra to create a 3D website that pulls apart the male anatomy into 2,234 modeled pieces!
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/ashebytes/status/2096221988763173186)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/since-you-guys-loved-the-exploding-tesla-173186/poster-8a07c6d92457.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/since-you-guys-loved-the-exploding-tesla-173186/video-b04adc68894d.webm)
 

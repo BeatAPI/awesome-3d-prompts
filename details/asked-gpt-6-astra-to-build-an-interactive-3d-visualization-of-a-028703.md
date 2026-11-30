@@ -2,7 +2,7 @@
 
 # Asked GPT-6 Astra to build an interactive 3D visualization of a V8 engine.
 
-<a href="https://x.com/HeyDhruvv/status/2096441229341028703">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-build-an-interactive-3d-visualization-of-a-028703/video-75942cdd7848.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-build-an-interactive-3d-visualization-of-a-028703/poster-e1ecd05e7217.webp" alt="Asked GPT-6 Astra to build an interactive 3D visualization of a V8 engine. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ Asked GPT-6 Astra to build an interactive 3D visualization of a V8 engine.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Dhruv](https://x.com/HeyDhruvv/status/2096441229341028703)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Dhruv
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ Asked GPT-6 Astra to build an interactive 3D visualization of a V8 engine.
 Asked GPT-6 Astra to build an interactive 3D visualization of a V8 engine.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/HeyDhruvv/status/2096441229341028703)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-build-an-interactive-3d-visualization-of-a-028703/poster-e1ecd05e7217.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-build-an-interactive-3d-visualization-of-a-028703/video-75942cdd7848.webm)
 

@@ -2,7 +2,7 @@
 
 # GPT-6 ASTRA JUST MADE GPT-5.6 SOL LOOK OLD.
 
-<a href="https://x.com/noclipepe/status/2096004618895425889">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-just-made-gpt-5-6-sol-look-old-425889/video-a94ced1ccdba.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-just-made-gpt-5-6-sol-look-old-425889/poster-3ba52d7f1250.webp" alt="GPT-6 ASTRA JUST MADE GPT-5.6 SOL LOOK OLD. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 ASTRA JUST MADE GPT-5.6 SOL LOOK OLD.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [noclipepe](https://x.com/noclipepe/status/2096004618895425889)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** noclipepe
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 ASTRA JUST MADE GPT-5.6 SOL LOOK OLD.
 I asked both to build a fully playable claw machine from scratch via @aimlapi.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/noclipepe/status/2096004618895425889)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-just-made-gpt-5-6-sol-look-old-425889/poster-3ba52d7f1250.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-just-made-gpt-5-6-sol-look-old-425889/video-a94ced1ccdba.webm)
 

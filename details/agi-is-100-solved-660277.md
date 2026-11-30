@@ -2,7 +2,7 @@
 
 # AGI is 100% solved.
 
-<a href="https://x.com/higgsfield_ai/status/2096342420543660277">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/agi-is-100-solved-660277/video-868d8555a801.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/agi-is-100-solved-660277/poster-414e669f3b09.webp" alt="AGI is 100% solved. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ AGI is 100% solved.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Higgsfield AI 🧩](https://x.com/higgsfield_ai/status/2096342420543660277)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Higgsfield AI 🧩
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -40,9 +40,9 @@ Take control of my computer using GPT-6 Astra and do the following:
 9. and then turn it into a cartoon using Seedance 2.5 on Higgsfield
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/higgsfield_ai/status/2096342420543660277)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/agi-is-100-solved-660277/poster-414e669f3b09.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/agi-is-100-solved-660277/video-868d8555a801.webm)
 

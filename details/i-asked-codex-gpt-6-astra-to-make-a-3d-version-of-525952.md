@@ -2,7 +2,7 @@
 
 # I asked Codex (GPT-6 Astra) to make a 3D version of my 2D kart racer, with a camera that follows
 
-<a href="https://x.com/yusucase/status/2097144156506525952">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-codex-gpt-6-astra-to-make-a-3d-version-of-525952/video-3281efdb82b7.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-codex-gpt-6-astra-to-make-a-3d-version-of-525952/poster-5dcc1a17b27f.webp" alt="I asked Codex (GPT-6 Astra) to make a 3D version of my 2D kart racer, with a camera that follows result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked Codex (GPT-6 Astra) to make a 3D version of my 2D kart racer, with a cam
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Yusuke Ariyoshi](https://x.com/yusucase/status/2097144156506525952)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Yusuke Ariyoshi
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I asked Codex (GPT-6 Astra) to make a 3D version of my 2D kart racer, with a cam
 I asked Codex (GPT-6 Astra) to make a 3D version of my 2D kart racer, with a camera that follows the kart from behind.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/yusucase/status/2097144156506525952)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-codex-gpt-6-astra-to-make-a-3d-version-of-525952/poster-5dcc1a17b27f.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-codex-gpt-6-astra-to-make-a-3d-version-of-525952/video-3281efdb82b7.webm)
 

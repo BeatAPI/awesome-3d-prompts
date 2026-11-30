@@ -2,7 +2,7 @@
 
 # GPT-6 Astra getting us closer to time travel
 
-<a href="https://x.com/Gradient_Manish/status/2096750611165557043">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-getting-us-closer-to-time-travel-557043/video-2cf9a31a0e83.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-getting-us-closer-to-time-travel-557043/poster-9bc4c0888ef3.webp" alt="GPT-6 Astra getting us closer to time travel result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra getting us closer to time travel
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Manish Gawali](https://x.com/Gradient_Manish/status/2096750611165557043)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Manish Gawali
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -23,9 +23,9 @@ i asked it to prototype a time machine.
 it built a 3D machine with a microwave, a CRT, and two tiny singularities.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/Gradient_Manish/status/2096750611165557043)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-getting-us-closer-to-time-travel-557043/poster-9bc4c0888ef3.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-getting-us-closer-to-time-travel-557043/video-2cf9a31a0e83.webm)
 

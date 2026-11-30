@@ -2,7 +2,7 @@
 
 # 比較のためにGPT-6 Astraでも全く同じプロンプトでロンリープラネットのゲームを作ってもらったんだけど、Fable 5.1のほうが全然いいね。ChatGPTはPlusプランしか課金してな
 
-<a href="https://x.com/philitaro/status/2096151078329012605">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-fable-5-1-chatgpt-plus-012605/video-7105e1989c55.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-fable-5-1-chatgpt-plus-012605/poster-33964fce3036.webp" alt="比較のためにGPT-6 Astraでも全く同じプロンプトでロンリープラネットのゲームを作ってもらったんだけど、Fable 5.1のほうが全然いいね。ChatGPTはPlusプランしか課金してな result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [ヒルトル・フィリップ太郎](https://x.com/philitaro/status/2096151078329012605)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** ヒルトル・フィリップ太郎
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@
 比較のためにGPT-6 Astraでも全く同じプロンプトでロンリープラネットのゲームを作ってもらったんだけど、Fable 5.1のほうが全然いいね。ChatGPTはPlusプランしか課金してないせいか、「中」までしかエフォートを選択できないからかな？
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/philitaro/status/2096151078329012605)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-fable-5-1-chatgpt-plus-012605/poster-33964fce3036.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-fable-5-1-chatgpt-plus-012605/video-7105e1989c55.webm)
 

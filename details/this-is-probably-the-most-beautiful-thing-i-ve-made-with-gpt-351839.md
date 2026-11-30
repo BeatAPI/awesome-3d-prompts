@@ -2,7 +2,7 @@
 
 # This is probably the most beautiful thing I’ve made with GPT-6 Astra so far, The Colosseum in Ro
 
-<a href="https://x.com/SPAC89/status/2096661221164351839">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/this-is-probably-the-most-beautiful-thing-i-ve-made-with-gpt-351839/video-5c183a6fc845.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/this-is-probably-the-most-beautiful-thing-i-ve-made-with-gpt-351839/poster-6c57900b8cd5.webp" alt="This is probably the most beautiful thing I’ve made with GPT-6 Astra so far, The Colosseum in Ro result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ This is probably the most beautiful thing I’ve made with GPT-6 Astra so far, T
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Iam_](https://x.com/SPAC89/status/2096661221164351839)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Iam_
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ This is probably the most beautiful thing I’ve made with GPT-6 Astra so far, T
 This is probably the most beautiful thing I’ve made with GPT-6 Astra so far, The Colosseum in Rome, one of the 7 Wonders of the World, And all I asked it for was:
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/SPAC89/status/2096661221164351839)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/this-is-probably-the-most-beautiful-thing-i-ve-made-with-gpt-351839/poster-6c57900b8cd5.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/this-is-probably-the-most-beautiful-thing-i-ve-made-with-gpt-351839/video-5c183a6fc845.webm)
 

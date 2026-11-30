@@ -2,7 +2,7 @@
 
 # I gave GPT-6 Astra one prompt: build a playable 3D Persepolis.
 
-<a href="https://x.com/made_by_hossein/status/2096454262817534111">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-gpt-6-astra-one-prompt-build-a-playable-3d-persepolis-534111/video-87fad6211a3f.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-gpt-6-astra-one-prompt-build-a-playable-3d-persepolis-534111/poster-031e98c0aba8.webp" alt="I gave GPT-6 Astra one prompt: build a playable 3D Persepolis. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I gave GPT-6 Astra one prompt: build a playable 3D Persepolis.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Hossein H.](https://x.com/made_by_hossein/status/2096454262817534111)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Hossein H.
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I gave GPT-6 Astra one prompt: build a playable 3D Persepolis.
 build a playable 3D Persepolis.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/made_by_hossein/status/2096454262817534111)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-gpt-6-astra-one-prompt-build-a-playable-3d-persepolis-534111/poster-031e98c0aba8.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-gpt-6-astra-one-prompt-build-a-playable-3d-persepolis-534111/video-87fad6211a3f.webm)
 

@@ -2,7 +2,7 @@
 
 # You know I had to do it!!
 
-<a href="https://x.com/goncalo_canhoto/status/2096298425914450021">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/you-know-i-had-to-do-it-450021/video-ad270767c086.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/you-know-i-had-to-do-it-450021/poster-31c825fc88af.webp" alt="You know I had to do it!! result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ You know I had to do it!!
 - **Category:** Web 3D
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Gonçalo Canhoto 🇵🇹](https://x.com/goncalo_canhoto/status/2096298425914450021)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Gonçalo Canhoto 🇵🇹
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ You know I had to do it!!
 gpt-6-astra (High), one prompt, Terreiro do Paço in Lisbon (Blender, not Three.js!)
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/goncalo_canhoto/status/2096298425914450021)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/you-know-i-had-to-do-it-450021/poster-31c825fc88af.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/you-know-i-had-to-do-it-450021/video-ad270767c086.webm)
 

@@ -2,7 +2,7 @@
 
 # GPT-6 AstraとBlenderで初めて「レム」を作ってみたよ〜 @thsottiaux Tibo王様がリセットボタンを押す前に。。。まあまあかな？
 
-<a href="https://x.com/cidkagenou_eacc/status/2097112476693459239">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-blender-thsottiaux-tibo-459239/video-4eac59c66089.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-blender-thsottiaux-tibo-459239/poster-4f91644fd952.webp" alt="GPT-6 AstraとBlenderで初めて「レム」を作ってみたよ〜 @thsottiaux Tibo王様がリセットボタンを押す前に。。。まあまあかな？ result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 AstraとBlenderで初めて「レム」を作ってみたよ〜 @thsottiau
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [cid kagenou (e/acc)](https://x.com/cidkagenou_eacc/status/2097112476693459239)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** cid kagenou (e/acc)
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 AstraとBlenderで初めて「レム」を作ってみたよ〜 @thsottiau
 GPT-6 AstraとBlenderで初めて「レム」を作ってみたよ〜 @thsottiaux Tibo王様がリセットボタンを押す前に。。。まあまあかな？
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/cidkagenou_eacc/status/2097112476693459239)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-blender-thsottiaux-tibo-459239/poster-4f91644fd952.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-blender-thsottiaux-tibo-459239/video-4eac59c66089.webm)
 

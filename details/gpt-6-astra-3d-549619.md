@@ -2,7 +2,7 @@
 
 # GPT-6 Astra にこの前買ったお家の図面と写真を渡して「3D モデルを作って」と言ったら、このレベル、ちょっとやばくないですか？
 
-<a href="https://x.com/vp_udagawa/status/2096431416653549619">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-3d-549619/video-5c3540fe051b.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-3d-549619/poster-69023ce72b76.webp" alt="GPT-6 Astra にこの前買ったお家の図面と写真を渡して「3D モデルを作って」と言ったら、このレベル、ちょっとやばくないですか？ result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra にこの前買ったお家の図面と写真を渡して「3D モ�
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [ウダガワ | 連続会社売却](https://x.com/vp_udagawa/status/2096431416653549619)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** ウダガワ | 連続会社売却
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 Astra にこの前買ったお家の図面と写真を渡して「3D モ�
 GPT-6 Astra にこの前買ったお家の図面と写真を渡して「3D モデルを作って」と言ったら、このレベル、ちょっとやばくないですか？
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/vp_udagawa/status/2096431416653549619)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-3d-549619/poster-69023ce72b76.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-3d-549619/video-5c3540fe051b.webm)
 

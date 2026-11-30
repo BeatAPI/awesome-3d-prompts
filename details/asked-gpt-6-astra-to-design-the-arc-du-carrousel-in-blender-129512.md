@@ -2,7 +2,7 @@
 
 # Asked GPT-6 Astra to design the Arc du Carrousel in Blender and it literally pulled schematics f
 
-<a href="https://x.com/arthurbfrd/status/2095849062545129512">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-design-the-arc-du-carrousel-in-blender-129512/image-fda14ab1b297.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-design-the-arc-du-carrousel-in-blender-129512/image-fda14ab1b297.webp" alt="Asked GPT-6 Astra to design the Arc du Carrousel in Blender and it literally pulled schematics f result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ Asked GPT-6 Astra to design the Arc du Carrousel in Blender and it literally pul
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Arthur Bouffard](https://x.com/arthurbfrd/status/2095849062545129512)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Arthur Bouffard
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ Asked GPT-6 Astra to design the Arc du Carrousel in Blender and it literally pul
 Asked GPT-6 Astra to design the Arc du Carrousel in Blender and it literally pulled schematics from the 1800s + photos from recent renovation works to texture it and built it at the right scale
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/arthurbfrd/status/2095849062545129512)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-design-the-arc-du-carrousel-in-blender-129512/image-fda14ab1b297.webp)
 
 ## Run it with GPT-6 Astra
 

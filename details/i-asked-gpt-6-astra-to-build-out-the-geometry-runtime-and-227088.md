@@ -2,7 +2,7 @@
 
 # I asked GPT-6 Astra to build out the Geometry Runtime and Dynamic Irradiance foundation for the
 
-<a href="https://x.com/lgksec/status/2096745655037227088">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-out-the-geometry-runtime-and-227088/image-213eacff3f10.webp">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-out-the-geometry-runtime-and-227088/image-213eacff3f10.webp" alt="I asked GPT-6 Astra to build out the Geometry Runtime and Dynamic Irradiance foundation for the result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked GPT-6 Astra to build out the Geometry Runtime and Dynamic Irradiance fou
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Logik Security](https://x.com/lgksec/status/2096745655037227088)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Logik Security
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I asked GPT-6 Astra to build out the Geometry Runtime and Dynamic Irradiance fou
 I asked GPT-6 Astra to build out the Geometry Runtime and Dynamic Irradiance foundation for the game engine I’m building for fun.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/lgksec/status/2096745655037227088)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-out-the-geometry-runtime-and-227088/image-213eacff3f10.webp)
 
 ## Run it with GPT-6 Astra
 

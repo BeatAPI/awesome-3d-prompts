@@ -2,7 +2,7 @@
 
 # I asked GPT-6 Astra to build a game where I'm a fish.
 
-<a href="https://x.com/AVachaspat92841/status/2096156244180664627">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-a-game-where-i-m-664627/video-f24a59ce06a6.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-a-game-where-i-m-664627/poster-09dab5911806.webp" alt="I asked GPT-6 Astra to build a game where I'm a fish. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked GPT-6 Astra to build a game where I'm a fish.
 - **Category:** Web 3D
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Ayush Vachaspati](https://x.com/AVachaspat92841/status/2096156244180664627)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Ayush Vachaspati
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -23,9 +23,9 @@ I want to create a fish simulator game.. where we are a fish (which you should b
 First define the full gameply loop and level designs and stuff for this game into a md file and then implement into a game I can play locally on my browser. select the tech stack that is required
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/AVachaspat92841/status/2096156244180664627)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-a-game-where-i-m-664627/poster-09dab5911806.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-a-game-where-i-m-664627/video-f24a59ce06a6.webm)
 

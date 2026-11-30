@@ -2,7 +2,7 @@
 
 # I asked GPT 6 Astra to recreate the 2017 Roblox Anthem Trailer in Blender.
 
-<a href="https://x.com/aur4less/status/2097132460773614056">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-recreate-the-2017-roblox-anthem-trailer-614056/video-e618df794703.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-recreate-the-2017-roblox-anthem-trailer-614056/poster-4eb75e5cdf00.webp" alt="I asked GPT 6 Astra to recreate the 2017 Roblox Anthem Trailer in Blender. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked GPT 6 Astra to recreate the 2017 Roblox Anthem Trailer in Blender.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [aura](https://x.com/aur4less/status/2097132460773614056)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** aura
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I asked GPT 6 Astra to recreate the 2017 Roblox Anthem Trailer in Blender.
 I asked GPT 6 Astra to recreate the 2017 Roblox Anthem Trailer in Blender.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/aur4less/status/2097132460773614056)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-recreate-the-2017-roblox-anthem-trailer-614056/poster-4eb75e5cdf00.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-recreate-the-2017-roblox-anthem-trailer-614056/video-e618df794703.webm)
 

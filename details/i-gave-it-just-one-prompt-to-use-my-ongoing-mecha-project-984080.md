@@ -2,7 +2,7 @@
 
 # I gave it just one prompt to use my ongoing mecha project and build a pacific rim style battle g
 
-<a href="https://x.com/aniketjart/status/2096019868713984080">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-it-just-one-prompt-to-use-my-ongoing-mecha-project-984080/video-52ab3320384f.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-it-just-one-prompt-to-use-my-ongoing-mecha-project-984080/poster-c29325d57aa0.webp" alt="I gave it just one prompt to use my ongoing mecha project and build a pacific rim style battle g result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I gave it just one prompt to use my ongoing mecha project and build a pacific ri
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Aniket J](https://x.com/aniketjart/status/2096019868713984080)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Aniket J
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I gave it just one prompt to use my ongoing mecha project and build a pacific ri
 I gave it just one prompt to use my ongoing mecha project and build a pacific rim style battle game.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/aniketjart/status/2096019868713984080)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-it-just-one-prompt-to-use-my-ongoing-mecha-project-984080/poster-c29325d57aa0.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-gave-it-just-one-prompt-to-use-my-ongoing-mecha-project-984080/video-52ab3320384f.webm)
 

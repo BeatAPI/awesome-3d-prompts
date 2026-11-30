@@ -2,7 +2,7 @@
 
 # I used GPT-6 Astra to build a shared world where every encounter leaves a trace.
 
-<a href="https://x.com/bpowtweets/status/2097153938818474154">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-build-a-shared-world-where-every-474154/video-bf99f929f59e.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-build-a-shared-world-where-every-474154/poster-689e0783cbfc.webp" alt="I used GPT-6 Astra to build a shared world where every encounter leaves a trace. result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I used GPT-6 Astra to build a shared world where every encounter leaves a trace.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Brandon Powers](https://x.com/bpowtweets/status/2097153938818474154)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Brandon Powers
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I used GPT-6 Astra to build a shared world where every encounter leaves a trace.
 I used GPT-6 Astra to build a shared world where every encounter leaves a trace.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/bpowtweets/status/2097153938818474154)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-build-a-shared-world-where-every-474154/poster-689e0783cbfc.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-build-a-shared-world-where-every-474154/video-bf99f929f59e.webm)
 

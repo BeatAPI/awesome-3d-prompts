@@ -2,7 +2,7 @@
 
 # I asked GPT-6 Astra to upgrade my basic 3D browser experiment
 
-<a href="https://x.com/Simone_dev_com/status/2096961692693623244">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-upgrade-my-basic-3d-browser-experiment-623244/video-00dde4c0479a.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-upgrade-my-basic-3d-browser-experiment-623244/poster-91dc7da52043.webp" alt="I asked GPT-6 Astra to upgrade my basic 3D browser experiment result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I asked GPT-6 Astra to upgrade my basic 3D browser experiment
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Simone Andreotti](https://x.com/Simone_dev_com/status/2096961692693623244)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Simone Andreotti
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I asked GPT-6 Astra to upgrade my basic 3D browser experiment
 I asked GPT-6 Astra to upgrade my basic 3D browser experiment.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/Simone_dev_com/status/2096961692693623244)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-upgrade-my-basic-3d-browser-experiment-623244/poster-91dc7da52043.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-upgrade-my-basic-3d-browser-experiment-623244/video-00dde4c0479a.webm)
 

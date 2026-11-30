@@ -2,7 +2,7 @@
 
 # 这是我用GPT-6 Astra生成的《牛来》动画。它是GPT-6自己用Blender建模的，配音、背景音乐和分镜，以及最后的导出视频，都是GPT-6自己生成的。。。
 
-<a href="https://x.com/HalfAI_Official/status/2096438964148437192">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-gpt-6-blender-gpt-6-437192/video-1c0e9bf5fce7.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-gpt-6-blender-gpt-6-437192/poster-e86024e9103e.webp" alt="这是我用GPT-6 Astra生成的《牛来》动画。它是GPT-6自己用Blender建模的，配音、背景音乐和分镜，以及最后的导出视频，都是GPT-6自己生成的。。。 result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [HalfAI](https://x.com/HalfAI_Official/status/2096438964148437192)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** HalfAI
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@
 这是我用GPT-6 Astra生成的《牛来》动画。它是GPT-6自己用Blender建模的，配音、背景音乐和分镜，以及最后的导出视频，都是GPT-6自己生成的。。。
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/HalfAI_Official/status/2096438964148437192)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-gpt-6-blender-gpt-6-437192/poster-e86024e9103e.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-gpt-6-blender-gpt-6-437192/video-1c0e9bf5fce7.webm)
 

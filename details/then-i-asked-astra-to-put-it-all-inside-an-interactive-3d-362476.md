@@ -2,7 +2,7 @@
 
 # → Then I asked Astra to put it all inside an interactive 3D carousel
 
-<a href="https://x.com/prkeshari/status/2096681032808362476">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/then-i-asked-astra-to-put-it-all-inside-an-interactive-3d-362476/video-d742f2cf94ee.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/then-i-asked-astra-to-put-it-all-inside-an-interactive-3d-362476/poster-20cb31b0d38f.webp" alt="→ Then I asked Astra to put it all inside an interactive 3D carousel result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Prateek K. Keshari](https://x.com/prkeshari/status/2096681032808362476)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Prateek K. Keshari
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@
 → Then I asked Astra to put it all inside an interactive 3D carousel.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/prkeshari/status/2096681032808362476)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/then-i-asked-astra-to-put-it-all-inside-an-interactive-3d-362476/poster-20cb31b0d38f.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/then-i-asked-astra-to-put-it-all-inside-an-interactive-3d-362476/video-d742f2cf94ee.webm)
 

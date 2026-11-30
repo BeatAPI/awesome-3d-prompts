@@ -2,7 +2,7 @@
 
 # I used GPT-6 Astra to create a 3D website that breaks down how Michelangelo carved David (most f
 
-<a href="https://x.com/pvergadia/status/2097200054499176672">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-create-a-3d-website-that-breaks-176672/video-0bf7563fe2a0.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-create-a-3d-website-that-breaks-176672/poster-ab226c5a1024.webp" alt="I used GPT-6 Astra to create a 3D website that breaks down how Michelangelo carved David (most f result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ I used GPT-6 Astra to create a 3D website that breaks down how Michelangelo carv
 - **Category:** Product Visualization
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Priyanka Vergadia](https://x.com/pvergadia/status/2097200054499176672)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Priyanka Vergadia
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ I used GPT-6 Astra to create a 3D website that breaks down how Michelangelo carv
 I used GPT-6 Astra to create a 3D website that breaks down how Michelangelo carved David (most famous Renaissance art) into 3,672 individual chisel strokes.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/pvergadia/status/2097200054499176672)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-create-a-3d-website-that-breaks-176672/poster-ab226c5a1024.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-create-a-3d-website-that-breaks-176672/video-0bf7563fe2a0.webm)
 

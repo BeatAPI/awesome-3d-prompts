@@ -2,7 +2,7 @@
 
 # GPT-6 Astra just ONE-SHOTTED a game that peaked at $338 million ARR
 
-<a href="https://x.com/MozeTech/status/2095981655370666076">
+<a href="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-just-one-shotted-a-game-that-peaked-at-338-666076/video-9672f6b37fb9.webm">
   <img src="https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-just-one-shotted-a-game-that-peaked-at-338-666076/poster-ea423954b5cd.webp" alt="GPT-6 Astra just ONE-SHOTTED a game that peaked at $338 million ARR result preview" width="900" />
 </a>
 
@@ -13,8 +13,8 @@ GPT-6 Astra just ONE-SHOTTED a game that peaked at $338 million ARR
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator:** [Max](https://x.com/MozeTech/status/2095981655370666076)
-- **Rights:** review-required; preview and prompt retain source attribution
+- **Creator Credit:** Max
+- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
 
 ## Prompt
 
@@ -22,9 +22,9 @@ GPT-6 Astra just ONE-SHOTTED a game that peaked at $338 million ARR
 I told it to make the graphics better and 3D, but was honestly super disappointed with it.
 ~~~~
 
-## Original result and attribution
+## Self-Hosted Result on BeatAPI Media
 
-[View the original post and result on X](https://x.com/MozeTech/status/2095981655370666076)
+[View full-resolution preview on BeatAPI Media](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-just-one-shotted-a-game-that-peaked-at-338-666076/poster-ea423954b5cd.webp)
 
 [Watch the optimized WebM result](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-just-one-shotted-a-game-that-peaked-at-338-666076/video-9672f6b37fb9.webm)
 
