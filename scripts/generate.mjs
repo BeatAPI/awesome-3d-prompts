@@ -2,7 +2,14 @@ import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 
 const root = new URL('..', import.meta.url);
 const prompts = JSON.parse(await readFile(new URL('data/prompts.json', root), 'utf8'));
+let multimodelCases = [];
+try {
+  multimodelCases = JSON.parse(await readFile(new URL('data/multimodel-3d.json', root), 'utf8'));
+} catch {
+  multimodelCases = [];
+}
 const detailsDir = new URL('details/', root);
+const multimodelDetailsDir = new URL('details/multimodel/', root);
 const catalogDir = new URL('catalog/', root);
 const videoCount = prompts.filter((item) => item.result.media_type === 'video').length;
 const imageCount = prompts.length - videoCount;
@@ -104,6 +111,59 @@ function categoryNavigation(language) {
   return categoryOrder
     .map((category) => `[${labels.categories[category]} (${categories.get(category).length})](catalog/${category}.md)`)
     .join(' · ');
+}
+
+function formatLikes(n = 0) {
+  if (!n || n <= 0) return '';
+  if (n >= 1000) return `♥ ${(n / 1000).toFixed(1)}k`;
+  return `♥ ${n}`;
+}
+
+function renderMultimodelSection(language) {
+  if (!multimodelCases.length) return '';
+  const isZh = language === 'zh';
+  const groups = [
+    { id: 'claude-fable-5-2', en: 'Claude Fable 5.2 — Viral 3D Worlds & Games', zh: 'Claude Fable 5.2 — 爆款 3D 世界与场景', apiUrl: 'https://beatapi.io/claude-fable-5-2-api' },
+    { id: 'gpt-6-2-astra', en: 'GPT-6.2 Astra — High-Precision 3D & WebGL', zh: 'GPT-6.2 Astra — 高精度 3D 与 WebGL', apiUrl: 'https://beatapi.io/gpt-6-2-astra-api' },
+    { id: 'gemini-4', en: 'Gemini 4 Neon / Carbon — Spatial 3D & Voxel Worlds', zh: 'Gemini 4 Neon / Carbon — 空间 3D 与体素世界', apiUrl: 'https://beatapi.io/gemini-4-neon-api' },
+    { id: 'claude-opus-5-5', en: 'Claude Opus 5.5 — Three.js & Interactive 3D', zh: 'Claude Opus 5.5 — Three.js 与交互式 3D', apiUrl: 'https://beatapi.io/claude-opus-5-5-api' },
+  ];
+  const out = [
+    isZh
+      ? `## 🔥 多模型高赞 3D 精选（新增 ${multimodelCases.length} 条自托管案例）`
+      : `## 🔥 High-Heat Multi-Model 3D Showcases (+${multimodelCases.length} Self-Hosted Cases)`,
+    '',
+    isZh
+      ? '除下方 306 条 GPT-6 Astra 完整归档外，以下精选来自 **Claude Fable 5.2、GPT-6.2 Astra、Gemini 4 Neon/Carbon、Claude Opus 5.5** 的高赞 3D 作品；所有预览图均自托管在本仓库 `./assets/multimodel-previews/`，零外部图床与聚合站链接。'
+      : 'Alongside the 306 verified GPT-6 Astra cases below, we curated high-engagement 3D demos across **Claude Fable 5.2, GPT-6.2 Astra, Gemini 4 Neon/Carbon, and Claude Opus 5.5**. Every preview is self-hosted in `./assets/multimodel-previews/` with zero third-party links.',
+    '',
+  ];
+  for (const g of groups) {
+    const items = multimodelCases.filter((x) => x.modelId === g.id);
+    if (!items.length) continue;
+    out.push(`### ${isZh ? g.zh : g.en} (${items.length})`, '');
+    const rows = [];
+    for (let i = 0; i < items.length; i += 3) {
+      const chunk = items.slice(i, i + 3);
+      const tds = chunk.map((item) => {
+        const title = isZh ? (item.titleZh || item.title) : item.title;
+        const likes = formatLikes(item.likes);
+        const detailHref = `./details/multimodel/${item.slug}.md`;
+        const meta = [item.author, likes, (item.engines || []).slice(0, 2).join(' · ')].filter(Boolean).join(' · ');
+        return `<td width="33%" valign="top">\n<a href="${detailHref}"><img src="${escapeHtml(item.localPreview)}" alt="${escapeHtml(title)}" width="100%"></a><br>\n<a href="${detailHref}"><strong>${escapeHtml(title)}</strong></a><br>\n<sub>${escapeHtml(meta)}</sub><br>\n<a href="${detailHref}">${isZh ? '查看提示词与说明' : 'View prompt & notes'}</a>\n</td>`;
+      });
+      while (tds.length < 3) tds.push('<td width="33%" valign="top"></td>');
+      rows.push(`<tr>\n${tds.join('\n')}\n</tr>`);
+    }
+    out.push(`<table>\n${rows.join('\n')}\n</table>`, '');
+  }
+  out.push(
+    isZh
+      ? `**[查看全部 ${multimodelCases.length} 条多模型 3D 索引表](catalog/multimodel-3d.md)**`
+      : `**[Browse all ${multimodelCases.length} multi-model 3D showcases](catalog/multimodel-3d.md)**`,
+    '',
+  );
+  return out.join('\n');
 }
 
 function gallery(language, values = featuredPrompts, detailPrefix = 'details') {
@@ -215,6 +275,7 @@ function buildReadme(language) {
   }
 
   sections.push(
+    renderMultimodelSection(language),
     '<a id="prompt-gallery"></a>',
     '',
     `## ${labels.gallery}`,
@@ -281,8 +342,65 @@ function buildReadme(language) {
 
 await rm(detailsDir, { recursive: true, force: true });
 await mkdir(detailsDir, { recursive: true });
+await mkdir(multimodelDetailsDir, { recursive: true });
 await rm(catalogDir, { recursive: true, force: true });
 await mkdir(catalogDir, { recursive: true });
+
+const modelApiMap = {
+  'claude-fable-5-2': 'https://beatapi.io/claude-fable-5-2-api',
+  'gpt-6-2-astra': 'https://beatapi.io/gpt-6-2-astra-api',
+  'gemini-4': 'https://beatapi.io/gemini-4-neon-api',
+  'claude-opus-5-5': 'https://beatapi.io/claude-opus-5-5-api',
+};
+
+for (const item of multimodelCases) {
+  const relImg = `../../${item.localPreview.replace(/^\.\//, '')}`;
+  const apiUrl = `${modelApiMap[item.modelId] || 'https://beatapi.io/model'}?utm_source=github&utm_medium=detail&utm_campaign=awesome-3d-prompts`;
+  const mmBody = [
+    '<!-- Generated by scripts/generate.mjs. -->',
+    '',
+    `# ${item.title}`,
+    '',
+    ...(item.titleZh && item.titleZh !== item.title ? [`> ${item.titleZh}`, ''] : []),
+    `<img src="${relImg}" alt="${escapeHtml(item.title)}" width="860" />`,
+    '',
+    `- **Model:** ${item.modelLabel}`,
+    `- **Engine / Stack:** ${(item.engines || []).join(' + ')}`,
+    ...(item.likes ? [`- **Community Heat:** ${formatLikes(item.likes)}`] : []),
+    `- **Creator Credit:** ${item.author}`,
+    '',
+    ...(item.summary ? ['## Summary', '', item.summary, ''] : []),
+    '## Prompt / Creator Notes',
+    '',
+    '~~~~text',
+    item.prompt || item.summary || item.title,
+    '~~~~',
+    '',
+    `## Run ${item.modelLabel} via BeatAPI`,
+    '',
+    `[Open ${item.modelLabel} API on BeatAPI](${apiUrl})`,
+    '',
+    '[← Back to Awesome 3D Prompts](../../README.md)',
+    '',
+  ].join('\n');
+  await writeFile(new URL(`${item.slug}.md`, multimodelDetailsDir), mmBody, 'utf8');
+}
+
+if (multimodelCases.length) {
+  const mmIndex = [
+    `# Multi-Model 3D Showcases (${multimodelCases.length} Self-Hosted Cases)`,
+    '',
+    'Curated high-heat 3D demos across **Claude Fable 5.2**, **GPT-6.2 Astra**, **Gemini 4 Neon / Carbon**, and **Claude Opus 5.5**. All previews are self-hosted inside this repository.',
+    '',
+    '| # | Model | Title | Stack | Heat | Creator | Details |',
+    '| --- | --- | --- | --- | --- | --- | --- |',
+    ...multimodelCases.map((x, i) => `| ${i + 1} | ${x.modelLabel} | ${x.title.replaceAll('|', '\\|')} | ${(x.engines || []).join(' / ')} | ${formatLikes(x.likes) || '—'} | ${x.author} | [View](../details/multimodel/${x.slug}.md) |`),
+    '',
+    '[← Back to README](../README.md)',
+    '',
+  ].join('\n');
+  await writeFile(new URL('multimodel-3d.md', catalogDir), mmIndex, 'utf8');
+}
 for (const item of prompts) {
   const engines = item.engines.join(' + ') || 'Not specified in source';
   const fidelity = {

@@ -33,6 +33,352 @@
 
 > GPT-6 Astra 是来源所述工作流使用的模型。BeatAPI 提供模型 API；Blender、Three.js、WebGL、Godot、MCP 服务和渲染工具属于工作流中的独立部分。
 
+## 🔥 多模型高赞 3D 精选（新增 48 条自托管案例）
+
+除下方 306 条 GPT-6 Astra 完整归档外，以下精选来自 **Claude Fable 5.2、GPT-6.2 Astra、Gemini 4 Neon/Carbon、Claude Opus 5.5** 的高赞 3D 作品；所有预览图均自托管在本仓库 `./assets/multimodel-previews/`，零外部图床与聚合站链接。
+
+### Claude Fable 5.2 — 爆款 3D 世界与场景 (12)
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-fable-5-2-2119925633564463609.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2119925633564463609.webp" alt="Saltline 第一人称射击" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2119925633564463609.md"><strong>Saltline 第一人称射击</strong></a><br>
+<sub>@felixrieseberg · ♥ 15.1k · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2119925633564463609.md">查看提示词与说明</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-fable-5-2-2120088745139638375.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2120088745139638375.webp" alt="用 3D 短片讲芝诺悖论：手指为什么永远碰不到" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2120088745139638375.md"><strong>用 3D 短片讲芝诺悖论：手指为什么永远碰不到</strong></a><br>
+<sub>@anxuanng · ♥ 9.9k · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2120088745139638375.md">查看提示词与说明</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-fable-5-2-2122647483281015155.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2122647483281015155.webp" alt="Uno com Escada 车顶绑梯子的菲亚特 Uno 赛道" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2122647483281015155.md"><strong>Uno com Escada 车顶绑梯子的菲亚特 Uno 赛道</strong></a><br>
+<sub>@ViktorKav · ♥ 9.2k · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2122647483281015155.md">查看提示词与说明</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-fable-5-2-2120282133503820150.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2120282133503820150.webp" alt="CROSSTOWN 纽约开放世界（早期试玩）" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2120282133503820150.md"><strong>CROSSTOWN 纽约开放世界（早期试玩）</strong></a><br>
+<sub>@mattshumer_ · ♥ 7.5k · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2120282133503820150.md">查看提示词与说明</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-fable-5-2-2120175941616128277.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2120175941616128277.webp" alt="把 2D 平面图变成能逛的 3D 漫游" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2120175941616128277.md"><strong>把 2D 平面图变成能逛的 3D 漫游</strong></a><br>
+<sub>@everestchris6 · ♥ 7.3k · Blender · Three.js</sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2120175941616128277.md">查看提示词与说明</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-fable-5-2-2119902109709537708.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2119902109709537708.webp" alt="Blender 房间里的「Claude App」网页" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2119902109709537708.md"><strong>Blender 房间里的「Claude App」网页</strong></a><br>
+<sub>@rileybrown · ♥ 7.1k · Blender</sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2119902109709537708.md">查看提示词与说明</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-fable-5-2-2122569461547098595.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2122569461547098595.webp" alt="用 Tripo 做 3D 模型，再让它做出手游风格的大厅界面，反馈两三次，背景和运镜都在对话里交代" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2122569461547098595.md"><strong>用 Tripo 做 3D 模型，再让它做出手游风格的大厅界面，反馈两三次，背景和运镜都在对话里交代</strong></a><br>
+<sub>@Dstudio_ai · ♥ 5.4k · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2122569461547098595.md">查看提示词与说明</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-fable-5-2-2120239217880268919.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2120239217880268919.webp" alt="Robotics Lab 机器人开发板实验室" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2120239217880268919.md"><strong>Robotics Lab 机器人开发板实验室</strong></a><br>
+<sub>@0xMovez · ♥ 4.7k · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2120239217880268919.md">查看提示词与说明</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-fable-5-2-2122013410309153042.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2122013410309153042.webp" alt="omw 油画笔触的城堡山谷" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2122013410309153042.md"><strong>omw 油画笔触的城堡山谷</strong></a><br>
+<sub>@__morse · ♥ 4.5k · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2122013410309153042.md">查看提示词与说明</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-fable-5-2-2120947265007440052.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2120947265007440052.webp" alt="Atlas + Fable 5.2 + three.js" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2120947265007440052.md"><strong>Atlas + Fable 5.2 + three.js</strong></a><br>
+<sub>@XRarchitect · ♥ 4.4k · Three.js</sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2120947265007440052.md">查看提示词与说明</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-fable-5-2-2121176151234330707.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2121176151234330707.webp" alt="Crimson Loong 赤龙：90 秒巨龙短片" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2121176151234330707.md"><strong>Crimson Loong 赤龙：90 秒巨龙短片</strong></a><br>
+<sub>@chetaslua · ♥ 3.8k · Three.js</sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2121176151234330707.md">查看提示词与说明</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-fable-5-2-2125321244686029289.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2125321244686029289.webp" alt="Brushwild 程序化开放世界 RPG" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2125321244686029289.md"><strong>Brushwild 程序化开放世界 RPG</strong></a><br>
+<sub>@kevin_t_ngo · ♥ 2.7k · GLSL</sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2125321244686029289.md">查看提示词与说明</a>
+</td>
+</tr>
+</table>
+
+### GPT-6.2 Astra — 高精度 3D 与 WebGL (12)
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gpt-6-2-astra-2122862040326807696.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122862040326807696.webp" alt="不同模型的Three.js文件大小对比" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122862040326807696.md"><strong>不同模型的Three.js文件大小对比</strong></a><br>
+<sub>@dom_scholz · ♥ 1.4k · Three.js</sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122862040326807696.md">查看提示词与说明</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gpt-6-2-astra-2122803967272866254.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122803967272866254.webp" alt="四种模型生成的飞机渲染对比" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122803967272866254.md"><strong>四种模型生成的飞机渲染对比</strong></a><br>
+<sub>@EnvolDev · ♥ 985 · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122803967272866254.md">查看提示词与说明</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gpt-6-2-astra-2122753859281928626.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122753859281928626.webp" alt="1比1还原的巴黎3D交互地图" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122753859281928626.md"><strong>1比1还原的巴黎3D交互地图</strong></a><br>
+<sub>@Dimillian · ♥ 882 · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122753859281928626.md">查看提示词与说明</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gpt-6-2-astra-2122815524124152216.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122815524124152216.webp" alt="Blender中的3D模型与动画对比" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122815524124152216.md"><strong>Blender中的3D模型与动画对比</strong></a><br>
+<sub>@AmirMushich · ♥ 809 · Blender</sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122815524124152216.md">查看提示词与说明</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gpt-6-2-astra-2122854206709051691.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122854206709051691.webp" alt="尝试构建3D霸王龙模型" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122854206709051691.md"><strong>尝试构建3D霸王龙模型</strong></a><br>
+<sub>@luckeyfaraday · ♥ 763 · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122854206709051691.md">查看提示词与说明</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gpt-6-2-astra-2122837291874070590.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122837291874070590.webp" alt="Blender牛仔玩具动画模型对比" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122837291874070590.md"><strong>Blender牛仔玩具动画模型对比</strong></a><br>
+<sub>@ChrisGPT · ♥ 733 · Blender</sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122837291874070590.md">查看提示词与说明</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gpt-6-2-astra-2122790354781192518.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122790354781192518.webp" alt="Blender中的3D建模与动态测试" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122790354781192518.md"><strong>Blender中的3D建模与动态测试</strong></a><br>
+<sub>@AmirMushich · ♥ 696 · Blender</sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122790354781192518.md">查看提示词与说明</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gpt-6-2-astra-2122797438326943962.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122797438326943962.webp" alt="类 GTA 开放世界可玩游戏原型" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122797438326943962.md"><strong>类 GTA 开放世界可玩游戏原型</strong></a><br>
+<sub>@ericmaskfr · ♥ 696 · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122797438326943962.md">查看提示词与说明</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gpt-6-2-astra-2122755434758967623.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122755434758967623.webp" alt="基于WebGPU的浏览器3D图形演示" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122755434758967623.md"><strong>基于WebGPU的浏览器3D图形演示</strong></a><br>
+<sub>@pvncher · ♥ 625 · WebGPU</sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122755434758967623.md">查看提示词与说明</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gpt-6-2-astra-2122822310428279136.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122822310428279136.webp" alt="Three.js 巨型机甲漫游纽约市动画" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122822310428279136.md"><strong>Three.js 巨型机甲漫游纽约市动画</strong></a><br>
+<sub>@simonw · ♥ 353 · Three.js</sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122822310428279136.md">查看提示词与说明</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gpt-6-2-astra-2123045457958191393.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2123045457958191393.webp" alt="游戏着色器效果增强演示" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2123045457958191393.md"><strong>游戏着色器效果增强演示</strong></a><br>
+<sub>@p_rabtsevich · ♥ 230 · GLSL</sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2123045457958191393.md">查看提示词与说明</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gpt-6-2-astra-2117222592536789149.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2117222592536789149.webp" alt="四款大模型生成3D开放世界RPG对比" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2117222592536789149.md"><strong>四款大模型生成3D开放世界RPG对比</strong></a><br>
+<sub>@noclipepe · ♥ 222 · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2117222592536789149.md">查看提示词与说明</a>
+</td>
+</tr>
+</table>
+
+### Gemini 4 Neon / Carbon — 空间 3D 与体素世界 (12)
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gemini-4-2124565795003105494.md"><img src="./assets/multimodel-previews/gemini-4-2124565795003105494.webp" alt="《时之笛》纸艺风格Three.js滚动动画" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2124565795003105494.md"><strong>《时之笛》纸艺风格Three.js滚动动画</strong></a><br>
+<sub>@xikhar · ♥ 3.3k · Three.js</sub><br>
+<a href="./details/multimodel/gemini-4-2124565795003105494.md">查看提示词与说明</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gemini-4-2123170821250400282.md"><img src="./assets/multimodel-previews/gemini-4-2123170821250400282.webp" alt="Three.js WebGPU 机器狗生物力学模拟" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2123170821250400282.md"><strong>Three.js WebGPU 机器狗生物力学模拟</strong></a><br>
+<sub>@thebuggeddev · ♥ 2.7k · Three.js · WebGPU</sub><br>
+<a href="./details/multimodel/gemini-4-2123170821250400282.md">查看提示词与说明</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gemini-4-2123467103110078747.md"><img src="./assets/multimodel-previews/gemini-4-2123467103110078747.webp" alt="单张静态图像生成的Three.js可交互雨景" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2123467103110078747.md"><strong>单张静态图像生成的Three.js可交互雨景</strong></a><br>
+<sub>@ai_for_success · ♥ 2.5k · Three.js</sub><br>
+<a href="./details/multimodel/gemini-4-2123467103110078747.md">查看提示词与说明</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gemini-4-2125157673448677586.md"><img src="./assets/multimodel-previews/gemini-4-2125157673448677586.webp" alt="具备物理系统的未来六轮装甲卡车" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2125157673448677586.md"><strong>具备物理系统的未来六轮装甲卡车</strong></a><br>
+<sub>@thebuggeddev · ♥ 2.1k · GLSL</sub><br>
+<a href="./details/multimodel/gemini-4-2125157673448677586.md">查看提示词与说明</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gemini-4-2123843882937155607.md"><img src="./assets/multimodel-previews/gemini-4-2123843882937155607.webp" alt="在 Three.js 中构建的 3D V12 发动机" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2123843882937155607.md"><strong>在 Three.js 中构建的 3D V12 发动机</strong></a><br>
+<sub>@thtbee_ · ♥ 1.2k · Three.js</sub><br>
+<a href="./details/multimodel/gemini-4-2123843882937155607.md">查看提示词与说明</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gemini-4-2124508873897726028.md"><img src="./assets/multimodel-previews/gemini-4-2124508873897726028.webp" alt="探索视觉机制的人眼交互式 3D 模型" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2124508873897726028.md"><strong>探索视觉机制的人眼交互式 3D 模型</strong></a><br>
+<sub>@thebuggeddev · ♥ 1.2k · GLSL</sub><br>
+<a href="./details/multimodel/gemini-4-2124508873897726028.md">查看提示词与说明</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gemini-4-2124192968345338206.md"><img src="./assets/multimodel-previews/gemini-4-2124192968345338206.webp" alt="基于 MotionBricks 的交互式 3D 神经角色演示" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2124192968345338206.md"><strong>基于 MotionBricks 的交互式 3D 神经角色演示</strong></a><br>
+<sub>@ai_for_success · ♥ 1.1k · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/gemini-4-2124192968345338206.md">查看提示词与说明</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gemini-4-2112827860713156853.md"><img src="./assets/multimodel-previews/gemini-4-2112827860713156853.webp" alt="带有Gemini吉祥物的碳稳定性3D视频" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2112827860713156853.md"><strong>带有Gemini吉祥物的碳稳定性3D视频</strong></a><br>
+<sub>@chetaslua · ♥ 761 · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/gemini-4-2112827860713156853.md">查看提示词与说明</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gemini-4-2125001629850345678.md"><img src="./assets/multimodel-previews/gemini-4-2125001629850345678.webp" alt="一个基于HTML的着色器渲染游戏" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2125001629850345678.md"><strong>一个基于HTML的着色器渲染游戏</strong></a><br>
+<sub>@kevin_t_ngo · ♥ 603 · GLSL</sub><br>
+<a href="./details/multimodel/gemini-4-2125001629850345678.md">查看提示词与说明</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gemini-4-2123259795172212871.md"><img src="./assets/multimodel-previews/gemini-4-2123259795172212871.webp" alt="Three.js 呈现的艺术蝴蝶" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2123259795172212871.md"><strong>Three.js 呈现的艺术蝴蝶</strong></a><br>
+<sub>@thtbee_ · ♥ 588 · Three.js</sub><br>
+<a href="./details/multimodel/gemini-4-2123259795172212871.md">查看提示词与说明</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gemini-4-2123212198663323848.md"><img src="./assets/multimodel-previews/gemini-4-2123212198663323848.webp" alt="交互式3D历史帆船" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2123212198663323848.md"><strong>交互式3D历史帆船</strong></a><br>
+<sub>@abhinavflac · ♥ 575 · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/gemini-4-2123212198663323848.md">查看提示词与说明</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gemini-4-2124572099750891577.md"><img src="./assets/multimodel-previews/gemini-4-2124572099750891577.webp" alt="使用Gemini 4 Neon制作的3D动态预告片" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2124572099750891577.md"><strong>使用Gemini 4 Neon制作的3D动态预告片</strong></a><br>
+<sub>@ai_for_success · ♥ 459 · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/gemini-4-2124572099750891577.md">查看提示词与说明</a>
+</td>
+</tr>
+</table>
+
+### Claude Opus 5.5 — Three.js 与交互式 3D (12)
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-opus-5-5-2103835273813496100.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103835273813496100.webp" alt="3D scene · @twoclipping · 496100" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103835273813496100.md"><strong>3D scene · @twoclipping · 496100</strong></a><br>
+<sub>@twoclipping · ♥ 2.2k · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103835273813496100.md">查看提示词与说明</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-opus-5-5-2102466523164274839.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2102466523164274839.webp" alt="Historic city reconstruction" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2102466523164274839.md"><strong>Historic city reconstruction</strong></a><br>
+<sub>@alexalbert__ · ♥ 1.2k · Blender</sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2102466523164274839.md">查看提示词与说明</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-opus-5-5-2103576084499358051.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103576084499358051.webp" alt="Motion graphics · @leonabboud · 358051" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103576084499358051.md"><strong>Motion graphics · @leonabboud · 358051</strong></a><br>
+<sub>@leonabboud · ♥ 937 · Three.js</sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103576084499358051.md">查看提示词与说明</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-opus-5-5-2102919394775220530.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2102919394775220530.webp" alt="1990s demoscene" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2102919394775220530.md"><strong>1990s demoscene</strong></a><br>
+<sub>@gandamu_ml · ♥ 770 · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2102919394775220530.md">查看提示词与说明</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-opus-5-5-2103485566570369333.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103485566570369333.webp" alt="3D scene · @__morse · 369333" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103485566570369333.md"><strong>3D scene · @__morse · 369333</strong></a><br>
+<sub>@__morse · ♥ 287 · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103485566570369333.md">查看提示词与说明</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-opus-5-5-2103757371357229129.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103757371357229129.webp" alt="Motion graphics · @mattiapomelli · 229129" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103757371357229129.md"><strong>Motion graphics · @mattiapomelli · 229129</strong></a><br>
+<sub>@mattiapomelli · ♥ 248 · Three.js · GLSL</sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103757371357229129.md">查看提示词与说明</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-opus-5-5-2103789415323562325.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103789415323562325.webp" alt="Interactive scene · @froessell · 562325" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103789415323562325.md"><strong>Interactive scene · @froessell · 562325</strong></a><br>
+<sub>@froessell · ♥ 226 · Three.js · Game Engine</sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103789415323562325.md">查看提示词与说明</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-opus-5-5-2103517930424332386.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103517930424332386.webp" alt="Motion graphics · @itisRazak · 332386" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103517930424332386.md"><strong>Motion graphics · @itisRazak · 332386</strong></a><br>
+<sub>@itisRazak · ♥ 160 · Three.js</sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103517930424332386.md">查看提示词与说明</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-opus-5-5-2103802923465768972.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103802923465768972.webp" alt="Painting world exploration" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103802923465768972.md"><strong>Painting world exploration</strong></a><br>
+<sub>@MandelDuck · ♥ 76 · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103802923465768972.md">查看提示词与说明</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-opus-5-5-2103119648271290566.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103119648271290566.webp" alt="3D scene · @AxtonLiu · 290566" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103119648271290566.md"><strong>3D scene · @AxtonLiu · 290566</strong></a><br>
+<sub>@AxtonLiu · ♥ 72 · WebGL · GLSL</sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103119648271290566.md">查看提示词与说明</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-opus-5-5-2103800569584562538.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103800569584562538.webp" alt="Explainer animation · @ajith_io · 562538" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103800569584562538.md"><strong>Explainer animation · @ajith_io · 562538</strong></a><br>
+<sub>@ajith_io · ♥ 62 · Three.js · GLSL</sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103800569584562538.md">查看提示词与说明</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-opus-5-5-2103736579449868515.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103736579449868515.webp" alt="3D scene · @Sayan_shanky · 868515" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103736579449868515.md"><strong>3D scene · @Sayan_shanky · 868515</strong></a><br>
+<sub>@Sayan_shanky · ♥ 43 · Three.js · GLSL</sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103736579449868515.md">查看提示词与说明</a>
+</td>
+</tr>
+</table>
+
+**[查看全部 48 条多模型 3D 索引表](catalog/multimodel-3d.md)**
+
 <a id="prompt-gallery"></a>
 
 ## 精选 36 条

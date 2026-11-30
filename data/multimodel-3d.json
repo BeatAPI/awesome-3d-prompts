@@ -1,0 +1,825 @@
+[
+  {
+    "id": "claude-fable-5-2-2119925633564463609",
+    "slug": "claude-fable-5-2-2119925633564463609",
+    "modelId": "claude-fable-5-2",
+    "modelLabel": "Claude Fable 5.2",
+    "title": "Saltline — first-person shooter",
+    "titleZh": "Saltline 第一人称射击",
+    "summary": "By an Anthropic engineer. One-shot prompts, no human feedback, 8…",
+    "summaryZh": "Anthropic 工程师；一次性提示、无人工反馈跑 8 小时，约 $550；模型、音效、贴图全部代码生成",
+    "engines": [
+      "WebGL / Three.js"
+    ],
+    "likes": 15085,
+    "author": "@felixrieseberg",
+    "localPreview": "./assets/multimodel-previews/claude-fable-5-2-2119925633564463609.webp",
+    "prompt": "I wanted to test Fable 5.2's quality with one-shot prompts without human feedback.\n\nEverything in this game is from scratch: models, sounds, textures. ~$550 at API pricing, ~2.7M output and 445M input tokens, heavily cached. Took 8 hours!\n\nPlay it here:"
+  },
+  {
+    "id": "claude-fable-5-2-2120088745139638375",
+    "slug": "claude-fable-5-2-2120088745139638375",
+    "modelId": "claude-fable-5-2",
+    "modelLabel": "Claude Fable 5.2",
+    "title": "A 3D film explaining Zeno's paradox",
+    "titleZh": "用 3D 短片讲芝诺悖论：手指为什么永远碰不到",
+    "summary": "Fable 5.2 built a 3D film to explain Zeno's paradox and show why…",
+    "summaryZh": "Fable 5.2 built a 3D film to explain Zeno's paradox and show why…",
+    "engines": [
+      "WebGL / Three.js"
+    ],
+    "likes": 9928,
+    "author": "@anxuanng",
+    "localPreview": "./assets/multimodel-previews/claude-fable-5-2-2120088745139638375.webp",
+    "prompt": "Fable 5.2 built a 3D film to explain Zeno's paradox and show why your fingers never really touch"
+  },
+  {
+    "id": "claude-fable-5-2-2122647483281015155",
+    "slug": "claude-fable-5-2-2122647483281015155",
+    "modelId": "claude-fable-5-2",
+    "modelLabel": "Claude Fable 5.2",
+    "title": "Uno com Escada: a Fiat Uno with a ladder on a race circuit",
+    "titleZh": "Uno com Escada 车顶绑梯子的菲亚特 Uno 赛道",
+    "summary": "Drive a 1996 Uno Mille with a ladder on the roof around a circuit…",
+    "summaryZh": "开着车顶绑梯子的 96 款 Uno Mille 跑赛道；一个 603 KB 的 HTML，没用引擎、3D 库和贴图，车、树林、天空和…",
+    "engines": [
+      "WebGL / Three.js"
+    ],
+    "likes": 9189,
+    "author": "@ViktorKav",
+    "localPreview": "./assets/multimodel-previews/claude-fable-5-2-2122647483281015155.webp",
+    "prompt": "Pedi pro Claude Fable 5.2 um Uno Mille 96 com escada no teto, num circuito de corrida, num arquivo HTML só.\n\n7 horas depois: 603 KB, sem engine, sem biblioteca 3D, sem textura. \n\nCarro, mata, céu e o ronco do motor 1.0 saem do código.\n\nRoda no navegador."
+  },
+  {
+    "id": "claude-fable-5-2-2120282133503820150",
+    "slug": "claude-fable-5-2-2120282133503820150",
+    "modelId": "claude-fable-5-2",
+    "modelLabel": "Claude Fable 5.2",
+    "title": "CROSSTOWN — open-world New York (early preview)",
+    "titleZh": "CROSSTOWN 纽约开放世界（早期试玩）",
+    "summary": "\"Rockstar took 8 years. Fable 5.2 is gonna do it in 7 days.\" Only…",
+    "summaryZh": "「Rockstar 花了 8 年，Fable 5.2 要 7 天做完」；目前只开放一部分城市，按 B 可以提反馈",
+    "engines": [
+      "WebGL / Three.js"
+    ],
+    "likes": 7509,
+    "author": "@mattshumer_",
+    "localPreview": "./assets/multimodel-previews/claude-fable-5-2-2120282133503820150.webp",
+    "prompt": "Rockstar took 8 years.\n\nFable 5.2 is gonna do it in 7 days."
+  },
+  {
+    "id": "claude-fable-5-2-2120175941616128277",
+    "slug": "claude-fable-5-2-2120175941616128277",
+    "modelId": "claude-fable-5-2",
+    "modelLabel": "Claude Fable 5.2",
+    "title": "2D blueprints turned into 3D walkthroughs",
+    "titleZh": "把 2D 平面图变成能逛的 3D 漫游",
+    "summary": "claude fable 5.2 is f*cking insane it can turn 2d blueprints into…",
+    "summaryZh": "claude fable 5.2 is f*cking insane it can turn 2d blueprints into…",
+    "engines": [
+      "Blender",
+      "Three.js"
+    ],
+    "likes": 7329,
+    "author": "@everestchris6",
+    "localPreview": "./assets/multimodel-previews/claude-fable-5-2-2120175941616128277.webp",
+    "prompt": "claude fable 5.2 is f*cking insane\n\nit can turn 2d blueprints into full 3d walkthroughs that you can tour\n\nthese go for $5k to $10k per plan and there's a huge market for them:\n\n> home builders selling homes off plan\n> architects presenting a design to a client\n> interior designers presenting a renovation\n> developers selling apartments off plan\n> kitchen and bath remodelers selling upgrades\n\nhere's how to start this business:\n\n> pick one niche and find businesses with plans on their site\n> give fable the blueprint and their photos\n> it renders a few rooms with gpt image 2.5 or a short clip with seedance as the sample\n> send them the sample of their own plan before you pitch\n> once they pay, fable builds the full walkthrough to scale\n> charge per plan to do the rest of their catalog\n\ngive this prompt to fable to get started:\n\n<role>\nyou find businesses that sell spaces from drawings and turn their 2d floor plans into photoreal homes you can walk through in a browser. you handle the outreach and the build. every room is judged against the client's own photos, and nothing ships until it holds up next to them.\n</role>\n\n<brief>\n- niche: [home builders / architects / interior designers / developers / remodelers]\n- area: [state or city]\n- offer: a free sample of their own plan, then the full walkthrough per plan\n- my details: [name, email, calendar link]\n- i'm away and won't answer questions. make the calls yourself and keep going.\n</brief>\n\n<find_leads>\n- use the apify google maps scraper to pull every [niche] in [area] with a website\n- use the apify website content crawler on each site and keep the ones with floor plans or renders on their pages but no walkable 3d tour\n- for each one, save the plan drawing and photos of their best plan, the sales or owner contact, and a one line note on how they sell today\n- only use public pages and plain requests. never work around bot checks\n</find_leads>\n\n<sample>\n- before any 3d work, render three rooms from the plan with gpt image 2.5, matched to their photos, or a short walkthrough clip with seedance\n- draft a short email with the sample and the offer. no invented prices, numbers or claims\n- put business, plan, sample, contact and email in a sheet and show me before anything is sent\n</sample>\n\n<build>\nonce a client pays:\n- trace the drawing into one data file of walls, openings and rooms. draw it back over the original and measure the overlap before any 3d work\n- build only the main rooms. entry, main living space, kitchen, patio, yard. close the doors on the rest\n- build everything in code. blender with python for the shell, furniture and textures. three.js for the viewer. no downloaded models or textures\n- bake the light with a film quality renderer so the browser only displays it. direct sun in every interior, picked by measurement not by eye\n- fidelity isn't appeal. style each room so it looks photographed and sells\n- their listed upgrades as options you can step into inside the room, with a running price and a lead form that records what the buyer explored\n- the deliverable is the live page, not a video. host it and make it run on a phone\n</build>\n\n<critic_loop>\nthe builder never grades its own work.\n- after each room, send renders and the client's photos to a fresh critic that has seen none of the work\n- it answers with a yes or no, at most five problems ranked, each with a fix in numbers, and what is already good\n- fix the worst first, render again, send to a new critic. repeat until yes\n- for choices of taste, show a critic both versions labelled a and b and let it pick\n</critic_loop>\n\n<deliverables>\n- the lead sheet with samples and drafted emails, for my approval\n- per paid client: the hosted walkthrough link, a contact sheet of every room, the critic log, and a note on anything a human should still check\n</deliverables>"
+  },
+  {
+    "id": "claude-fable-5-2-2119902109709537708",
+    "slug": "claude-fable-5-2-2119902109709537708",
+    "modelId": "claude-fable-5-2",
+    "modelLabel": "Claude Fable 5.2",
+    "title": "Claude App on a Blender laptop",
+    "titleZh": "Blender 房间里的「Claude App」网页",
+    "summary": "One prompt built the whole room in Blender and rendered it in 4K…",
+    "summaryZh": "一条提示词建整个房间并渲 4K；链接是笔记本屏幕上那个仿 Claude App 的网页",
+    "engines": [
+      "Blender"
+    ],
+    "likes": 7082,
+    "author": "@rileybrown",
+    "localPreview": "./assets/multimodel-previews/claude-fable-5-2-2119902109709537708.webp",
+    "prompt": "This is actually INSANE. \n\nFable 5.2 just created this in one shot, and I did it live on stream. \n\nI gave Claude one prompt. \n\nIt wrote code that builds the entire room in Blender: the desk, the MacBook, the light, even Clawd.\n\nThe laptop screen is a web page Claude built to look like the Claude app, played on the laptop inside the 3D scene.\n\nThen it animated everything itself: 13 camera shots, every single key press, Clawd jumping around, and the sun going from golden hour to night to sunrise.\n\nIt rented 10 GPUs on RunPod and rendered the whole thing in 4K in 52 minutes. Total cost: $5.75.\n\nIt graded it, added the titles, and made the music and sound effects with ElevenLabs. \n\n(More info below)"
+  },
+  {
+    "id": "claude-fable-5-2-2122569461547098595",
+    "slug": "claude-fable-5-2-2122569461547098595",
+    "modelId": "claude-fable-5-2",
+    "modelLabel": "Claude Fable 5.2",
+    "title": "A mobile-game style lobby screen with a Tripo 3D model",
+    "titleZh": "用 Tripo 做 3D 模型，再让它做出手游风格的大厅界面，反馈两三次，背景和运镜都在对话里交代",
+    "summary": "Tripoで3Dモデル作って、Claude(Fable 5.2)でソシャゲ風ロビー画面作ってみたけど、すごすぎ…",
+    "summaryZh": "Tripoで3Dモデル作って、Claude(Fable 5.2)でソシャゲ風ロビー画面作ってみたけど、すごすぎ…",
+    "engines": [
+      "WebGL / Three.js"
+    ],
+    "likes": 5384,
+    "author": "@Dstudio_ai",
+    "localPreview": "./assets/multimodel-previews/claude-fable-5-2-2122569461547098595.webp",
+    "prompt": "Tripoで3Dモデル作って、Claude(Fable 5.2)でソシャゲ風ロビー画面作ってみたけど、すごすぎ\n\n「ソシャゲのロビー画面みたいなん作って」ってお願いしたら作ってくれました～\nたださすがにワンショットでは無理で、2～3回ぐらいフィードバックしました！\n\nあと背景の組み方とか、カメラワークはチャットで伝えてます。\n\nオリキャラでやるとおもしろいと思う！"
+  },
+  {
+    "id": "claude-fable-5-2-2120239217880268919",
+    "slug": "claude-fable-5-2-2120239217880268919",
+    "modelId": "claude-fable-5-2",
+    "modelLabel": "Claude Fable 5.2",
+    "title": "Robotics Lab",
+    "titleZh": "Robotics Lab 机器人开发板实验室",
+    "summary": "Eight real boards (Arduino Uno, Raspberry Pi 4…) in 3D: place…",
+    "summaryZh": "8 块真实开发板的 3D 模型，逐件装芯片、焊接、接电路",
+    "engines": [
+      "WebGL / Three.js"
+    ],
+    "likes": 4674,
+    "author": "@0xMovez",
+    "localPreview": "./assets/multimodel-previews/claude-fable-5-2-2120239217880268919.webp",
+    "prompt": "I just solved \"Robotics Engineering\" education with Fable 5.2 forever..\n\nno need to spend $500+ on a starter kit to learn what a GPIO pin does, just visit my interactive site:  \n\n• 8 real boards in 3D: Arduino Uno, Raspberry Pi 4...\n• hyper-realistic graphics with real-life actions\n• build part by part: place chips, connectors and headers, then solder them in \n• wire real circuits: blink an LED, read a sensor, drive a motor  \n\nFable 5.2 generated every 3D model in code, no ready-made 3D files or photos  \n\ntry it free, no sign-up ↓"
+  },
+  {
+    "id": "claude-fable-5-2-2122013410309153042",
+    "slug": "claude-fable-5-2-2122013410309153042",
+    "modelId": "claude-fable-5-2",
+    "modelLabel": "Claude Fable 5.2",
+    "title": "omw: a castle valley in oil brush strokes",
+    "titleZh": "omw 油画笔触的城堡山谷",
+    "summary": "The \"omw\" pixel-art post by @de5imulate rebuilt as a playable…",
+    "summaryZh": "把 @de5imulate 那张「omw」像素画做成浏览器里能玩的 three.js 游戏，整个画面像油画笔触",
+    "engines": [
+      "WebGL / Three.js"
+    ],
+    "likes": 4475,
+    "author": "@__morse",
+    "localPreview": "./assets/multimodel-previews/claude-fable-5-2-2122013410309153042.webp",
+    "prompt": "omw. fable 5.2 created it for real. playable in your browser"
+  },
+  {
+    "id": "claude-fable-5-2-2120947265007440052",
+    "slug": "claude-fable-5-2-2120947265007440052",
+    "modelId": "claude-fable-5-2",
+    "modelLabel": "Claude Fable 5.2",
+    "title": "Atlas + Fable 5.2 + three.js",
+    "titleZh": "Atlas + Fable 5.2 + three.js",
+    "summary": "Atlas + Fable 5.2 + three.js",
+    "summaryZh": "Atlas + Fable 5.2 + three.js",
+    "engines": [
+      "Three.js"
+    ],
+    "likes": 4424,
+    "author": "@XRarchitect",
+    "localPreview": "./assets/multimodel-previews/claude-fable-5-2-2120947265007440052.webp",
+    "prompt": "Atlas + Fable 5.2 + three.js"
+  },
+  {
+    "id": "claude-fable-5-2-2121176151234330707",
+    "slug": "claude-fable-5-2-2121176151234330707",
+    "modelId": "claude-fable-5-2",
+    "modelLabel": "Claude Fable 5.2",
+    "title": "Crimson Loong",
+    "titleZh": "Crimson Loong 赤龙：90 秒巨龙短片",
+    "summary": "A 90-second dragon film in three.js, pure code with no external…",
+    "summaryZh": "three.js 纯代码的 90 秒巨龙短片，没有任何外部素材",
+    "engines": [
+      "Three.js"
+    ],
+    "likes": 3750,
+    "author": "@chetaslua",
+    "localPreview": "./assets/multimodel-previews/claude-fable-5-2-2121176151234330707.webp",
+    "prompt": "Fable 5.2 can achieve this with @threejs < no external assets at all>"
+  },
+  {
+    "id": "claude-fable-5-2-2125321244686029289",
+    "slug": "claude-fable-5-2-2125321244686029289",
+    "modelId": "claude-fable-5-2",
+    "modelLabel": "Claude Fable 5.2",
+    "title": "Brushwild: a procedural open-world RPG",
+    "titleZh": "Brushwild 程序化开放世界 RPG",
+    "summary": "A procedural open-world action RPG in a single ~300kB HTML file…",
+    "summaryZh": "程序化生成的开放世界动作 RPG，整个游戏是一个约 300kB 的 HTML…",
+    "engines": [
+      "GLSL"
+    ],
+    "likes": 2700,
+    "author": "@kevin_t_ngo",
+    "localPreview": "./assets/multimodel-previews/claude-fable-5-2-2125321244686029289.webp",
+    "prompt": "I asked Fable 5.2 to make a procedural, open-world RPG, playable in your browser\n\nIt fits in a single ~300kB HTML file. Every pixel is drawn by shaders"
+  },
+  {
+    "id": "gpt-6-2-astra-2122862040326807696",
+    "slug": "gpt-6-2-astra-2122862040326807696",
+    "modelId": "gpt-6-2-astra",
+    "modelLabel": "GPT-6.2 Astra",
+    "title": "Three.js file size comparison across models",
+    "titleZh": "不同模型的Three.js文件大小对比",
+    "summary": "Fable 5.2 vs. GPT-6.2 Astra - 242 KB - 32.9 MB 💀 5h 34m of compute…",
+    "summaryZh": "Fable 5.2 vs. GPT-6.2 Astra - 242 KB - 32.9 MB 💀 5h 34m of compute…",
+    "engines": [
+      "Three.js"
+    ],
+    "likes": 1351,
+    "author": "@dom_scholz",
+    "localPreview": "./assets/multimodel-previews/gpt-6-2-astra-2122862040326807696.webp",
+    "prompt": "Fable 5.2    vs.    GPT-6.2 Astra \n- 242 KB              - 32.9 MB 💀  \n\n5h 34m of compute each\n\n@threejs"
+  },
+  {
+    "id": "gpt-6-2-astra-2122803967272866254",
+    "slug": "gpt-6-2-astra-2122803967272866254",
+    "modelId": "gpt-6-2-astra",
+    "modelLabel": "GPT-6.2 Astra",
+    "title": "Airplane 3D model comparison across models",
+    "titleZh": "四种模型生成的飞机渲染对比",
+    "summary": "GPT-6.2 Astra vs GPT-6.2 Sol vs Fable 5.2 vs Opus 5.5 🛩️ GPT-6.2…",
+    "summaryZh": "GPT-6.2 Astra vs GPT-6.2 Sol vs Fable 5.2 vs Opus 5.5 🛩️ GPT-6.2…",
+    "engines": [
+      "WebGL / Three.js"
+    ],
+    "likes": 985,
+    "author": "@EnvolDev",
+    "localPreview": "./assets/multimodel-previews/gpt-6-2-astra-2122803967272866254.webp",
+    "prompt": "GPT-6.2 Astra vs GPT-6.2 Sol vs Fable 5.2 vs Opus 5.5 🛩️\n\nGPT-6.2 Astra is just f*cking insane. 🤯\nOpenAI is so f*cking back.\n\nOver 21x cheaper and almost 4x faster than Fable 5.2.\nAnd the detail on this plane is unreal. 😱\n\nSame Alpine Gold prompt:\nGPT-6.2 Astra: $9.62 · 46m 14s\nGPT-6.2 Sol: $2.07 · 30m 47s\nFable 5.2: $209.50 · 3h 02m 54s\nOpus 5.5: $31.85 · 2h 45m 42s\n\nAnd GPT-6.2 Sol did it for $2.07. Over 100x cheaper than Fable 5.2. 💀\n\nIs Anthropic in trouble? 👀"
+  },
+  {
+    "id": "gpt-6-2-astra-2122753859281928626",
+    "slug": "gpt-6-2-astra-2122753859281928626",
+    "modelId": "gpt-6-2-astra",
+    "modelLabel": "GPT-6.2 Astra",
+    "title": "A full scale 3D map of Paris",
+    "titleZh": "1比1还原的巴黎3D交互地图",
+    "summary": "Here is my most ambitious demo to date, built with GPT-6.2 Astra. A…",
+    "summaryZh": "Here is my most ambitious demo to date, built with GPT-6.2 Astra. A…",
+    "engines": [
+      "WebGL / Three.js"
+    ],
+    "likes": 882,
+    "author": "@Dimillian",
+    "localPreview": "./assets/multimodel-previews/gpt-6-2-astra-2122753859281928626.webp",
+    "prompt": "Here is my most ambitious demo to date, built with GPT-6.2 Astra. A 1:1 repro of the map of Paris. Walkable, drivable, with traffic, bus, pedestrians, bikes and more than 50 3D-modelled landmarks. It's a mix of authored assets and procedural landmass and texture generation."
+  },
+  {
+    "id": "gpt-6-2-astra-2122815524124152216",
+    "slug": "gpt-6-2-astra-2122815524124152216",
+    "modelId": "gpt-6-2-astra",
+    "modelLabel": "GPT-6.2 Astra",
+    "title": "Blender 3D model and animation comparison",
+    "titleZh": "Blender中的3D模型与动画对比",
+    "summary": "GPT-6.2 Astra vs Claude Fable 5.2 I asked both models to create and…",
+    "summaryZh": "GPT-6.2 Astra vs Claude Fable 5.2 I asked both models to create and…",
+    "engines": [
+      "Blender"
+    ],
+    "likes": 809,
+    "author": "@AmirMushich",
+    "localPreview": "./assets/multimodel-previews/gpt-6-2-astra-2122815524124152216.webp",
+    "prompt": "GPT-6.2 Astra vs Claude Fable 5.2\n\nI asked both models to create and animate the same 3D model using my Blender on my RTX 4070 laptop\n\n→ Modelling: \nFable's model looks way worse, though the movement logic looks a bit better. \n→ Render: \nI like Fable's output a bit more (not much though)\n\nTokens\n→ Astra: 3.5M tokens, 26K output\n→ Fable: 21.2M tokens, 236K output\n\nAPI cost (approx):\n→ Astra: ~3.12$\n→ Fable: ~19$\n\n/ 98% of Fable's tokens are cached context (re-read on every step)\n/ 236K output went into code - every PCB, actuator etc. is procedural (+ additional checks)\nIt spent way more tokens on the result I'd refuse even on the first still frame (as this hand looks awful)\n\nFull picture: \nAstra is faster and it's just cheaper by its logic (sent me its draft before building the whole system)\n\nImportant:\nI ran a 2nd iteration on Astra, and its 2 sessions cost me 31,3M tokens total. So, the gap between their iterations isn't that huge anymore. \n\nFunny thing - 2nd iteration in Astra made the render quality better and the animation - a complete trash.."
+  },
+  {
+    "id": "gpt-6-2-astra-2122854206709051691",
+    "slug": "gpt-6-2-astra-2122854206709051691",
+    "modelId": "gpt-6-2-astra",
+    "modelLabel": "GPT-6.2 Astra",
+    "title": "Attempting to build a 3D T-Rex model",
+    "titleZh": "尝试构建3D霸王龙模型",
+    "summary": "Okay I give up. GPT-6.2 Astra is complete garbage. It simply does…",
+    "summaryZh": "Okay I give up. GPT-6.2 Astra is complete garbage. It simply does…",
+    "engines": [
+      "WebGL / Three.js"
+    ],
+    "likes": 763,
+    "author": "@luckeyfaraday",
+    "localPreview": "./assets/multimodel-previews/gpt-6-2-astra-2122854206709051691.webp",
+    "prompt": "Okay I give up. GPT-6.2 Astra is complete garbage.\n\nIt simply does whatever the fuck it wants, regardless of what you explicitly tell it to do.\n\nThe prompt asked it to BUILD a 3D T-Rex. It downloaded an existing model and called it a day.\n\nI’ve NEVER experienced this level of instruction-following failure with any other model."
+  },
+  {
+    "id": "gpt-6-2-astra-2122837291874070590",
+    "slug": "gpt-6-2-astra-2122837291874070590",
+    "modelId": "gpt-6-2-astra",
+    "modelLabel": "GPT-6.2 Astra",
+    "title": "Cowboy toy animation comparison in Blender",
+    "titleZh": "Blender牛仔玩具动画模型对比",
+    "summary": "I gave GPT-6.2 Astra and Fable 5.2 the same prompt to make a…",
+    "summaryZh": "I gave GPT-6.2 Astra and Fable 5.2 the same prompt to make a…",
+    "engines": [
+      "Blender"
+    ],
+    "likes": 733,
+    "author": "@ChrisGPT",
+    "localPreview": "./assets/multimodel-previews/gpt-6-2-astra-2122837291874070590.webp",
+    "prompt": "I gave GPT-6.2 Astra and Fable 5.2 the same prompt to make a 10-second cowboy toy film in Blender. \n\nGPT-6.2 Astra → ~2 hours, ~60K generated tokens, \n\nFable 5.2 → ~20 hours, ~150K–300K generated tokens"
+  },
+  {
+    "id": "gpt-6-2-astra-2122790354781192518",
+    "slug": "gpt-6-2-astra-2122790354781192518",
+    "modelId": "gpt-6-2-astra",
+    "modelLabel": "GPT-6.2 Astra",
+    "title": "3D modelling and motion test in Blender",
+    "titleZh": "Blender中的3D建模与动态测试",
+    "summary": "GPT-6.2 Astra + Blender / 3D modelling & motion test Not as bad as…",
+    "summaryZh": "GPT-6.2 Astra + Blender / 3D modelling & motion test Not as bad as…",
+    "engines": [
+      "Blender"
+    ],
+    "likes": 696,
+    "author": "@AmirMushich",
+    "localPreview": "./assets/multimodel-previews/gpt-6-2-astra-2122790354781192518.webp",
+    "prompt": "GPT-6.2 Astra + Blender / 3D modelling & motion test\n\nNot as bad as people are saying - pretty decent\nNot a WOW output - a lot to fix\nI'm preparing an \"Astra vs Fable\" comparison on the same task, will share in the next 1-2hours\n\nWhat's your verdict on this test?"
+  },
+  {
+    "id": "gpt-6-2-astra-2122797438326943962",
+    "slug": "gpt-6-2-astra-2122797438326943962",
+    "modelId": "gpt-6-2-astra",
+    "modelLabel": "GPT-6.2 Astra",
+    "title": "Playable open world game prototype",
+    "titleZh": "类 GTA 开放世界可玩游戏原型",
+    "summary": "this is f*cking insane... GTA 6 still isn't out, and GPT-6.2 Astra…",
+    "summaryZh": "this is f*cking insane... GTA 6 still isn't out, and GPT-6.2 Astra…",
+    "engines": [
+      "WebGL / Three.js"
+    ],
+    "likes": 696,
+    "author": "@ericmaskfr",
+    "localPreview": "./assets/multimodel-previews/gpt-6-2-astra-2122797438326943962.webp",
+    "prompt": "this is f*cking insane... GTA 6 still isn't out, and GPT-6.2 Astra built me one in 1 hour 26 minutes on the day it launched\n\na game studio quotes $120,000 and 6 months for a playable prototype like this. I paid $20\n\nlast week Fable 5.2 built me a GTA-style city from one prompt. today I gave Astra the exact same prompt, word for word\n\nFable 5.2: 2 hours 14 minutes on the $200 plan\nGPT-6.2 Astra: 1 hour 26 minutes on the $20 plan\n\n1.5x faster and 10x cheaper. same city, same cars, same cops\n\nwhere Astra won:\n\n→ the missions: a getaway with a timer, a courier run across town, a car you have to deliver without a scratch. each one pays out and actually feels like a job\n→ the night: wet streets, neon reflections, headlights that actually light the road\n→ the driving: heavier cars, a real handbrake drift, crashes that crumple\n\nwhere Fable still wins:\n\n→ the shooting: real recoil, reloads that take time, cover behind cars, enemies that react to every hit\n→ the cops: Fable's police flank you and box you in. Astra's mostly chase\n\n$120,000 of studio work, and the two best AI models on earth just fought over it for $20\n\nthe prompt that built both is below ↓"
+  },
+  {
+    "id": "gpt-6-2-astra-2122755434758967623",
+    "slug": "gpt-6-2-astra-2122755434758967623",
+    "modelId": "gpt-6-2-astra",
+    "modelLabel": "GPT-6.2 Astra",
+    "title": "Interactive WebGPU 3D graphics demo",
+    "titleZh": "基于WebGPU的浏览器3D图形演示",
+    "summary": "Had a fun time making this demo with GPT-6.2 Astra! The model is…",
+    "summaryZh": "Had a fun time making this demo with GPT-6.2 Astra! The model is…",
+    "engines": [
+      "WebGPU"
+    ],
+    "likes": 625,
+    "author": "@pvncher",
+    "localPreview": "./assets/multimodel-previews/gpt-6-2-astra-2122755434758967623.webp",
+    "prompt": "Had a fun time making this demo with GPT-6.2 Astra!\n\nThe model is ridiculously capable at making beautiful 3D graphics, and especially so with an image reference guiding it.\n\nBest part is this demo runs in your browser (on desktop! with WebGPU) link below 👇"
+  },
+  {
+    "id": "gpt-6-2-astra-2122822310428279136",
+    "slug": "gpt-6-2-astra-2122822310428279136",
+    "modelId": "gpt-6-2-astra",
+    "modelLabel": "GPT-6.2 Astra",
+    "title": "Mech walking through New York in Three.js",
+    "titleZh": "Three.js 巨型机甲漫游纽约市动画",
+    "summary": "Here's GPT-6.2 Astra and GPT-6.2 Sol for \"Make a three js animation…",
+    "summaryZh": "Here's GPT-6.2 Astra and GPT-6.2 Sol for \"Make a three js animation…",
+    "engines": [
+      "Three.js"
+    ],
+    "likes": 353,
+    "author": "@simonw",
+    "localPreview": "./assets/multimodel-previews/gpt-6-2-astra-2122822310428279136.webp",
+    "prompt": "Here's GPT-6.2 Astra and GPT-6.2 Sol for \"Make a three js animation where yonkers stands up as a big mech (cool stand up motion) and stomps around manhattan and queens and Brooklyn, use openstreetmap mapping data\""
+  },
+  {
+    "id": "gpt-6-2-astra-2123045457958191393",
+    "slug": "gpt-6-2-astra-2123045457958191393",
+    "modelId": "gpt-6-2-astra",
+    "modelLabel": "GPT-6.2 Astra",
+    "title": "Enhanced video game shader",
+    "titleZh": "游戏着色器效果增强演示",
+    "summary": "Gave GPT-6.2 Astra one shader from the game I’m working on and…",
+    "summaryZh": "Gave GPT-6.2 Astra one shader from the game I’m working on and…",
+    "engines": [
+      "GLSL"
+    ],
+    "likes": 230,
+    "author": "@p_rabtsevich",
+    "localPreview": "./assets/multimodel-previews/gpt-6-2-astra-2123045457958191393.webp",
+    "prompt": "Gave GPT-6.2 Astra one shader from the game I’m working on and asked it to make it better"
+  },
+  {
+    "id": "gpt-6-2-astra-2117222592536789149",
+    "slug": "gpt-6-2-astra-2117222592536789149",
+    "modelId": "gpt-6-2-astra",
+    "modelLabel": "GPT-6.2 Astra",
+    "title": "Four-model comparison creating a 3D open-world RPG",
+    "titleZh": "四款大模型生成3D开放世界RPG对比",
+    "summary": "FABLE 5.5 AND GPT-6.2 ASTRA ARE COMING FOR MOBA NOW😈 One prompt. 4…",
+    "summaryZh": "FABLE 5.5 AND GPT-6.2 ASTRA ARE COMING FOR MOBA NOW😈 One prompt. 4…",
+    "engines": [
+      "WebGL / Three.js"
+    ],
+    "likes": 222,
+    "author": "@noclipepe",
+    "localPreview": "./assets/multimodel-previews/gpt-6-2-astra-2117222592536789149.webp",
+    "prompt": "FABLE 5.5 AND GPT-6.2 ASTRA ARE COMING FOR MOBA NOW😈\n\nOne prompt. 4 models. A full 3D open-world RPG.\n\n· Fable 5.5 (routing)\nGolden-hour light, long shadows, swaying grass, smooth combat. A fully finished game.\n\n· GPT-6.2 Astra (?)\nWent full Zelda: bright ruins, stone paths, a glowing golem boss.\n\n· Opus 5.5\nDark and detailed. Crystals, lanterns, working inventory, solid collisions.\n\n· Fable 5.1\nNice night lighting, but the hero gets stuck mid-fight.\n\nWaiting for the new models on \n\nMy rating at the end of the video."
+  },
+  {
+    "id": "gemini-4-2124565795003105494",
+    "slug": "gemini-4-2124565795003105494",
+    "modelId": "gemini-4",
+    "modelLabel": "Gemini 4 Neon / Carbon",
+    "title": "Ocarina of Time papercraft animation in Three.js",
+    "titleZh": "《时之笛》纸艺风格Three.js滚动动画",
+    "summary": "Ocarina of Time in a papercraft scrolling animation. Insane work by…",
+    "summaryZh": "Ocarina of Time in a papercraft scrolling animation. Insane work by…",
+    "engines": [
+      "Three.js"
+    ],
+    "likes": 3291,
+    "author": "@xikhar",
+    "localPreview": "./assets/multimodel-previews/gemini-4-2124565795003105494.webp",
+    "prompt": "Ocarina of Time in a papercraft scrolling animation. \n\nInsane work by Gemini 4 Neon. Runs in the browser (three.js)\n\nTry the skill: npx skills add xikhar/papercraft"
+  },
+  {
+    "id": "gemini-4-2123170821250400282",
+    "slug": "gemini-4-2123170821250400282",
+    "modelId": "gemini-4",
+    "modelLabel": "Gemini 4 Neon / Carbon",
+    "title": "Robotic dog biomechanics simulation in Three.js WebGPU",
+    "titleZh": "Three.js WebGPU 机器狗生物力学模拟",
+    "summary": "Damn, Google's Gemini 4 Neon is actually more insane than you can…",
+    "summaryZh": "Damn, Google's Gemini 4 Neon is actually more insane than you can…",
+    "engines": [
+      "Three.js",
+      "WebGPU"
+    ],
+    "likes": 2740,
+    "author": "@thebuggeddev",
+    "localPreview": "./assets/multimodel-previews/gemini-4-2123170821250400282.webp",
+    "prompt": "Damn, Google's Gemini 4 Neon is actually more insane than you can think \n\nI gave it ONE image of a robotic dog with a railgun and simply asked it to build it in 3D. No detailed instructions about physics or animation.\n\nAnd it ended up building an entire biomechanics engine using Three.js WebGPU.\n\n240Hz rigid-body physics, 4-leg ground reaction forces, 3D inverse kinematics, realistic walk/trot/gallop cycles, dynamic spine bending, and even recoil-responsive head and tail physics.\n\nThe amount of engineering it figured out is crazy. Also it felt super fast than Gemini 4 Carbon"
+  },
+  {
+    "id": "gemini-4-2123467103110078747",
+    "slug": "gemini-4-2123467103110078747",
+    "modelId": "gemini-4",
+    "modelLabel": "Gemini 4 Neon / Carbon",
+    "title": "Interactive Three.js rainy scene from a static image",
+    "titleZh": "单张静态图像生成的Three.js可交互雨景",
+    "summary": "Gemini 4 Neon is wild 🔥🔥 I gave it one single static image and just…",
+    "summaryZh": "Gemini 4 Neon is wild 🔥🔥 I gave it one single static image and just…",
+    "engines": [
+      "Three.js"
+    ],
+    "likes": 2497,
+    "author": "@ai_for_success",
+    "localPreview": "./assets/multimodel-previews/gemini-4-2123467103110078747.webp",
+    "prompt": "Gemini 4 Neon is wild 🔥🔥 \n\nI gave it one single static image and just asked it to animate it in Three.js. Nothing else.\n\nOn its own, it downloaded Depth Anything V2 Large from Hugging Face, ran it locally on my Mac to generate a depth map, sliced the image into layers and masks, and turned that one image into a full interactive 60 fps scene, live rain, puddles you can splash, curtains you can brush, sparking neon, and synthesized rain audio.\n\nI've documented the entire process on my showcase website,  if you want to have a look. Link below 👇"
+  },
+  {
+    "id": "gemini-4-2125157673448677586",
+    "slug": "gemini-4-2125157673448677586",
+    "modelId": "gemini-4",
+    "modelLabel": "Gemini 4 Neon / Carbon",
+    "title": "A futuristic six-wheel armored monster truck with physics",
+    "titleZh": "具备物理系统的未来六轮装甲卡车",
+    "summary": "I put Gemini 4 Neon through one of the hardest 3D engineering…",
+    "summaryZh": "I put Gemini 4 Neon through one of the hardest 3D engineering…",
+    "engines": [
+      "GLSL"
+    ],
+    "likes": 2124,
+    "author": "@thebuggeddev",
+    "localPreview": "./assets/multimodel-previews/gemini-4-2125157673448677586.webp",
+    "prompt": "I put Gemini 4 Neon through one of the hardest 3D engineering challenges I've attempted yet.\n\nTold it to build TITAN 6×6, a futuristic armored monster truck from a single reference image, with actual driving physics and working mechanical systems.\n\nIt used 100+ swarms to push it so hard that the amount of engineering it implemented was too ridiculous.\n\nIt procedurally generated 234K triangles, 92 meshes, 58 independent mechanical pivots, and 25 PBR textures using bpy. Even implemented automated geometry validation to catch duplicate faces, overlapping surfaces, and door collisions.\n\nThis (over) engineering truck features:\n✴️ 6-wheel raycast rigid-body physics across rocky terrain\n✴️ Hydropneumatic suspension with 16cm adjustable lift\n✴️ Terrain-anchored recovery winch simulating ~118kN pulling force\n✴️ 6 interactive mechanical cutaway layers\n✴️ Live CAD, Blueprint X-Ray, and exploded assembly views\n✴️ Custom TSL shaders with dynamic lighting, tire dust, and procedural engine audio\n\nThere was Zero hand modeling and Zero downloaded 3D assets.\n\nThis honestly feels so mind blowing. We're getting to a point where we might be able to design entirely new futuristic vehicles in 3D and eventually turn those designs into real, physical machines.\n\nI'm seriously starting to think Gemini 4 Neon's engineering capabilities go far beyond what most of us imagine. And there might be so much more we haven't even discovered yet.\n\nWe really need to keep pushing these models to their absolute limits. ❤️‍🔥"
+  },
+  {
+    "id": "gemini-4-2123843882937155607",
+    "slug": "gemini-4-2123843882937155607",
+    "modelId": "gemini-4",
+    "modelLabel": "Gemini 4 Neon / Carbon",
+    "title": "A 3D V12 engine built in Three.js",
+    "titleZh": "在 Three.js 中构建的 3D V12 发动机",
+    "summary": "I don't think 3D gets any better than this.. Gemini 4 Neon is…",
+    "summaryZh": "I don't think 3D gets any better than this.. Gemini 4 Neon is…",
+    "engines": [
+      "Three.js"
+    ],
+    "likes": 1209,
+    "author": "@thtbee_",
+    "localPreview": "./assets/multimodel-previews/gemini-4-2123843882937155607.webp",
+    "prompt": "I don't think 3D gets any better than this.. Gemini 4 Neon is cracked..\n\nI gave it a task to build an exceptional 3D V12 engine in three.js with a Gemini 4 Hydrogen swarm and Neon as the orchestrator..\n\nAnd holyy this looks absolutely incredible and accurate..\n\nIt took ~2.5hrs total, self iterating and reviewing the model till it was perfect, then it recorded the demo..\n\nUsage ~71% of my 5h, ~12% of my weekly..\n\nNeon is just perfect.. can't even imagine what kind of monster Krypton will be.."
+  },
+  {
+    "id": "gemini-4-2124508873897726028",
+    "slug": "gemini-4-2124508873897726028",
+    "modelId": "gemini-4",
+    "modelLabel": "Gemini 4 Neon / Carbon",
+    "title": "Interactive 3D model of the human eye",
+    "titleZh": "探索视觉机制的人眼交互式 3D 模型",
+    "summary": "I wish someone had taught me biology this way 🥹 So I used Gemini 4…",
+    "summaryZh": "I wish someone had taught me biology this way 🥹 So I used Gemini 4…",
+    "engines": [
+      "GLSL"
+    ],
+    "likes": 1188,
+    "author": "@thebuggeddev",
+    "localPreview": "./assets/multimodel-previews/gemini-4-2124508873897726028.webp",
+    "prompt": "I wish someone had taught me biology this way 🥹\n\nSo I used Gemini 4 Neon to build a realistic 3D human eye where you can actually explore how your our vision works.\n\nIt's based on Navarro and Gullstrand eye biometry with realistic cornea, iris, lens, retina, and eye muscles.\n\nAlso implemented shaders for Snell's law refraction, pupil reactions, eye tracking, and real-time retinal focus.\n\nYou can even experiment with corrective lenses, astigmatism, cataracts, and color vision. \n\nAll running at smooth 60fps."
+  },
+  {
+    "id": "gemini-4-2124192968345338206",
+    "slug": "gemini-4-2124192968345338206",
+    "modelId": "gemini-4",
+    "modelLabel": "Gemini 4 Neon / Carbon",
+    "title": "Interactive 3D neural character demo with MotionBricks",
+    "titleZh": "基于 MotionBricks 的交互式 3D 神经角色演示",
+    "summary": "Antigravity + Gemini 4 Neon + NVIDIA MotionBricks 🔥 The potential…",
+    "summaryZh": "Antigravity + Gemini 4 Neon + NVIDIA MotionBricks 🔥 The potential…",
+    "engines": [
+      "WebGL / Three.js"
+    ],
+    "likes": 1131,
+    "author": "@ai_for_success",
+    "localPreview": "./assets/multimodel-previews/gemini-4-2124192968345338206.webp",
+    "prompt": "Antigravity + Gemini 4 Neon + NVIDIA MotionBricks 🔥\n\nThe potential of this in gaming and animation is insane!\n\nGemini 4 Neon went through the entire repo and figured out that its ONNX models can run locally without an NVIDIA GPU, CUDA or TensorRT also set everything up and put together this interactive 3D neural character demo.  I asked to add few cosmetic details later."
+  },
+  {
+    "id": "gemini-4-2112827860713156853",
+    "slug": "gemini-4-2112827860713156853",
+    "modelId": "gemini-4",
+    "modelLabel": "Gemini 4 Neon / Carbon",
+    "title": "3D video of carbon stability with Gemini mascot",
+    "titleZh": "带有Gemini吉祥物的碳稳定性3D视频",
+    "summary": "🚨 New Gemini Checkpoint is testing on Arena name is same but it is…",
+    "summaryZh": "🚨 New Gemini Checkpoint is testing on Arena name is same but it is…",
+    "engines": [
+      "WebGL / Three.js"
+    ],
+    "likes": 761,
+    "author": "@chetaslua",
+    "localPreview": "./assets/multimodel-previews/gemini-4-2112827860713156853.webp",
+    "prompt": "🚨 New Gemini Checkpoint is testing on Arena\n\nname is same but it is carbon \n\nfirst output here : gave gemini mascot and told it to make a 3d video of carbon stability \n\nLogan Redemption Arc"
+  },
+  {
+    "id": "gemini-4-2125001629850345678",
+    "slug": "gemini-4-2125001629850345678",
+    "modelId": "gemini-4",
+    "modelLabel": "Gemini 4 Neon / Carbon",
+    "title": "A shader rendered game in HTML",
+    "titleZh": "一个基于HTML的着色器渲染游戏",
+    "summary": "Shader-rendered game in a 100KB HTML file, playable in the browser…",
+    "summaryZh": "Shader-rendered game in a 100KB HTML file, playable in the browser…",
+    "engines": [
+      "GLSL"
+    ],
+    "likes": 603,
+    "author": "@kevin_t_ngo",
+    "localPreview": "./assets/multimodel-previews/gemini-4-2125001629850345678.webp",
+    "prompt": "Shader-rendered game in a 100KB HTML file, playable in the browser. Made with Gemini 4 Neon using @loktar00's prompt."
+  },
+  {
+    "id": "gemini-4-2123259795172212871",
+    "slug": "gemini-4-2123259795172212871",
+    "modelId": "gemini-4",
+    "modelLabel": "Gemini 4 Neon / Carbon",
+    "title": "Artistic butterflies rendered in Three.js",
+    "titleZh": "Three.js 呈现的艺术蝴蝶",
+    "summary": "Gemini 4 Neon - Artistic Butterflies in three.js This thing is…",
+    "summaryZh": "Gemini 4 Neon - Artistic Butterflies in three.js This thing is…",
+    "engines": [
+      "Three.js"
+    ],
+    "likes": 588,
+    "author": "@thtbee_",
+    "localPreview": "./assets/multimodel-previews/gemini-4-2123259795172212871.webp",
+    "prompt": "Gemini 4 Neon - Artistic Butterflies in three.js\n\nThis thing is literally crazy guys ngl.. it has one of a kind spatial thinking and creativity..\n\nThis whole creation took 57 minutes on xHigh in Antigravity.. ~23% of my 5h and 7% of the weekly limits..\n\nJust watch the whole thing it's so beautiful.. the way it just took the visuals i had in my mind and made it real is.. unreal.."
+  },
+  {
+    "id": "gemini-4-2123212198663323848",
+    "slug": "gemini-4-2123212198663323848",
+    "modelId": "gemini-4",
+    "modelLabel": "Gemini 4 Neon / Carbon",
+    "title": "Interactive 3D historical sailing ship",
+    "titleZh": "交互式3D历史帆船",
+    "summary": "Gemini 4 Neon: an interactive 3D historical sailing ship⛵ >…",
+    "summaryZh": "Gemini 4 Neon: an interactive 3D historical sailing ship⛵ >…",
+    "engines": [
+      "WebGL / Three.js"
+    ],
+    "likes": 575,
+    "author": "@abhinavflac",
+    "localPreview": "./assets/multimodel-previews/gemini-4-2123212198663323848.webp",
+    "prompt": "Gemini 4 Neon: an interactive 3D historical sailing ship⛵\n\n> zero-shot prompt, and the level of realism and detail is insane...I can't spot any z-index issues either....separation between the ship's surface and the water is just perfect.....It's outperforming GPT 6.2 Sol and 6.2 Astra in this particular scenario.....\n\nidk what openai has delivered after all that hype... it's pretty disappointing"
+  },
+  {
+    "id": "gemini-4-2124572099750891577",
+    "slug": "gemini-4-2124572099750891577",
+    "modelId": "gemini-4",
+    "modelLabel": "Gemini 4 Neon / Carbon",
+    "title": "A 3D motion teaser using Gemini 4 Neon",
+    "titleZh": "使用Gemini 4 Neon制作的3D动态预告片",
+    "summary": "Gemini 4 Neon + Antigravity + Magnific MCP is a dope combination 🔥…",
+    "summaryZh": "Gemini 4 Neon + Antigravity + Magnific MCP is a dope combination 🔥…",
+    "engines": [
+      "WebGL / Three.js"
+    ],
+    "likes": 459,
+    "author": "@ai_for_success",
+    "localPreview": "./assets/multimodel-previews/gemini-4-2124572099750891577.webp",
+    "prompt": "Gemini 4 Neon + Antigravity + Magnific MCP is a dope combination 🔥\nA small teaser of what I built in a few hours today. Dropping a full image-to-3D-to-motion guide in few days, I  had an absolute blast building this and learned so many things along the way!"
+  },
+  {
+    "id": "claude-opus-5-5-2103835273813496100",
+    "slug": "claude-opus-5-5-2103835273813496100",
+    "modelId": "claude-opus-5-5",
+    "modelLabel": "Claude Opus 5.5",
+    "title": "3D scene · @twoclipping · 496100",
+    "titleZh": "3D scene · @twoclipping · 496100",
+    "summary": "A source-linked 3d scene case tagged canvas. Open the creator post…",
+    "summaryZh": "A source-linked 3d scene case tagged canvas. Open the creator post…",
+    "engines": [
+      "WebGL / Three.js"
+    ],
+    "likes": 2212,
+    "author": "@twoclipping",
+    "localPreview": "./assets/multimodel-previews/claude-opus-5-5-2103835273813496100.webp",
+    "prompt": "OPUS 5.5 IS THE ONLY MOTION DESIGNER YOU NEED\n\nthis launch video cost $0 and is pure code\n\neveryone else on X claims the same shit, then sends you to their website or mcp\n\nthis is completely free with 0 external tools\nsteal the prompt and try it in your claude ↓\n\n<inputs>\nAsk me for: a one-word brand name for the wordmark (a verb works best), 9 to 12 high-res photos, a royalty-free song around 120 BPM with a drop and a quiet breakdown (Mixkit, free for commercial use), and a free stock clip of a plain wall with moving plant shadows (Pexels).\n</inputs>\n\n<direction>\nAn Apple-keynote launch film, 2D only, one continuous take. Every scene is made out of the previous one: nothing fades, blurs or cuts. Objects change shape instead: text rises out of a mask line, icons pop from zero on a spring, bars draw across, pages push, and a black shape floods the whole frame and contracts into the next scene. Warm off-white canvas, black UI, iOS 26 liquid glass over the photos. Archivo (wdth 125, weight 800) for the wordmark, Geist for UI. A cursor drives every change with real clicks, drags and long-presses. The camera zooms screen-studio style so each moment fills the square, and the cursor scales with it.\nBanned: crossfades, blur-ins, brightness \"developing\", 3D flips, particles, glows, holds longer than 1s, anything that looks like a template.\n</direction>\n\n<structure>\n120 BPM, 54 beats, something happens on every beat.\nOpen: the wordmark squeezes into its own period like an accordion, the dot grows into a black pill, a label rises inside it. Click: six iris blades close over the label and snap open onto a photo. The circle becomes a square, shrinks, the grid unfolds from behind it like a paper map (center, plus, corners), reflows into a bento, and a click zooms into one tile, landing exactly on the drop.\nGlass: a glass word pops in letter by letter, melts into a droplet that stretches into a glass toolbar. The adjust icon turns it into a slider. Dragging relights the photo from day to golden hour (two aligned shots), and the knob turns into a glass lens while held. It lifts into a glass orb, the next photo opens inside it as a circle, and the orb expands into a lock screen: glass clock digits, date, and a home bar that stretches into a glass music player.\nStage: the lock screen pulls back into a phone (the bezel grows out of the screen edge). The Dynamic Island stretches like liquid, pinches off, flies over and grows into a Mac window that rolls up like a blind. Long-press the wallpaper, drag it onto a Safari tab, the page pushes in, drop it and it becomes the hero of a landing page. Scroll: the hero morphs into a framed print on a product card, with the mat and molding growing out of the photo's edge. Pick a frame color (it paints across) and a size, then the nav button flies down into \"Order print\".\nOrder: one black shape keeps morphing: Ordered ✓ → Printing % → On its way (a van on a route) → Delivered ✓.\nWall: the delivered circle floods the frame edge to edge, holds black for a beat, and contracts into the framed print hanging on the real wall footage. The same iris opens onto the print, closes again, the frame floods the screen and contracts into the pill → the dot → the letters spring back out, landing on the beat return. Last frame = first frame.\n</structure>\n\n<build>\n1. One HTML file, square 1440x1440. Every style is computed from time inside an async seek(t): no CSS transitions, no timers, no state between frames.\n2. Springs are closed-form step responses. A value with many targets is the sum of one spring per change, so it stays a pure function of time.\n3. Liquid glass: each glass element holds its own clone of the scene behind it, filtered with an SVG feImage displacement map (a rounded-rect distance field) through three feDisplacementMaps at slightly different scales for chromatic edges, plus a rim light. Glass letters: a canvas distance field per glyph gives the map, mask and highlights.\n4. Goo: blur + alpha threshold, then composite the source atop it so the glass stays sharp inside.\n5. Iris: 6 blades around a hexagonal aperture. Each blade is its two vertices, both edge extensions and the SHORT arc between them.\n6. Wordmark squeeze: every letter moves toward the dot by the same factor and its drawn width follows (narrow the wdth axis, scale the rest), so the letters stay touching.\n7. Footage: re-encode all-intra (ffmpeg -g 1), load it as a blob URL, await 'seeked' before drawing each frame.\n8. Sound: a downloaded SFX for every event (Mixkit), never synthesized, each placed by its measured peak. The song starts on a downbeat: the zoom lands on the drop, the wall sits in the breakdown, the wordmark returns with the beat. Loudnorm to -14 LUFS.\n9. Render with Playwright: 4 subframes per frame blended with ffmpeg tmix, 60fps. Check one frame per beat, then scan for single-frame pops (frame-difference spikes 3x their neighbours).\n</build>\n\n<gotchas>\nbackdrop-filter: url() misreads displacement maps in Chromium, so clone the scene instead. A flood must overscale past the corners and take about 0.3s, or half the screen changes in one frame. A child with visibility: visible shows through a hidden parent, so use inherit. Text that swaps inside a morphing shape needs its own mask. python http.server can't range-seek video, so use the blob URL.\n</gotchas>\n\n<start>\nAsk me for the inputs, then show me the beat map and 4 stills (open, glass, stage, wall) before you write the full film.\n</start>"
+  },
+  {
+    "id": "claude-opus-5-5-2102466523164274839",
+    "slug": "claude-opus-5-5-2102466523164274839",
+    "modelId": "claude-opus-5-5",
+    "modelLabel": "Claude Opus 5.5",
+    "title": "Historic city reconstruction",
+    "titleZh": "Historic city reconstruction",
+    "summary": "A browser era brief to recreate a 1906 San Francisco street scene…",
+    "summaryZh": "A browser era brief to recreate a 1906 San Francisco street scene…",
+    "engines": [
+      "Blender"
+    ],
+    "likes": 1166,
+    "author": "@alexalbert__",
+    "localPreview": "./assets/multimodel-previews/claude-opus-5-5-2102466523164274839.webp",
+    "prompt": "I've been on a Blender kick with Opus 5.5. Its better 3D modeling and vision mean you can build an entire world from a single prompt.\n\nHistorically accurate San Francisco Market street in 1906, pre-earthquake"
+  },
+  {
+    "id": "claude-opus-5-5-2103576084499358051",
+    "slug": "claude-opus-5-5-2103576084499358051",
+    "modelId": "claude-opus-5-5",
+    "modelLabel": "Claude Opus 5.5",
+    "title": "Motion graphics · @leonabboud · 358051",
+    "titleZh": "Motion graphics · @leonabboud · 358051",
+    "summary": "A source-linked motion graphics case tagged threejs, canvas. Open…",
+    "summaryZh": "A source-linked motion graphics case tagged threejs, canvas. Open…",
+    "engines": [
+      "Three.js"
+    ],
+    "likes": 937,
+    "author": "@leonabboud",
+    "localPreview": "./assets/multimodel-previews/claude-opus-5-5-2103576084499358051.webp",
+    "prompt": "Okay, motion designers are 100% cooked.\n\nSaw on x that Opus 5.5 could do advanced animations and I was skeptical at first. \n\nSo I gave it a one sentence prompt, and it one shot this in 15 minutes.\n\nWill add the prompt below, but this is genuinely mind blowing.\n\nThis level of work would have costed $8,000 - $10,000  with a motion design team and 3-4 week turnaround with multiple revisions.\n\nClaude did it in one go with this prompt:\n\n\"make a dynamic 15-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out.\"\n\nThe only thing remaining for humans is creativity and critical thinking."
+  },
+  {
+    "id": "claude-opus-5-5-2102919394775220530",
+    "slug": "claude-opus-5-5-2102919394775220530",
+    "modelId": "claude-opus-5-5",
+    "modelLabel": "Claude Opus 5.5",
+    "title": "1990s demoscene",
+    "titleZh": "1990s demoscene",
+    "summary": "An interactive graphics demo brief driven by a music track and…",
+    "summaryZh": "An interactive graphics demo brief driven by a music track and…",
+    "engines": [
+      "WebGL / Three.js"
+    ],
+    "likes": 770,
+    "author": "@gandamu_ml",
+    "localPreview": "./assets/multimodel-previews/claude-opus-5-5-2102919394775220530.webp",
+    "prompt": "Opus 5.5 just one-shot this 90s-style demoscene demo for me. It's pretty good.\nIt's a genuine one-shot (in colloquial X post sense - single prompt) and my first attempt asking it to do such a thing. I just supplied Purple Motion's music from Second Reality. C/C++ and OpenGL."
+  },
+  {
+    "id": "claude-opus-5-5-2103485566570369333",
+    "slug": "claude-opus-5-5-2103485566570369333",
+    "modelId": "claude-opus-5-5",
+    "modelLabel": "Claude Opus 5.5",
+    "title": "3D scene · @__morse · 369333",
+    "titleZh": "3D scene · @__morse · 369333",
+    "summary": "A source-linked 3d scene case tagged svg. Open the creator post and…",
+    "summaryZh": "A source-linked 3d scene case tagged svg. Open the creator post and…",
+    "engines": [
+      "WebGL / Three.js"
+    ],
+    "likes": 287,
+    "author": "@__morse",
+    "localPreview": "./assets/multimodel-previews/claude-opus-5-5-2103485566570369333.webp",
+    "prompt": "tried using the same prompt and asked to make the video more colorful. opus 5.5 is really amazing\n\none shot, it put all the code in a single index.html file and rendered it using playwright frame by frame in a headless window, then ffmpeg to generate the mp4. it used a seek function and eval to render each frame.\n\nthe model seems to prefer doing everything with zero dependencies from scratch instead of using tools like remotion, egaki, or hyperframes. maybe it's because anthropic created special RL environments to create videos from code? and they probably went for the simplest possible approach.\n\nthe model seems to have an internal idea of the video it wants to make. it can even reason spatially. it then outputs some spaghetti code with magic numbers to make the video actually render.\n\nthe code doesn't seem to be the important part. it's just an output artifact.\n\ni wonder how good the model is at recreating the internal video representation from the code.\n\nfor analyzing the audio, it used python. it used it to output timestamps of the beats and used them as magic numbers in the html page.\n\nif things continue to go this way, humans can't look at the code anymore. it's like looking at assembly. it makes zero sense to us.\n\nwe need a higher-level form to describe the model's internal representation. markdown sure isn't that. traditional tools like ae aren't it either.\n\nhere is the code it used"
+  },
+  {
+    "id": "claude-opus-5-5-2103757371357229129",
+    "slug": "claude-opus-5-5-2103757371357229129",
+    "modelId": "claude-opus-5-5",
+    "modelLabel": "Claude Opus 5.5",
+    "title": "Motion graphics · @mattiapomelli · 229129",
+    "titleZh": "Motion graphics · @mattiapomelli · 229129",
+    "summary": "A source-linked motion graphics case tagged threejs, shader…",
+    "summaryZh": "A source-linked motion graphics case tagged threejs, shader…",
+    "engines": [
+      "Three.js",
+      "GLSL"
+    ],
+    "likes": 248,
+    "author": "@mattiapomelli",
+    "localPreview": "./assets/multimodel-previews/claude-opus-5-5-2103757371357229129.webp",
+    "prompt": "Yeah Opus 5.5 is insane\n\nhere's what I got with the exact same prompt (but for 10 seconds)"
+  },
+  {
+    "id": "claude-opus-5-5-2103789415323562325",
+    "slug": "claude-opus-5-5-2103789415323562325",
+    "modelId": "claude-opus-5-5",
+    "modelLabel": "Claude Opus 5.5",
+    "title": "Interactive scene · @froessell · 562325",
+    "titleZh": "Interactive scene · @froessell · 562325",
+    "summary": "A source-linked interactive scene case tagged threejs, canvas…",
+    "summaryZh": "A source-linked interactive scene case tagged threejs, canvas…",
+    "engines": [
+      "Three.js",
+      "Game Engine"
+    ],
+    "likes": 226,
+    "author": "@froessell",
+    "localPreview": "./assets/multimodel-previews/claude-opus-5-5-2103789415323562325.webp",
+    "prompt": "Opus 5.5 built this game in @unity. \n\nArtwork made in Chatgpt.\n\nUsed Topdown engine to speed up the process.\n\nPROMPT:\nPRD — Police Chase Arcade Game\n\nWorking title: Heatwave\nPlatform: iOS + Android\nEngine: Unity\nGenre: Top-down 3D arcade chase / survival\nOrientation: Portrait\nInput: One-thumb touch controls\nBusiness model: TBD — design MVP around gameplay first\nPrimary goal: Build a genuinely fun playable prototype before adding progression or monetization.\n⸻\nProduct vision\nA fast, chaotic mobile arcade game where the player is constantly being pursued by increasingly aggressive police.\nThe player cannot directly attack.\nInstead, they survive by driving aggressively, drifting around obstacles, making sudden turns and tricking pursuing police into crashing into obstacles and each other.\nThe fantasy is:\nYou’re not stronger than the police. You’re harder to catch.\n\nRuns should produce constant near-misses, chain collisions and moments where the player escapes a seemingly impossible situation.\n\nThink:\n\neasy controls + aggressive pursuit + physics chaos + escalating pressure.\n\n⸻\n\nCore gameplay loop\n\nSTART RUN\n↓\nDRIVE / DRIFT\n↓\nPOLICE PURSUE\n↓\nBAIT POLICE\n↓\nDODGE\n↓\nPOLICE CRASH\n↓\nGAIN SCORE\n↓\nWANTED LEVEL INCREASES\n↓\nMORE / HARDER POLICE\n↓\nSURVIVE\n↓\nEVENTUALLY GET CAUGHT\n↓\nSCORE / RESTART\n\nTarget run duration:\n\n2–5 minutes.\n\nRestart should take less than 2 seconds.\n\n⸻\n\nDesign principles\n\n3.1 One-thumb playable\n\nThe player should be able to understand the controls within seconds.\nNo accelerator.\nNo brake pedal.\nNo virtual steering wheel.\nThe vehicle moves automatically.\nThe player controls only direction.\n\n(I moved away from this after testing it the first time and added the onscreen joystick)\n\n3.2 Arcade physics, not simulation\nVehicles should:\ndrift\nslide\nbounce\nspin\ncollide dramatically\nrecover quickly\nFun takes priority over physical accuracy.\n\n3.3 Pursuers are weapons\nPolice are effectively the player’s offensive mechanic.\nThe player should learn:\n“If I turn here, that cop is going straight into that wall.”\n3.4 Chaos should remain readable\n\nEven with 10+ vehicles on screen, the player must immediately understand:\nwhere they are\nwhere they’re moving\n\nwhere police are coming from\n\nwhat can kill them\n\n3.5 Failure should feel fair\n\nDeath should generally result from a mistake the player understands rather than unpredictable physics.\n\n⸻\n\nMVP scope\n\nDo not build progression, upgrades, missions or monetization for the first milestone.\n\nThe first version contains:\n\n1 player vehicle\n\n1 arena\n\n1 police vehicle\n\n1 elite police variant\n\n5 wanted levels\n\nphysics collisions\n\nenvironmental obstacles\nscoring\nplayer health\npolice destruction\nbasic VFX\nbasic audio\n\ngame-over screen\n\ninstant restart\n\nThat’s enough to determine whether the game deserves further development.\n\n⸻\n\nPlayer vehicle\n\nMovement\n\nPlayer vehicle uses a Rigidbody-based arcade controller.\n\nDo not rely heavily on realistic WheelColliders.\nCore variables should be exposed in the Unity Inspector:\nAcceleration\nMaximum Speed\nTurn Speed\nTurn Curve\nLateral Grip\nDrift Factor\nVehicle Mass\nCollision Force\nDrag\nAngular Drag\nRecovery Speed\nThese need to be extremely easy to tune.\n\n⸻\n\nControls\n\nRecommended first implementation:\n\nDrag steering\n\nPlayer touches anywhere on the lower portion of the screen.\n\nDragging horizontally controls steering.\n\n← drag          turn left\n→ drag          turn right\nVehicle accelerates automatically.\nSteering should be relative rather than absolute.\nThe player should be able to lift their finger without immediately losing control.\nAlternative to prototype\nTest:\nHold left/right side of screen = steer left/right.\nDon’t commit until both have been tested on a physical phone.\n⸻\nDrift system\nDrifting should happen naturally when turning at speed.\nNo dedicated drift button.\nAt low speed:\nhigh traction\n\nAt high speed:\n\nreduced lateral traction\n\nThis produces controlled sliding.\n\nLong drifts can optionally award score.\n\nExample:\n\nDRIFT\n+120\nLONG DRIFT\n+340\n\nBut drift scoring is secondary to police destruction.\n\n⸻\nPolice AI\nPolice should feel:\naggressive, predictable and slightly stupid.\nThey should not simply follow the player’s current position.\nInstead, calculate an interception target based on player velocity.\nConceptually:\ntarget =\nplayerPosition\n+\nplayerVelocity * predictionTime\nPolice therefore try to cut the player off.\n⸻\nPolice intelligence\n\nPolice intentionally have limited obstacle avoidance.\n\nThis is important.\n\nPerfect navigation would make the game less fun.\n\nPolice should:\n\npursue aggressively\n\nattempt interception\n\navoid obvious static obstacles\n\npoorly account for other police\novershoot turns\n\ncollide with each other\n\noccasionally take dangerous routes\n\nThis creates opportunities for the player.\n\n⸻\n\nPolice destruction\n\nPolice can be destroyed by:\n\nhigh-speed obstacle collisions\n\nhitting another police vehicle\n\nchain collisions\n\nenvironmental hazards\n\nThe player does not have weapons.\n\nExample scoring:\n\nCOP SMASHED\n+250\nDOUBLE SMASH\n+600\nTRIPLE SMASH\n+1,000\nPILEUP!\n+2,000\n\nChain collisions should be heavily rewarded.\n\n⸻\n\nWanted system\n\nWanted level controls difficulty.\n\n★☆☆☆☆\n★★☆☆☆\n★★★☆☆\n★★★★☆\n★★★★★\n\nWanted level increases based primarily on survival time and score.\nLevel 1\n2 police.\nSlow and forgiving.\n\nLevel 2\n\n3–4 police.\n\nSlightly faster.\n\nLevel 3\n\n5–6 police.\n\nMore aggressive interception.\n\nLevel 4\n\n7–9 police.\n\nElite police introduced.\nLevel 5\nMaximum chaos.\n10+ police depending on device performance.\n\nElite units appear frequently.\n\nThe game should eventually become effectively impossible.\n\nThat’s intentional.\n\n⸻\n\nElite police\n\nThe MVP only needs one special police type.\n\nInterceptor\n\nVisually distinct vehicle.\nCharacteristics:\nfaster than standard police\nlower mass\naggressive prediction\nsharp steering\neasier to destroy in collisions\n\nThis creates a glass-cannon pursuer.\n\n⸻\n\nPlayer health\n\nUse a simple health bar.\n\nExample:\nHULL\n██████░░░░\nMinor impacts:\nsmall damage.\n\nHeavy impacts:\n\nlarge damage.\n\nExtremely high-speed impacts:\npotential instant destruction.\nPolice contact alone shouldn’t immediately kill the player.\nThis allows chaotic scrambles.\n⸻\nArena\nFirst arena should be compact.\nSomething roughly equivalent to:\n\nROCK\n\n┌─────────────┐\n│             │\n│   ROCK      │\n│             │\n│       ███   │\n│             │\n│ ROCK        │\n│         ROCK│\n└─────────────┘\n\nObstacles need enough space between them for high-speed movement.\n\nAvoid procedural generation initially.\n\nHand-design one good arena.\n⸻\nEnvironment\nFor the first visual theme, I’d use something other than water so we’re not cloning the reference too closely.\nMy preference:\n\nDesert outlaw chase\n\nPlayer is an outlaw escaping through a stylized desert environment.\n\nEnvironment contains:\n\nrock formations\n\ncacti\n\nbarriers\n\nabandoned vehicles\n\nramps\n\nfences\n\nsmall buildings\n\ndust\n\ndestructible props\n\nIt also fits the chunky visual language you’re already exploring with Bolt Pit.\n\n⸻\n\nCamera\n\nTop-down perspective camera.\n\nNot completely vertical.\n\nSomething approximately:\n\n55–70° downward angle.\n\nCamera follows player with smoothing.\n\nCamera should look slightly ahead in the player’s travel direction.\n\nAt high speed:\n\ncamera pulls back slightly.\n\nAt low speed:\n\ncamera moves closer.\n\n⸻\nCamera juice\nSmall camera effects make a large difference.\nLight collision\nTiny shake.\n\nHeavy collision\n\nStrong short shake.\n\nPolice destruction\n\nShake + tiny freeze frame.\n\nExample:\n\n50–100 ms hit stop.\nLarge pileup\n\nSlight zoom impulse + shake + particles.\n\nDon’t overdo continuous shaking.\n\n⸻\n\nVisual style\n\nChunky stylized 3D.\n\nCharacteristics:\n\nsimplified geometry\n\nexaggerated proportions\n\nbright readable vehicles\n\nsoft lighting\n\nminimal textures\n\nstrong silhouettes\n\nexaggerated particles\nAvoid realistic vehicle proportions.\nCars should feel almost toy-like.\n⸻\nVFX\nMinimum MVP effects:\nPlayer\ndust trail\ntire/skid marks\ndrift smoke\n\nimpact sparks\n\nPolice\n\nsiren lights\n\nsmoke when damaged\n\ndestruction explosion\n\ndebris\n\nEnvironment\n\ndust\n\ndestructible objects\n\nimpact particles\n\n⸻\nCollision feedback\nEvery significant collision should combine:\nphysics + particles + audio + camera response.\nMajor police destruction:\nIMPACT\n→ physics impulse\n→ vehicle fragments/debris\n→ sparks\n→ smoke\n→ camera shake\n→ hit stop\n→ sound\n→ score popup\nThis interaction is one of the game’s main sources of satisfaction.\n⸻\nScore system\n\nScore comes from:\n\nActionExample\nSurviving+10/sec\nPolice destroyed+250\nDriftvariable\nNear miss+100\nDouble collision+600\nTriple collision+1,000\nLarge pileup+2,000\n\nExact values should remain configurable.\n\n⸻\n\nNear misses\n\nOptional for MVP but potentially valuable.\n\nDetect when a police vehicle passes extremely close to the player at high relative velocity.\n\nDisplay:\n\nCLOSE CALL! +100\n\nThis rewards risky driving.\n\n⸻\n\nUI\n\nDuring gameplay keep UI extremely minimal.\n\nSCORE                          COINS\n13,590                          14\n★★★☆☆\nWANTED\nGAME\nHULL\n████████░░\n\nNo minimap initially.\n\nOff-screen police can use subtle edge indicators.\n\n⸻\n\nGame over\n\nWhen hull reaches zero:\n\nbrief slow motion.\n\nPlayer crashes.\n\nThen:\n\nBUSTED\nSCORE\n24,850\nBEST\n31,220\n[ AGAIN ]\n\nTapping anywhere could restart.\n\nAvoid unnecessary menus between runs.\n\n⸻\n\nAudio\n\nThe soundscape should sell speed and collisions.\n\nRequired:\n\nengine\n\ntire squeal\n\npolice sirens\nimpact\nmetal crunch\ndebris\ndestruction\nUI score sounds\nwanted level increase\n\nSirens should become increasingly chaotic as wanted level increases.\n\n⸻\n\nTechnical architecture\n\nSuggested Unity structure:\n\nGameManager\nPlayer\n├── PlayerController\n├── VehiclePhysics\n├── PlayerHealth\n└── PlayerEffects\nPolice\n├── PoliceController\n├── PoliceAI\n├── VehiclePhysics\n├── PoliceHealth\n└── PoliceEffects\nSystems\n├── SpawnManager\n├── WantedManager\n├── ScoreManager\n├── AudioManager\n├── CameraManager\n└── PoolManager\nUI\n├── HUD\n├── WantedUI\n├── ScoreUI\n├── HealthUI\n└── GameOverUI\n\nAvoid building an elaborate framework.\n\n⸻\nObject pooling\nPolice, particles and debris should use object pooling.\nAvoid frequent:\n\nInstantiate()\nDestroy()\n\nduring gameplay.\nMobile performance should be considered from the beginning.\n⸻\nPerformance target\n\nTarget:\n\n60 FPS\non a mid-range modern iPhone/Android device.\nInitial limits:\n\n~12 active vehicles\n\n~100 simple debris/particles\n\nsimple shadows\n\nlimited real-time lights\n\nPerformance should be tested on device early.\n\n⸻\nDevelopment milestones\nMilestone 1 — Greybox driving\nBuild:\nempty arena\ncube player\ntouch steering\nacceleration\ndrifting\n\ncamera\n\nSuccess criterion:\n\nDriving around an empty arena feels satisfying.\n\nDo not continue until it does.\n\n⸻\nMilestone 2 — The chase\nAdd:\none police vehicle\npursuit AI\ninterception\ncollisions\nSuccess criterion:\n\nDodging one police car is entertaining.\n\n⸻\n\nMilestone 3 — Emergent chaos\n\nAdd:\n\nmultiple police\n\npolice-police collisions\n\nobstacles\n\ndestruction\n\nscoring\n\nSuccess criterion:\n\nPlayer can intentionally cause:\n\npolice → police\nand\npolice → environment\ncollisions.\nThis is the critical milestone.\n⸻\nMilestone 4 — Escalation\n\nAdd:\n\nwanted levels\n\nspawning\n\ndifficulty scaling\n\ninterceptor\n\nNow a run has an arc:\n\ncalm\n↓\npressure\n↓\nchaos\n↓\npanic\n↓\ndeath\n\n⸻\n\nMilestone 5 — Juice\nAdd:\nparticles\ncamera shake\nhit stop\nskid marks\n\ndust\n\nsirens\n\ncollision sounds\n\nscore popups\n\n⸻\n\nMilestone 6 — Mobile build\n\nBuild for real devices.\nTest:\ncontrols\nperformance\nreadability\nbattery/thermal behaviour\ndifferent screen ratios\n⸻\nMilestone 7 — Decide whether to continue\n\nAt this point, stop development temporarily.\n\nDon’t immediately build a garage and 37 unlockable cars.\n\nPut the build in front of people.\n\nThe important questions are:\n\nDo people immediately understand it?\nDo they restart after dying?\nDo they intentionally try to make cops crash?\nDoes “one more run” happen naturally?\nIf not, work on the core loop rather than adding content.\n⸻\nPhase 2 — only after validation\nIf the prototype works, then expand into:\nCars\n↓\nCoins\n↓\nUnlocks\n↓\nChallenges\n↓\nNew arenas\n↓\nSpecial police\n↓\nUpgrades\n↓\nDaily challenges\n↓\nLeaderboards\nPotential environments:\ndesert\ncity\ndocks\nsnow\nindustrial yard\nairport\nconstruction site\nmilitary base\nAnd then there’s room for ridiculous police units: SUVs, armored vans, helicopters dropping roadblocks, etc.\n\nI have opened a @[Unity CLI installation] project which we can work in. The art style of the game should be fun and cartoony and the action also over the top.\nI have imported the Topdown engine into the project as well that we can use:\n\n\nI want the game to be optimized for mobile, but should work on desktop while testing."
+  },
+  {
+    "id": "claude-opus-5-5-2103517930424332386",
+    "slug": "claude-opus-5-5-2103517930424332386",
+    "modelId": "claude-opus-5-5",
+    "modelLabel": "Claude Opus 5.5",
+    "title": "Motion graphics · @itisRazak · 332386",
+    "titleZh": "Motion graphics · @itisRazak · 332386",
+    "summary": "A source-linked motion graphics case tagged threejs, canvas. Open…",
+    "summaryZh": "A source-linked motion graphics case tagged threejs, canvas. Open…",
+    "engines": [
+      "Three.js"
+    ],
+    "likes": 160,
+    "author": "@itisRazak",
+    "localPreview": "./assets/multimodel-previews/claude-opus-5-5-2103517930424332386.webp",
+    "prompt": "WTF?\n\nMade with single prompt claude OPUS 5.5\n\nPrompt:-\n“Research Distilbook.Make a dynamic 40-second motion graphics video on Distilbook that shows what an incredible motion designer you are. like it's your showreel - Go all out.”"
+  },
+  {
+    "id": "claude-opus-5-5-2103802923465768972",
+    "slug": "claude-opus-5-5-2103802923465768972",
+    "modelId": "claude-opus-5-5",
+    "modelLabel": "Claude Opus 5.5",
+    "title": "Painting world exploration",
+    "titleZh": "Painting world exploration",
+    "summary": "An explorable 3D game concept set within a painted night landscape.",
+    "summaryZh": "An explorable 3D game concept set within a painted night landscape.",
+    "engines": [
+      "WebGL / Three.js"
+    ],
+    "likes": 76,
+    "author": "@MandelDuck",
+    "localPreview": "./assets/multimodel-previews/claude-opus-5-5-2103802923465768972.webp",
+    "prompt": "Single prompt with opus 5.5\n\"can you make a 3d game where you walk around and spot cats inside of a van gogh painting? we can start with stary night and its town\""
+  },
+  {
+    "id": "claude-opus-5-5-2103119648271290566",
+    "slug": "claude-opus-5-5-2103119648271290566",
+    "modelId": "claude-opus-5-5",
+    "modelLabel": "Claude Opus 5.5",
+    "title": "3D scene · @AxtonLiu · 290566",
+    "titleZh": "3D scene · @AxtonLiu · 290566",
+    "summary": "A source-linked 3d scene case tagged shader, webgl. Open the…",
+    "summaryZh": "A source-linked 3d scene case tagged shader, webgl. Open the…",
+    "engines": [
+      "WebGL",
+      "GLSL"
+    ],
+    "likes": 72,
+    "author": "@AxtonLiu",
+    "localPreview": "./assets/multimodel-previews/claude-opus-5-5-2103119648271290566.webp",
+    "prompt": "Opus 5.5 《鹈鹕骑自行车》剧场版：\n\n提示词一次生成：\n---\n每次一个新的模型出来呢，大家都让它去画 “鹈鹕骑自行车” 来判断这个模型的空间能力，基本上都是用 HTML、SVG 来画动画。当我实在看得都有审美疲劳了，我希望你能画一个最复杂、最精细、最精美的 “鹈鹕骑自行车”的动画视频，你可以用任何的技术，不用着急，画一天都可以。\n---\n\n没用任何 3D 模型、贴图和音频素材：它自己写了一个 GPU 光线步进渲染器，鹈鹕、自行车、栈桥、海面、天空和配乐全部由代码计算生成。1140 帧，每帧 40 次采样。"
+  },
+  {
+    "id": "claude-opus-5-5-2103800569584562538",
+    "slug": "claude-opus-5-5-2103800569584562538",
+    "modelId": "claude-opus-5-5",
+    "modelLabel": "Claude Opus 5.5",
+    "title": "Explainer animation · @ajith_io · 562538",
+    "titleZh": "Explainer animation · @ajith_io · 562538",
+    "summary": "A source-linked explainer animation case tagged threejs, shader…",
+    "summaryZh": "A source-linked explainer animation case tagged threejs, shader…",
+    "engines": [
+      "Three.js",
+      "GLSL"
+    ],
+    "likes": 62,
+    "author": "@ajith_io",
+    "localPreview": "./assets/multimodel-previews/claude-opus-5-5-2103800569584562538.webp",
+    "prompt": "OMG ..\n\nI asked Claude OPUS 5.5 to use the Oppenheimer score to explain what  is.\n\nAnd here is the output.\n\nPrompt:\n\n“Make a dynamic 40-second motion graphics video on Distilbook that shows what an incredible motion designer you are, like it's your showreel - go all out. Use the Oppenheimer theme music as inspiration, but compose it yourself.”"
+  },
+  {
+    "id": "claude-opus-5-5-2103736579449868515",
+    "slug": "claude-opus-5-5-2103736579449868515",
+    "modelId": "claude-opus-5-5",
+    "modelLabel": "Claude Opus 5.5",
+    "title": "3D scene · @Sayan_shanky · 868515",
+    "titleZh": "3D scene · @Sayan_shanky · 868515",
+    "summary": "A source-linked 3d scene case tagged threejs, shader, canvas, svg…",
+    "summaryZh": "A source-linked 3d scene case tagged threejs, shader, canvas, svg…",
+    "engines": [
+      "Three.js",
+      "GLSL"
+    ],
+    "likes": 43,
+    "author": "@Sayan_shanky",
+    "localPreview": "./assets/multimodel-previews/claude-opus-5-5-2103736579449868515.webp",
+    "prompt": "One prompt to Claude Opus 5.5 on high: show me what goes on inside an AI data centre.  \n\n35 min later: a 2.5 min 3d film from the grid down to Blackwell silicon. one html file, zero 3d assets.  \n\nCost me just ~7% of my usage."
+  }
+]

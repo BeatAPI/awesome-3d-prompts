@@ -33,6 +33,352 @@ This is more than a list of prompt text. Every case pairs a publicly stated prom
 
 > GPT-6 Astra identifies the model used in the cited workflow. BeatAPI provides model API access; Blender, Three.js, WebGL, Godot, MCP servers, and rendering tools remain separate parts of the workflow.
 
+## 🔥 High-Heat Multi-Model 3D Showcases (+48 Self-Hosted Cases)
+
+Alongside the 306 verified GPT-6 Astra cases below, we curated high-engagement 3D demos across **Claude Fable 5.2, GPT-6.2 Astra, Gemini 4 Neon/Carbon, and Claude Opus 5.5**. Every preview is self-hosted in `./assets/multimodel-previews/` with zero third-party links.
+
+### Claude Fable 5.2 — Viral 3D Worlds & Games (12)
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-fable-5-2-2119925633564463609.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2119925633564463609.webp" alt="Saltline — first-person shooter" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2119925633564463609.md"><strong>Saltline — first-person shooter</strong></a><br>
+<sub>@felixrieseberg · ♥ 15.1k · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2119925633564463609.md">View prompt & notes</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-fable-5-2-2120088745139638375.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2120088745139638375.webp" alt="A 3D film explaining Zeno's paradox" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2120088745139638375.md"><strong>A 3D film explaining Zeno's paradox</strong></a><br>
+<sub>@anxuanng · ♥ 9.9k · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2120088745139638375.md">View prompt & notes</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-fable-5-2-2122647483281015155.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2122647483281015155.webp" alt="Uno com Escada: a Fiat Uno with a ladder on a race circuit" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2122647483281015155.md"><strong>Uno com Escada: a Fiat Uno with a ladder on a race circuit</strong></a><br>
+<sub>@ViktorKav · ♥ 9.2k · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2122647483281015155.md">View prompt & notes</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-fable-5-2-2120282133503820150.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2120282133503820150.webp" alt="CROSSTOWN — open-world New York (early preview)" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2120282133503820150.md"><strong>CROSSTOWN — open-world New York (early preview)</strong></a><br>
+<sub>@mattshumer_ · ♥ 7.5k · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2120282133503820150.md">View prompt & notes</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-fable-5-2-2120175941616128277.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2120175941616128277.webp" alt="2D blueprints turned into 3D walkthroughs" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2120175941616128277.md"><strong>2D blueprints turned into 3D walkthroughs</strong></a><br>
+<sub>@everestchris6 · ♥ 7.3k · Blender · Three.js</sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2120175941616128277.md">View prompt & notes</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-fable-5-2-2119902109709537708.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2119902109709537708.webp" alt="Claude App on a Blender laptop" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2119902109709537708.md"><strong>Claude App on a Blender laptop</strong></a><br>
+<sub>@rileybrown · ♥ 7.1k · Blender</sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2119902109709537708.md">View prompt & notes</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-fable-5-2-2122569461547098595.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2122569461547098595.webp" alt="A mobile-game style lobby screen with a Tripo 3D model" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2122569461547098595.md"><strong>A mobile-game style lobby screen with a Tripo 3D model</strong></a><br>
+<sub>@Dstudio_ai · ♥ 5.4k · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2122569461547098595.md">View prompt & notes</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-fable-5-2-2120239217880268919.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2120239217880268919.webp" alt="Robotics Lab" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2120239217880268919.md"><strong>Robotics Lab</strong></a><br>
+<sub>@0xMovez · ♥ 4.7k · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2120239217880268919.md">View prompt & notes</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-fable-5-2-2122013410309153042.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2122013410309153042.webp" alt="omw: a castle valley in oil brush strokes" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2122013410309153042.md"><strong>omw: a castle valley in oil brush strokes</strong></a><br>
+<sub>@__morse · ♥ 4.5k · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2122013410309153042.md">View prompt & notes</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-fable-5-2-2120947265007440052.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2120947265007440052.webp" alt="Atlas + Fable 5.2 + three.js" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2120947265007440052.md"><strong>Atlas + Fable 5.2 + three.js</strong></a><br>
+<sub>@XRarchitect · ♥ 4.4k · Three.js</sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2120947265007440052.md">View prompt & notes</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-fable-5-2-2121176151234330707.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2121176151234330707.webp" alt="Crimson Loong" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2121176151234330707.md"><strong>Crimson Loong</strong></a><br>
+<sub>@chetaslua · ♥ 3.8k · Three.js</sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2121176151234330707.md">View prompt & notes</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-fable-5-2-2125321244686029289.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2125321244686029289.webp" alt="Brushwild: a procedural open-world RPG" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2125321244686029289.md"><strong>Brushwild: a procedural open-world RPG</strong></a><br>
+<sub>@kevin_t_ngo · ♥ 2.7k · GLSL</sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2125321244686029289.md">View prompt & notes</a>
+</td>
+</tr>
+</table>
+
+### GPT-6.2 Astra — High-Precision 3D & WebGL (12)
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gpt-6-2-astra-2122862040326807696.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122862040326807696.webp" alt="Three.js file size comparison across models" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122862040326807696.md"><strong>Three.js file size comparison across models</strong></a><br>
+<sub>@dom_scholz · ♥ 1.4k · Three.js</sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122862040326807696.md">View prompt & notes</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gpt-6-2-astra-2122803967272866254.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122803967272866254.webp" alt="Airplane 3D model comparison across models" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122803967272866254.md"><strong>Airplane 3D model comparison across models</strong></a><br>
+<sub>@EnvolDev · ♥ 985 · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122803967272866254.md">View prompt & notes</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gpt-6-2-astra-2122753859281928626.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122753859281928626.webp" alt="A full scale 3D map of Paris" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122753859281928626.md"><strong>A full scale 3D map of Paris</strong></a><br>
+<sub>@Dimillian · ♥ 882 · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122753859281928626.md">View prompt & notes</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gpt-6-2-astra-2122815524124152216.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122815524124152216.webp" alt="Blender 3D model and animation comparison" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122815524124152216.md"><strong>Blender 3D model and animation comparison</strong></a><br>
+<sub>@AmirMushich · ♥ 809 · Blender</sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122815524124152216.md">View prompt & notes</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gpt-6-2-astra-2122854206709051691.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122854206709051691.webp" alt="Attempting to build a 3D T-Rex model" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122854206709051691.md"><strong>Attempting to build a 3D T-Rex model</strong></a><br>
+<sub>@luckeyfaraday · ♥ 763 · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122854206709051691.md">View prompt & notes</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gpt-6-2-astra-2122837291874070590.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122837291874070590.webp" alt="Cowboy toy animation comparison in Blender" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122837291874070590.md"><strong>Cowboy toy animation comparison in Blender</strong></a><br>
+<sub>@ChrisGPT · ♥ 733 · Blender</sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122837291874070590.md">View prompt & notes</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gpt-6-2-astra-2122790354781192518.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122790354781192518.webp" alt="3D modelling and motion test in Blender" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122790354781192518.md"><strong>3D modelling and motion test in Blender</strong></a><br>
+<sub>@AmirMushich · ♥ 696 · Blender</sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122790354781192518.md">View prompt & notes</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gpt-6-2-astra-2122797438326943962.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122797438326943962.webp" alt="Playable open world game prototype" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122797438326943962.md"><strong>Playable open world game prototype</strong></a><br>
+<sub>@ericmaskfr · ♥ 696 · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122797438326943962.md">View prompt & notes</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gpt-6-2-astra-2122755434758967623.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122755434758967623.webp" alt="Interactive WebGPU 3D graphics demo" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122755434758967623.md"><strong>Interactive WebGPU 3D graphics demo</strong></a><br>
+<sub>@pvncher · ♥ 625 · WebGPU</sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122755434758967623.md">View prompt & notes</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gpt-6-2-astra-2122822310428279136.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122822310428279136.webp" alt="Mech walking through New York in Three.js" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122822310428279136.md"><strong>Mech walking through New York in Three.js</strong></a><br>
+<sub>@simonw · ♥ 353 · Three.js</sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122822310428279136.md">View prompt & notes</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gpt-6-2-astra-2123045457958191393.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2123045457958191393.webp" alt="Enhanced video game shader" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2123045457958191393.md"><strong>Enhanced video game shader</strong></a><br>
+<sub>@p_rabtsevich · ♥ 230 · GLSL</sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2123045457958191393.md">View prompt & notes</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gpt-6-2-astra-2117222592536789149.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2117222592536789149.webp" alt="Four-model comparison creating a 3D open-world RPG" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2117222592536789149.md"><strong>Four-model comparison creating a 3D open-world RPG</strong></a><br>
+<sub>@noclipepe · ♥ 222 · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2117222592536789149.md">View prompt & notes</a>
+</td>
+</tr>
+</table>
+
+### Gemini 4 Neon / Carbon — Spatial 3D & Voxel Worlds (12)
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gemini-4-2124565795003105494.md"><img src="./assets/multimodel-previews/gemini-4-2124565795003105494.webp" alt="Ocarina of Time papercraft animation in Three.js" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2124565795003105494.md"><strong>Ocarina of Time papercraft animation in Three.js</strong></a><br>
+<sub>@xikhar · ♥ 3.3k · Three.js</sub><br>
+<a href="./details/multimodel/gemini-4-2124565795003105494.md">View prompt & notes</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gemini-4-2123170821250400282.md"><img src="./assets/multimodel-previews/gemini-4-2123170821250400282.webp" alt="Robotic dog biomechanics simulation in Three.js WebGPU" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2123170821250400282.md"><strong>Robotic dog biomechanics simulation in Three.js WebGPU</strong></a><br>
+<sub>@thebuggeddev · ♥ 2.7k · Three.js · WebGPU</sub><br>
+<a href="./details/multimodel/gemini-4-2123170821250400282.md">View prompt & notes</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gemini-4-2123467103110078747.md"><img src="./assets/multimodel-previews/gemini-4-2123467103110078747.webp" alt="Interactive Three.js rainy scene from a static image" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2123467103110078747.md"><strong>Interactive Three.js rainy scene from a static image</strong></a><br>
+<sub>@ai_for_success · ♥ 2.5k · Three.js</sub><br>
+<a href="./details/multimodel/gemini-4-2123467103110078747.md">View prompt & notes</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gemini-4-2125157673448677586.md"><img src="./assets/multimodel-previews/gemini-4-2125157673448677586.webp" alt="A futuristic six-wheel armored monster truck with physics" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2125157673448677586.md"><strong>A futuristic six-wheel armored monster truck with physics</strong></a><br>
+<sub>@thebuggeddev · ♥ 2.1k · GLSL</sub><br>
+<a href="./details/multimodel/gemini-4-2125157673448677586.md">View prompt & notes</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gemini-4-2123843882937155607.md"><img src="./assets/multimodel-previews/gemini-4-2123843882937155607.webp" alt="A 3D V12 engine built in Three.js" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2123843882937155607.md"><strong>A 3D V12 engine built in Three.js</strong></a><br>
+<sub>@thtbee_ · ♥ 1.2k · Three.js</sub><br>
+<a href="./details/multimodel/gemini-4-2123843882937155607.md">View prompt & notes</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gemini-4-2124508873897726028.md"><img src="./assets/multimodel-previews/gemini-4-2124508873897726028.webp" alt="Interactive 3D model of the human eye" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2124508873897726028.md"><strong>Interactive 3D model of the human eye</strong></a><br>
+<sub>@thebuggeddev · ♥ 1.2k · GLSL</sub><br>
+<a href="./details/multimodel/gemini-4-2124508873897726028.md">View prompt & notes</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gemini-4-2124192968345338206.md"><img src="./assets/multimodel-previews/gemini-4-2124192968345338206.webp" alt="Interactive 3D neural character demo with MotionBricks" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2124192968345338206.md"><strong>Interactive 3D neural character demo with MotionBricks</strong></a><br>
+<sub>@ai_for_success · ♥ 1.1k · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/gemini-4-2124192968345338206.md">View prompt & notes</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gemini-4-2112827860713156853.md"><img src="./assets/multimodel-previews/gemini-4-2112827860713156853.webp" alt="3D video of carbon stability with Gemini mascot" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2112827860713156853.md"><strong>3D video of carbon stability with Gemini mascot</strong></a><br>
+<sub>@chetaslua · ♥ 761 · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/gemini-4-2112827860713156853.md">View prompt & notes</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gemini-4-2125001629850345678.md"><img src="./assets/multimodel-previews/gemini-4-2125001629850345678.webp" alt="A shader rendered game in HTML" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2125001629850345678.md"><strong>A shader rendered game in HTML</strong></a><br>
+<sub>@kevin_t_ngo · ♥ 603 · GLSL</sub><br>
+<a href="./details/multimodel/gemini-4-2125001629850345678.md">View prompt & notes</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gemini-4-2123259795172212871.md"><img src="./assets/multimodel-previews/gemini-4-2123259795172212871.webp" alt="Artistic butterflies rendered in Three.js" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2123259795172212871.md"><strong>Artistic butterflies rendered in Three.js</strong></a><br>
+<sub>@thtbee_ · ♥ 588 · Three.js</sub><br>
+<a href="./details/multimodel/gemini-4-2123259795172212871.md">View prompt & notes</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gemini-4-2123212198663323848.md"><img src="./assets/multimodel-previews/gemini-4-2123212198663323848.webp" alt="Interactive 3D historical sailing ship" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2123212198663323848.md"><strong>Interactive 3D historical sailing ship</strong></a><br>
+<sub>@abhinavflac · ♥ 575 · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/gemini-4-2123212198663323848.md">View prompt & notes</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/gemini-4-2124572099750891577.md"><img src="./assets/multimodel-previews/gemini-4-2124572099750891577.webp" alt="A 3D motion teaser using Gemini 4 Neon" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2124572099750891577.md"><strong>A 3D motion teaser using Gemini 4 Neon</strong></a><br>
+<sub>@ai_for_success · ♥ 459 · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/gemini-4-2124572099750891577.md">View prompt & notes</a>
+</td>
+</tr>
+</table>
+
+### Claude Opus 5.5 — Three.js & Interactive 3D (12)
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-opus-5-5-2103835273813496100.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103835273813496100.webp" alt="3D scene · @twoclipping · 496100" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103835273813496100.md"><strong>3D scene · @twoclipping · 496100</strong></a><br>
+<sub>@twoclipping · ♥ 2.2k · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103835273813496100.md">View prompt & notes</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-opus-5-5-2102466523164274839.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2102466523164274839.webp" alt="Historic city reconstruction" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2102466523164274839.md"><strong>Historic city reconstruction</strong></a><br>
+<sub>@alexalbert__ · ♥ 1.2k · Blender</sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2102466523164274839.md">View prompt & notes</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-opus-5-5-2103576084499358051.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103576084499358051.webp" alt="Motion graphics · @leonabboud · 358051" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103576084499358051.md"><strong>Motion graphics · @leonabboud · 358051</strong></a><br>
+<sub>@leonabboud · ♥ 937 · Three.js</sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103576084499358051.md">View prompt & notes</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-opus-5-5-2102919394775220530.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2102919394775220530.webp" alt="1990s demoscene" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2102919394775220530.md"><strong>1990s demoscene</strong></a><br>
+<sub>@gandamu_ml · ♥ 770 · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2102919394775220530.md">View prompt & notes</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-opus-5-5-2103485566570369333.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103485566570369333.webp" alt="3D scene · @__morse · 369333" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103485566570369333.md"><strong>3D scene · @__morse · 369333</strong></a><br>
+<sub>@__morse · ♥ 287 · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103485566570369333.md">View prompt & notes</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-opus-5-5-2103757371357229129.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103757371357229129.webp" alt="Motion graphics · @mattiapomelli · 229129" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103757371357229129.md"><strong>Motion graphics · @mattiapomelli · 229129</strong></a><br>
+<sub>@mattiapomelli · ♥ 248 · Three.js · GLSL</sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103757371357229129.md">View prompt & notes</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-opus-5-5-2103789415323562325.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103789415323562325.webp" alt="Interactive scene · @froessell · 562325" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103789415323562325.md"><strong>Interactive scene · @froessell · 562325</strong></a><br>
+<sub>@froessell · ♥ 226 · Three.js · Game Engine</sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103789415323562325.md">View prompt & notes</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-opus-5-5-2103517930424332386.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103517930424332386.webp" alt="Motion graphics · @itisRazak · 332386" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103517930424332386.md"><strong>Motion graphics · @itisRazak · 332386</strong></a><br>
+<sub>@itisRazak · ♥ 160 · Three.js</sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103517930424332386.md">View prompt & notes</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-opus-5-5-2103802923465768972.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103802923465768972.webp" alt="Painting world exploration" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103802923465768972.md"><strong>Painting world exploration</strong></a><br>
+<sub>@MandelDuck · ♥ 76 · WebGL / Three.js</sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103802923465768972.md">View prompt & notes</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-opus-5-5-2103119648271290566.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103119648271290566.webp" alt="3D scene · @AxtonLiu · 290566" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103119648271290566.md"><strong>3D scene · @AxtonLiu · 290566</strong></a><br>
+<sub>@AxtonLiu · ♥ 72 · WebGL · GLSL</sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103119648271290566.md">View prompt & notes</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-opus-5-5-2103800569584562538.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103800569584562538.webp" alt="Explainer animation · @ajith_io · 562538" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103800569584562538.md"><strong>Explainer animation · @ajith_io · 562538</strong></a><br>
+<sub>@ajith_io · ♥ 62 · Three.js · GLSL</sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103800569584562538.md">View prompt & notes</a>
+</td>
+<td width="33%" valign="top">
+<a href="./details/multimodel/claude-opus-5-5-2103736579449868515.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103736579449868515.webp" alt="3D scene · @Sayan_shanky · 868515" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103736579449868515.md"><strong>3D scene · @Sayan_shanky · 868515</strong></a><br>
+<sub>@Sayan_shanky · ♥ 43 · Three.js · GLSL</sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103736579449868515.md">View prompt & notes</a>
+</td>
+</tr>
+</table>
+
+**[Browse all 48 multi-model 3D showcases](catalog/multimodel-3d.md)**
+
 <a id="prompt-gallery"></a>
 
 ## Featured 36
