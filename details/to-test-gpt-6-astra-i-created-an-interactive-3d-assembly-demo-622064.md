@@ -13,8 +13,8 @@ To test GPT-6 Astra, I created an interactive 3D assembly demo of the Tesla Mode
 - **Category:** Product Visualization
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Benlee星球观察室
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Benlee星球观察室 · [Original Post on X](https://x.com/Bennydury/status/2096797928698622064)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

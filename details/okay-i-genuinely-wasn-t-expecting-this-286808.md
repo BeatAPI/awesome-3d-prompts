@@ -13,8 +13,8 @@ Okay, I genuinely wasn't expecting this 😨
 - **Category:** Web 3D
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** The Bugged Dev
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** The Bugged Dev · [Original Post on X](https://x.com/thebuggeddev/status/2096467585785286808)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

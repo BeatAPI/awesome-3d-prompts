@@ -13,8 +13,8 @@ GPT-6 Astra is truly insane
 - **Category:** Game Engines
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Jay @ LegalOS
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Jay @ LegalOS · [Original Post on X](https://x.com/jaykhan/status/2096775247328608401)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

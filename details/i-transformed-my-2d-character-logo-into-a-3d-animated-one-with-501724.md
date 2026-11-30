@@ -13,8 +13,8 @@ I transformed my 2D character logo into a 3D animated one with GPT-6 Astra in 10
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Anthony Riera
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Anthony Riera · [Original Post on X](https://x.com/anthonyriera/status/2096559197999501724)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

@@ -13,8 +13,8 @@ so I asked GPT-6 Astra how What would Ezekiel’s temple vision look like in 3D?
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** KrixAi
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** KrixAi · [Original Post on X](https://x.com/KrixOnok/status/2096547658164834788)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

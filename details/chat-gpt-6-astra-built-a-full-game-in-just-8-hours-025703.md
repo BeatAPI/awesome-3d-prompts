@@ -13,8 +13,8 @@ Chat GPT-6 Astra built a full game in just 8 hours!
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** monki
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** monki · [Original Post on X](https://x.com/monkincome/status/2097018257421025703)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

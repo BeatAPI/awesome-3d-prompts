@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Interactive 3D Solar Orrery — BeatAPI Interactive 3D Gallery</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#050814;color:#eef2ff;font-family:Inter,system-ui,-apple-system,sans-serif;overflow:hidden;height:100vh;display:flex;flex-direction:column}
+  .top{height:48px;background:rgba(9,13,26,.95);border-bottom:1px solid rgba(148,163,184,.18);display:flex;align-items:center;justify-content:space-between;padding:0 14px;gap:10px;z-index:10;flex-shrink:0}
+  .brand{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700}
+  .brand a{color:#c7d2fe;text-decoration:none}
+  .pill{font-size:11px;padding:3px 8px;border-radius:999px;background:rgba(99,102,241,.22);border:1px solid rgba(129,140,248,.4);color:#c7d2fe}
+  .acts{display:flex;gap:8px;align-items:center}
+  .btn{font-size:12px;font-weight:600;padding:6px 11px;border-radius:8px;text-decoration:none;border:1px solid rgba(148,163,184,.28);color:#e2e8f0;background:rgba(30,41,59,.75);cursor:pointer;white-space:nowrap}
+  .btn-p{background:linear-gradient(135deg,#6366f1,#06b6d4);border:none;color:#fff}
+  .wrap{position:relative;flex:1;overflow:hidden}
+  canvas{width:100%;height:100%;display:block;cursor:grab}
+  canvas:active{cursor:grabbing}
+  .ctrl{position:absolute;top:14px;left:14px;display:flex;gap:8px;flex-wrap:wrap;z-index:5}
+  .hint{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);background:rgba(15,23,42,.82);border:1px solid rgba(148,163,184,.22);padding:6px 14px;border-radius:999px;font-size:12px;color:#cbd5e1;white-space:nowrap;pointer-events:none}
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="brand">
+    <a href="https://beatapi.github.io/awesome-3d-prompts/">← BeatAPI 3D Lab</a>
+    <span>|</span>
+    <span>Interactive 3D Solar Orrery</span>
+    <span class="pill">GPT-6.2 Astra</span>
+  </div>
+  <div class="acts">
+    <a class="btn" href="https://beatapi.github.io/awesome-3d-prompts/?prompt=demo-solar-orrery-3d">✨ Free Prompt</a>
+    <a class="btn btn-p" href="https://beatapi.io/gpt-6-2-astra-api?utm_source=github&utm_medium=3d_demo&utm_campaign=awesome-3d-prompts" target="_blank" rel="noopener">Run with BeatAPI →</a>
+  </div>
+</div>
+<div class="wrap">
+  <div class="ctrl"><button class="btn" id="btnFast">Speed: 1x</button></div>
+  <canvas id="c"></canvas>
+  <div class="hint">Drag to tilt orbital plane · Scroll to zoom · Click Speed top-left</div>
+</div>
+<script>
+const c = document.getElementById('c'), ctx = c.getContext('2d');
+function fit(){ c.width = c.clientWidth * devicePixelRatio; c.height = c.clientHeight * devicePixelRatio; ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0); }
+addEventListener('resize', fit); fit();
+let yaw = 0.55, pitch = 0.42, zoom = 1.0, drag = false, lx = 0, ly = 0, autoSpin = true;
+c.addEventListener('mousedown', e => { drag = true; lx = e.clientX; ly = e.clientY; autoSpin = false; });
+addEventListener('mouseup', () => drag = false);
+addEventListener('mousemove', e => {
+  if (!drag) return;
+  yaw += (e.clientX - lx) * 0.008;
+  pitch = Math.max(-1.25, Math.min(1.25, pitch + (e.clientY - ly) * 0.008));
+  lx = e.clientX; ly = e.clientY;
+});
+c.addEventListener('wheel', e => { e.preventDefault(); zoom = Math.max(0.45, Math.min(2.4, zoom * (e.deltaY > 0 ? 0.92 : 1.08))); }, {passive:false});
+function project(x, y, z) {
+  const cy = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch);
+  const rx = x * cy - z * sy, rz = x * sy + z * cy;
+  const ry = y * cp - rz * sp, rz2 = y * sp + rz * cp + 6.5 / zoom;
+  const f = Math.min(c.clientWidth, c.clientHeight) * 0.9;
+  if (rz2 <= 0.2) return null;
+  return { x: c.clientWidth/2 + rx * f / rz2, y: c.clientHeight/2 - ry * f / rz2, z: rz2, s: f / rz2 };
+}
+
+let spd = 1;
+document.getElementById('btnFast').onclick = () => { spd = spd === 1 ? 3 : spd === 3 ? 0.3 : 1; document.getElementById('btnFast').textContent = 'Speed: ' + spd + 'x'; };
+const planets = [
+  { name:'Mercury', r:0.9, size:0.08, speed:2.1, col:'#94a3b8' },
+  { name:'Venus', r:1.3, size:0.12, speed:1.5, col:'#fbbf24' },
+  { name:'Earth', r:1.75, size:0.13, speed:1.1, col:'#38bdf8', moon:true },
+  { name:'Mars', r:2.2, size:0.10, speed:0.85, col:'#f87171' },
+  { name:'Jupiter', r:2.9, size:0.24, speed:0.55, col:'#fb923c' },
+  { name:'Saturn', r:3.65, size:0.20, speed:0.4, col:'#fcd34d', ring:true },
+];
+const stars = Array.from({length:180}, ()=>({x:(Math.random()-.5)*14, y:(Math.random()-.5)*10, z:(Math.random()-.5)*14}));
+let t = 0;
+function loop() {
+  t += 0.015 * spd;
+  if (autoSpin) yaw += 0.0025;
+  ctx.fillStyle = '#030510'; ctx.fillRect(0, 0, c.clientWidth, c.clientHeight);
+  stars.forEach(s => { const p = project(s.x,s.y,s.z); if(p){ ctx.fillStyle='rgba(255,255,255,.55)'; ctx.fillRect(p.x,p.y,1.5,1.5); } });
+  // orbits
+  planets.forEach(pl => {
+    ctx.strokeStyle = 'rgba(148,163,184,0.18)'; ctx.lineWidth = 1; ctx.beginPath();
+    for (let i=0;i<=64;i++) {
+      const a = i/64 * Math.PI*2;
+      const p = project(Math.cos(a)*pl.r, 0, Math.sin(a)*pl.r);
+      if (p) { i?ctx.lineTo(p.x,p.y):ctx.moveTo(p.x,p.y); }
+    }
+    ctx.stroke();
+  });
+  const objs = [{ kind:'sun', x:0, y:0, z:0, size:0.38, col:'#fde047', name:'Sun' }];
+  planets.forEach((pl, idx) => {
+    const a = t * pl.speed + idx * 1.4;
+    const x = Math.cos(a)*pl.r, z = Math.sin(a)*pl.r;
+    objs.push({ kind:'planet', x, y:0, z, ...pl });
+    if (pl.moon) objs.push({ kind:'moon', x: x+Math.cos(t*5)*0.28, y:0.06, z: z+Math.sin(t*5)*0.28, size:0.045, col:'#e2e8f0', name:'' });
+  });
+  objs.map(o => ({ o, p: project(o.x, o.y, o.z) })).filter(x => x.p).sort((a,b) => b.p.z - a.p.z).forEach(({o, p}) => {
+    const rad = Math.max(2, o.size * p.s * 0.7);
+    if (o.ring) {
+      ctx.strokeStyle = 'rgba(252,211,77,0.65)'; ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.ellipse(p.x, p.y, rad*1.9, rad*0.65, 0.2, 0, Math.PI*2); ctx.stroke();
+    }
+    if (o.kind === 'sun') {
+      const g = ctx.createRadialGradient(p.x,p.y,rad*0.2,p.x,p.y,rad*2.2);
+      g.addColorStop(0,'#fef08a'); g.addColorStop(0.5,'rgba(251,146,60,.6)'); g.addColorStop(1,'rgba(251,146,60,0)');
+      ctx.fillStyle = g; ctx.beginPath(); ctx.arc(p.x,p.y,rad*2.2,0,Math.PI*2); ctx.fill();
+    }
+    ctx.fillStyle = o.col; ctx.beginPath(); ctx.arc(p.x, p.y, rad, 0, Math.PI*2); ctx.fill();
+    if (o.name) { ctx.fillStyle='rgba(226,232,240,.75)'; ctx.font='11px system-ui'; ctx.fillText(o.name, p.x+rad+5, p.y+4); }
+  });
+  requestAnimationFrame(loop);
+}
+loop();
+
+</script>
+</body>
+</html>

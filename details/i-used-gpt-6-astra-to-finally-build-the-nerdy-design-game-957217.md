@@ -13,8 +13,8 @@ i used GPT-6 Astra to finally build the nerdy design game I always wanted to pla
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** charlota
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** charlota · [Original Post on X](https://x.com/0xCharlota/status/2096641816820957217)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

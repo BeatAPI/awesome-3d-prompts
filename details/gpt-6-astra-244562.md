@@ -13,8 +13,8 @@ GPT-6 Astraでファミコンゲーム作ってみました
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** STUDIO KENT（ゲーム音楽ギタリスト）
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** STUDIO KENT（ゲーム音楽ギタリスト） · [Original Post on X](https://x.com/studiokent1/status/2096609074641244562)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

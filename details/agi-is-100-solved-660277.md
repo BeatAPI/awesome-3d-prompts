@@ -13,8 +13,8 @@ AGI is 100% solved.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Higgsfield AI 🧩
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Higgsfield AI 🧩 · [Original Post on X](https://x.com/higgsfield_ai/status/2096342420543660277)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

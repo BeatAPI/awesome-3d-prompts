@@ -13,8 +13,8 @@ Continuing my GPT-6 Astra testing: I asked it to recreate a scene from Max Payne
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** taesiri
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** taesiri · [Original Post on X](https://x.com/taesiri/status/2096710839478968676)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

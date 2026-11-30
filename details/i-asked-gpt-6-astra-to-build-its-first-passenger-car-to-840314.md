@@ -13,8 +13,8 @@ I asked GPT-6 Astra to build its first passenger car to sit on the tracks using 
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Franco
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Franco · [Original Post on X](https://x.com/sir_franco_/status/2096875030776840314)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

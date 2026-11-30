@@ -13,8 +13,8 @@
 - **Category:** Web 3D
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** valohabercisi
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** valohabercisi · [Original Post on X](https://x.com/valohabercisi/status/2096550643599069548)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

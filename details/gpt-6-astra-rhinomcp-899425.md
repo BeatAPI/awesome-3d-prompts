@@ -13,8 +13,8 @@ GPT-6 Astra に RhinoMCP を直接触らせて、「カレッジリング作っ�
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** ラクシュ/Tech_AI&3D
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** ラクシュ/Tech_AI&3D · [Original Post on X](https://x.com/Rakhsh_Tech/status/2096555433091899425)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

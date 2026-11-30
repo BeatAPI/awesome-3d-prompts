@@ -13,8 +13,8 @@ I asked GPT-6 Astra to recreate Never Gonna Give You Up in 3D on a webpage for f
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** RedCoal
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** RedCoal · [Original Post on X](https://x.com/_RedCoal_/status/2096308764940943800)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

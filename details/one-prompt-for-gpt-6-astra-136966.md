@@ -13,8 +13,8 @@ One prompt for GPT-6 Astra.
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Entadion 🌼
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Entadion 🌼 · [Original Post on X](https://x.com/entadion/status/2096320010323136966)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

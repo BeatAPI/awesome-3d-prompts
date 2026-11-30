@@ -13,8 +13,8 @@ I asked Codex (GPT-6 Astra) to make a 3D version of my 2D kart racer, with a cam
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Yusuke Ariyoshi
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Yusuke Ariyoshi · [Original Post on X](https://x.com/yusucase/status/2097144156506525952)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

@@ -13,8 +13,8 @@ Asked GPT-6 Astra to render a 3D animation showing how I work with coding agents
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** MoStark
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** MoStark · [Original Post on X](https://x.com/MoStark_ai/status/2097066436199936430)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

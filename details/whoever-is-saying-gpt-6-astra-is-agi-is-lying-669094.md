@@ -13,8 +13,8 @@ Whoever is saying GPT-6 Astra is AGI is lying 😭
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Tornado guy
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Tornado guy · [Original Post on X](https://x.com/fanofaliens/status/2096859327059669094)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

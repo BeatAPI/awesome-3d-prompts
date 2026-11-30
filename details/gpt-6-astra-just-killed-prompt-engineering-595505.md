@@ -13,8 +13,8 @@ GPT-6 Astra just killed prompt engineering.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** The Specialty News
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** The Specialty News · [Original Post on X](https://x.com/theSpecialtyNew/status/2096603485118595505)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

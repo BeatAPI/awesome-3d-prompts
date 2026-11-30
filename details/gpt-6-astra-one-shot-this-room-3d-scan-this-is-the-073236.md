@@ -13,8 +13,8 @@ GPT 6 Astra one shot this room 3D scan. This is the new app I started working fo
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Karma
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Karma · [Original Post on X](https://x.com/CodeWithKarma/status/2096795134579073236)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

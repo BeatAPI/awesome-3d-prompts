@@ -13,8 +13,8 @@ I asked GPT-6 Astra to build Goku in Blender and bring him into Godot. ⚡
 - **Category:** Game Engines
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** OddJolt
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** OddJolt · [Original Post on X](https://x.com/oddjolt/status/2096499208845197445)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

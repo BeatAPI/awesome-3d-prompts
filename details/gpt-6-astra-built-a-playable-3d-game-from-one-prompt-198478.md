@@ -13,8 +13,8 @@ GPT-6 Astra built a playable 3D game from one prompt.
 - **Category:** Web 3D
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** NaveedUllah
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** NaveedUllah · [Original Post on X](https://x.com/naveedullah600/status/2095809708712198478)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

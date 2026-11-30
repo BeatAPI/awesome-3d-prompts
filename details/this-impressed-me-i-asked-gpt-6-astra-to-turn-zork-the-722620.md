@@ -13,8 +13,8 @@ This impressed me: I asked GPT-6 Astra to turn Zork (the classic 1977 text adven
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Ethan Mollick
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Ethan Mollick · [Original Post on X](https://x.com/emollick/status/2096047660662722620)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

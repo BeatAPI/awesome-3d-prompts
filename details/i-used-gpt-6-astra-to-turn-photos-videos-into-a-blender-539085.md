@@ -13,8 +13,8 @@ I used GPT-6 Astra to turn photos + videos into a Blender layout for the tire sh
 - **Category:** Game Engines
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** dario
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** dario · [Original Post on X](https://x.com/DarioVillescass/status/2097175638012539085)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

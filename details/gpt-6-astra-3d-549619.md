@@ -13,8 +13,8 @@ GPT-6 Astra にこの前買ったお家の図面と写真を渡して「3D モ�
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** ウダガワ | 連続会社売却
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** ウダガワ | 連続会社売却 · [Original Post on X](https://x.com/vp_udagawa/status/2096431416653549619)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

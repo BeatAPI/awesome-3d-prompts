@@ -13,8 +13,8 @@ GPT-6 Astra 上 ZenMux 了。这次我有个很具体的体验：5 小时，复�
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Hello AI with Jia
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Hello AI with Jia · [Original Post on X](https://x.com/XChatScout/status/2096943289190711429)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

@@ -13,8 +13,8 @@ I used GPT-6 Astra to built an interactive 3D human brain you can explode layer 
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Poonam Soni
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Poonam Soni · [Original Post on X](https://x.com/CodeByPoonam/status/2096982409648730148)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Parametric 3D Beating Heart Particles — BeatAPI Interactive 3D Gallery</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#050814;color:#eef2ff;font-family:Inter,system-ui,-apple-system,sans-serif;overflow:hidden;height:100vh;display:flex;flex-direction:column}
+  .top{height:48px;background:rgba(9,13,26,.95);border-bottom:1px solid rgba(148,163,184,.18);display:flex;align-items:center;justify-content:space-between;padding:0 14px;gap:10px;z-index:10;flex-shrink:0}
+  .brand{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700}
+  .brand a{color:#c7d2fe;text-decoration:none}
+  .pill{font-size:11px;padding:3px 8px;border-radius:999px;background:rgba(99,102,241,.22);border:1px solid rgba(129,140,248,.4);color:#c7d2fe}
+  .acts{display:flex;gap:8px;align-items:center}
+  .btn{font-size:12px;font-weight:600;padding:6px 11px;border-radius:8px;text-decoration:none;border:1px solid rgba(148,163,184,.28);color:#e2e8f0;background:rgba(30,41,59,.75);cursor:pointer;white-space:nowrap}
+  .btn-p{background:linear-gradient(135deg,#6366f1,#06b6d4);border:none;color:#fff}
+  .wrap{position:relative;flex:1;overflow:hidden}
+  canvas{width:100%;height:100%;display:block;cursor:grab}
+  canvas:active{cursor:grabbing}
+  .ctrl{position:absolute;top:14px;left:14px;display:flex;gap:8px;flex-wrap:wrap;z-index:5}
+  .hint{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);background:rgba(15,23,42,.82);border:1px solid rgba(148,163,184,.22);padding:6px 14px;border-radius:999px;font-size:12px;color:#cbd5e1;white-space:nowrap;pointer-events:none}
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="brand">
+    <a href="https://beatapi.github.io/awesome-3d-prompts/">← BeatAPI 3D Lab</a>
+    <span>|</span>
+    <span>Parametric 3D Beating Heart Particles</span>
+    <span class="pill">Claude Opus 5.5</span>
+  </div>
+  <div class="acts">
+    <a class="btn" href="https://beatapi.github.io/awesome-3d-prompts/?prompt=demo-beating-heart-3d">✨ Free Prompt</a>
+    <a class="btn btn-p" href="https://beatapi.io/claude-opus-5-5-api?utm_source=github&utm_medium=3d_demo&utm_campaign=awesome-3d-prompts" target="_blank" rel="noopener">Run with BeatAPI →</a>
+  </div>
+</div>
+<div class="wrap">
+  <div class="ctrl"><button class="btn" id="btnBpm">Pulse: 72 BPM</button></div>
+  <canvas id="c"></canvas>
+  <div class="hint">Drag to orbit 3D heart · Scroll to zoom · Adjust BPM top-left</div>
+</div>
+<script>
+const c = document.getElementById('c'), ctx = c.getContext('2d');
+function fit(){ c.width = c.clientWidth * devicePixelRatio; c.height = c.clientHeight * devicePixelRatio; ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0); }
+addEventListener('resize', fit); fit();
+let yaw = 0.55, pitch = 0.42, zoom = 1.0, drag = false, lx = 0, ly = 0, autoSpin = true;
+c.addEventListener('mousedown', e => { drag = true; lx = e.clientX; ly = e.clientY; autoSpin = false; });
+addEventListener('mouseup', () => drag = false);
+addEventListener('mousemove', e => {
+  if (!drag) return;
+  yaw += (e.clientX - lx) * 0.008;
+  pitch = Math.max(-1.25, Math.min(1.25, pitch + (e.clientY - ly) * 0.008));
+  lx = e.clientX; ly = e.clientY;
+});
+c.addEventListener('wheel', e => { e.preventDefault(); zoom = Math.max(0.45, Math.min(2.4, zoom * (e.deltaY > 0 ? 0.92 : 1.08))); }, {passive:false});
+function project(x, y, z) {
+  const cy = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch);
+  const rx = x * cy - z * sy, rz = x * sy + z * cy;
+  const ry = y * cp - rz * sp, rz2 = y * sp + rz * cp + 6.5 / zoom;
+  const f = Math.min(c.clientWidth, c.clientHeight) * 0.9;
+  if (rz2 <= 0.2) return null;
+  return { x: c.clientWidth/2 + rx * f / rz2, y: c.clientHeight/2 - ry * f / rz2, z: rz2, s: f / rz2 };
+}
+
+let bpm = 72;
+document.getElementById('btnBpm').onclick = () => { bpm = bpm === 72 ? 128 : bpm === 128 ? 48 : 72; document.getElementById('btnBpm').textContent = 'Pulse: ' + bpm + ' BPM'; };
+const pts = [];
+for (let i=0;i<1100;i++) {
+  const u = Math.random()*Math.PI*2;
+  const v = (Math.random()-0.5)*2;
+  const scale = 0.095 * Math.sqrt(Math.max(0.05, 1 - v*v*0.7));
+  const x = 16 * Math.pow(Math.sin(u), 3) * scale;
+  const y = (13*Math.cos(u) - 5*Math.cos(2*u) - 2*Math.cos(3*u) - Math.cos(4*u)) * scale;
+  const z = v * 0.75 * (0.4 + 0.6*Math.abs(Math.sin(u)));
+  pts.push({ x, y, z, hue: 330 + Math.random()*40 });
+}
+let t = 0;
+function loop() {
+  t += (bpm / 60) * 0.085;
+  if (autoSpin) yaw += 0.008;
+  const beat = 1 + 0.12 * Math.pow(Math.max(0, Math.sin(t)), 4) + 0.06 * Math.pow(Math.max(0, Math.sin(t - 0.65)), 6);
+  ctx.fillStyle = 'rgba(7,4,16,0.35)'; ctx.fillRect(0, 0, c.clientWidth, c.clientHeight);
+  const proj = pts.map(p => ({ p, pr: project(p.x*beat, p.y*beat, p.z*beat) })).filter(x => x.pr).sort((a,b)=>b.pr.z-a.pr.z);
+  proj.forEach(({p, pr}) => {
+    const r = Math.max(1.4, 2.8 * (6 / pr.z));
+    ctx.fillStyle = `hsla(${p.hue}, 95%, 64%, 0.85)`;
+    ctx.beginPath(); ctx.arc(pr.x, pr.y, r, 0, Math.PI*2); ctx.fill();
+  });
+  requestAnimationFrame(loop);
+}
+loop();
+
+</script>
+</body>
+</html>

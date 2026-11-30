@@ -13,8 +13,8 @@ One prompt GPT-6 Astra Generated A complete 3D underwater exploration game: swim
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Md Ismail Šojal 🕷️
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Md Ismail Šojal 🕷️ · [Original Post on X](https://x.com/0x0SojalSec/status/2095642771193553000)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

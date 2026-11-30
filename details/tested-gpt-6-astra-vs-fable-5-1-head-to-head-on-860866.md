@@ -13,8 +13,8 @@ Tested GPT 6 Astra vs Fable 5.1 head to head on the exact same Ramayana-inspired
 - **Category:** Web 3D
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Build Fast with AI
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Build Fast with AI · [Original Post on X](https://x.com/BuildFastWithAI/status/2096612209912860866)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

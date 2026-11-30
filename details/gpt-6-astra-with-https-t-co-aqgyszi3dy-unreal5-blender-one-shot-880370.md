@@ -13,8 +13,8 @@ GPT-6 Astra with https://t.co/AqgYSZI3dY + Unreal5 + Blender, One Shot a Playabl
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** JackZ｜杰克周
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** JackZ｜杰克周 · [Original Post on X](https://x.com/jackzhj/status/2097216210433880370)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

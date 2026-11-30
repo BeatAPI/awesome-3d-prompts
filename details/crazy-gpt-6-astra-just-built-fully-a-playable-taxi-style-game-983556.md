@@ -13,8 +13,8 @@ Crazy, GPT-6 Astra just built fully a playable Taxi-style game from one prompt. 
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Md Ismail Šojal 🕷️
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Md Ismail Šojal 🕷️ · [Original Post on X](https://x.com/0x0SojalSec/status/2096744284963983556)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

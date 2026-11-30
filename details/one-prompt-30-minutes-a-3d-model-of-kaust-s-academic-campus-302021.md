@@ -13,8 +13,8 @@ One prompt, ~30 minutes → a 3D model of KAUST’s academic campus.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Ivan Ilin
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Ivan Ilin · [Original Post on X](https://x.com/vectozavr/status/2096652528834302021)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

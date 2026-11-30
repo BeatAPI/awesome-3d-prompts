@@ -13,8 +13,8 @@
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Dan ⚡️
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Dan ⚡️ · [Original Post on X](https://x.com/d4m1n/status/2096258259459964963)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

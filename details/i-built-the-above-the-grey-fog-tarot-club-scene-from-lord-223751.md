@@ -13,8 +13,8 @@ I built the Above the Grey Fog (Tarot Club) scene from Lord of the Mysteries int
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Gloria_TsinsiSun
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Gloria_TsinsiSun · [Original Post on X](https://x.com/TsinsiSun/status/2097225513681223751)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

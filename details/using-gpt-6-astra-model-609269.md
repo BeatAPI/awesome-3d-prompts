@@ -13,8 +13,8 @@ Using Gpt 6 Astra model
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** SB nft
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** SB nft · [Original Post on X](https://x.com/SBnft25/status/2096494350943609269)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

@@ -13,8 +13,8 @@ a couple of weeks ago I built a 3d morphogenesis harness that builds better 3d m
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Andreas Xirtus 📐
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Andreas Xirtus 📐 · [Original Post on X](https://x.com/andreasxirtus/status/2095794528410124515)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

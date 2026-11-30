@@ -13,8 +13,8 @@ I just asked gpt-6 astra to write a full game, and it made this all in one-shot!
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Aryas
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Aryas · [Original Post on X](https://x.com/Aryvyo/status/2095826582006874206)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

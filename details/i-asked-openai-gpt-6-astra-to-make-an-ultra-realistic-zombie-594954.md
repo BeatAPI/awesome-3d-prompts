@@ -13,8 +13,8 @@ I asked @OpenAI GPT-6 Astra to make an ultra realistic zombie open world game an
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Stacked Times
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Stacked Times · [Original Post on X](https://x.com/StackedTimes/status/2096533017556594954)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

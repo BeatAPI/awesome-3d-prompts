@@ -13,8 +13,8 @@ I asked GPT-6 Astra to create a fighting game character using computer use, then
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** NhelvY is crying
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** NhelvY is crying · [Original Post on X](https://x.com/NhelvUsername/status/2096680473644699721)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

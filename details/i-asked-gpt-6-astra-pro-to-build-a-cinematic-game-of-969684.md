@@ -13,8 +13,8 @@ I asked GPT-6 Astra Pro to build a cinematic Game of Thrones journey
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Wojtek Rzemieniuk
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Wojtek Rzemieniuk · [Original Post on X](https://x.com/wrzemieniuk/status/2096005621115969684)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

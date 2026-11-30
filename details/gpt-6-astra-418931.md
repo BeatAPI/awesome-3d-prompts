@@ -13,8 +13,8 @@ GPT-6 Astra さん、なんでも自信満々に「できます！」ってい�
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** G2（じーにー）｜AIビジネス翻訳家
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** G2（じーにー）｜AIビジネス翻訳家 · [Original Post on X](https://x.com/aiclass_g2/status/2096432472695418931)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

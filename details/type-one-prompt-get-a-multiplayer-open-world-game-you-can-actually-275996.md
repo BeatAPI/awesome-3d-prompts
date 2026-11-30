@@ -13,8 +13,8 @@ Type one prompt, get a multiplayer open-world game you can actually deploy.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Sahil Verma
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Sahil Verma · [Original Post on X](https://x.com/sahilvermaai/status/2097005275404275996)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

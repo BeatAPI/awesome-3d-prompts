@@ -13,8 +13,8 @@ I built this flight sim where I can fly over Tbilisi, and 95% of this game was b
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** konstantine
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** konstantine · [Original Post on X](https://x.com/codestantine/status/2095598327115260368)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

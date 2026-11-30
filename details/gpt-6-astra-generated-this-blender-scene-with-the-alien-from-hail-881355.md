@@ -13,8 +13,8 @@ GPT-6 Astra generated this Blender scene with the alien from Hail Mary - Rocky i
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Yevhen Kondrashyn
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Yevhen Kondrashyn · [Original Post on X](https://x.com/ykondrashyn/status/2096152050815881355)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

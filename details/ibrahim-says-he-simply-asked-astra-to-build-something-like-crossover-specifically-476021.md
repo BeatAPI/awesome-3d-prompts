@@ -13,8 +13,8 @@ Ibrahim says he simply asked Astra to build something like CrossOver specificall
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** AGTP
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** AGTP · [Original Post on X](https://x.com/AGTPinsights/status/2096422381560476021)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

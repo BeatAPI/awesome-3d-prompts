@@ -13,8 +13,8 @@ I asked GPT-6 Astra for God of War in a browser
 - **Category:** Web 3D
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Alexey Fateev
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Alexey Fateev · [Original Post on X](https://x.com/superalesha/status/2095988972879335792)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

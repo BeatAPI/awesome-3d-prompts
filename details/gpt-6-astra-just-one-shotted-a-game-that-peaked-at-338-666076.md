@@ -13,8 +13,8 @@ GPT-6 Astra just ONE-SHOTTED a game that peaked at $338 million ARR
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Max
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Max · [Original Post on X](https://x.com/MozeTech/status/2095981655370666076)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

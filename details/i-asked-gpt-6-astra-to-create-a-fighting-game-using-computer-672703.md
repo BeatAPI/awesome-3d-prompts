@@ -13,8 +13,8 @@ I asked GPT-6 Astra to create a fighting game using computer use, then went to s
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Ace Of Aces
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Ace Of Aces · [Original Post on X](https://x.com/ACE_0F_ACES_22/status/2097156835761672703)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

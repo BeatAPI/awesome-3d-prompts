@@ -13,8 +13,8 @@ GPT-6 Astra launched. The White House shipped an arcade. Same week.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Good Morning
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Good Morning · [Original Post on X](https://x.com/say_gm_/status/2095898198413922791)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

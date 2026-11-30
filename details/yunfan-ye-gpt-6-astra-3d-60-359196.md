@@ -13,8 +13,8 @@
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** EK
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** EK · [Original Post on X](https://x.com/ekcheungAI/status/2096463630317359196)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

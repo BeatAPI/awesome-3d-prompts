@@ -13,8 +13,8 @@ i asked gpt-6 astra to recreate spacex’s raptor 3 in three.js.
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Alex Prokhorov
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Alex Prokhorov · [Original Post on X](https://x.com/alexprokhorov/status/2096151235493589311)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

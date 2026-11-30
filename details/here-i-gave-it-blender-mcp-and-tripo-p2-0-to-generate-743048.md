@@ -13,8 +13,8 @@ Here I gave it Blender MCP and Tripo P2.0 to generate optimized 3D models and pu
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Stefan 3D AI
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Stefan 3D AI · [Original Post on X](https://x.com/Stefan_3D_AI/status/2096481425050743048)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

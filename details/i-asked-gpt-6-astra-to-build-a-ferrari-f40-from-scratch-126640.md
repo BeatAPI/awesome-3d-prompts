@@ -13,8 +13,8 @@ I asked GPT-6 Astra to build a Ferrari F40 from scratch in Blender.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** zcw
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** zcw · [Original Post on X](https://x.com/zwb44/status/2096146847098126640)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

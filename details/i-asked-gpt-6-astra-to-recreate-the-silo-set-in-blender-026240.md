@@ -13,8 +13,8 @@ I asked GPT-6 Astra to recreate the Silo set in Blender.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Zentrix⌚️
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Zentrix⌚️ · [Original Post on X](https://x.com/ZentrixHQ/status/2096840049690026240)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

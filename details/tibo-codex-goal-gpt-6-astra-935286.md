@@ -13,8 +13,8 @@
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** songkeys 🐿️🦋@song.work
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** songkeys 🐿️🦋@song.work · [Original Post on X](https://x.com/songkeys/status/2097231024375935286)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

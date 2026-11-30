@@ -13,8 +13,8 @@ I gave it one photo of the Houses of Parliament and a simple prompt, and 10 minu
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Kayode fashola
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Kayode fashola · [Original Post on X](https://x.com/kayf2010/status/2096372028752240765)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

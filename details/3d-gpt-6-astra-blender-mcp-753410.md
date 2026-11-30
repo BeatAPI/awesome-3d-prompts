@@ -13,8 +13,8 @@
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** ほーきー(Hawkie) | AI× |||||||||||||||||||||||||||||
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** ほーきー(Hawkie) | AI× ||||||||||||||||||||||||||||| · [Original Post on X](https://x.com/hawkymisc/status/2096797700922753410)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

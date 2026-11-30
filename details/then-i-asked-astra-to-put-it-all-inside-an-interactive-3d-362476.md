@@ -13,8 +13,8 @@
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Prateek K. Keshari
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Prateek K. Keshari · [Original Post on X](https://x.com/prkeshari/status/2096681032808362476)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

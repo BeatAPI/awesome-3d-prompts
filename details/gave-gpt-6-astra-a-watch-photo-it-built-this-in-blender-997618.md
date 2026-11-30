@@ -13,8 +13,8 @@ Gave GPT-6 Astra a watch photo. It built this in Blender.
 - **Category:** Product Visualization
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Schmul Rosenzweig
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Schmul Rosenzweig · [Original Post on X](https://x.com/Golfrrr69/status/2096670690912997618)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

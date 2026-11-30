@@ -13,8 +13,8 @@ GPT-6 Astraで渋谷スクランブル交差点の制作途中結果。
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Aster@Roblox Creator
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Aster@Roblox Creator · [Original Post on X](https://x.com/Aster_ReOrigin/status/2096413389111366129)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

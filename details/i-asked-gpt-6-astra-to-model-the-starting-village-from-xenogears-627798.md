@@ -13,8 +13,8 @@ I asked GPT 6 Astra to model the starting village from Xenogears, from my phone 
 - **Category:** Product Visualization
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** JeffDraws
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** JeffDraws · [Original Post on X](https://x.com/JeffDraws/status/2096380719572627798)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

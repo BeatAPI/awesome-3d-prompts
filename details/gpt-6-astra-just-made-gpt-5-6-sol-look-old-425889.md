@@ -13,8 +13,8 @@ GPT-6 ASTRA JUST MADE GPT-5.6 SOL LOOK OLD.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** noclipepe
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** noclipepe · [Original Post on X](https://x.com/noclipepe/status/2096004618895425889)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

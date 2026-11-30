@@ -13,8 +13,8 @@ GPT-6 AstraにBlenderを接続して
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** ガガロット
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** ガガロット · [Original Post on X](https://x.com/gagarot200/status/2096094868770811970)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

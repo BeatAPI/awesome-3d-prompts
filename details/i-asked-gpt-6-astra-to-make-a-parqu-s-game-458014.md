@@ -13,8 +13,8 @@ I asked GPT-6 Astra to make a Parqués game
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Ali Rivera
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Ali Rivera · [Original Post on X](https://x.com/ninjaswebcom/status/2096277340418458014)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

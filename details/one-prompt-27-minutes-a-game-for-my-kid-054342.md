@@ -13,8 +13,8 @@ One prompt. 27 minutes. A game for my kid
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** imoutoftokens
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** imoutoftokens · [Original Post on X](https://x.com/imoutoftokensFR/status/2096202083561054342)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

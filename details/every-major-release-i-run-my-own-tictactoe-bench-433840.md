@@ -13,8 +13,8 @@ every major release i run my own tictactoe-bench.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Elias Stråvik
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Elias Stråvik · [Original Post on X](https://x.com/eliasstravik/status/2095961834163433840)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

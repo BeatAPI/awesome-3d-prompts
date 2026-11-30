@@ -13,8 +13,8 @@
 - **Category:** Web 3D
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Larus Canus
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Larus Canus · [Original Post on X](https://x.com/MrLarus/status/2096971051334857181)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

@@ -13,8 +13,8 @@ This is not a 3D render. It is a working four-stroke engine you can take apart i
 - **Category:** CAD & 3D Printing
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Feraser
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Feraser · [Original Post on X](https://x.com/Feraser8/status/2097227711680786884)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

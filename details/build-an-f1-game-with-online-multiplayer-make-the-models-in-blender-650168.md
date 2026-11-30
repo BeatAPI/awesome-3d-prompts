@@ -13,8 +13,8 @@ Build an F1 game with online multiplayer. Make the models in Blender
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** bytesworms
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** bytesworms · [Original Post on X](https://x.com/bytesworms/status/2096649912066650168)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

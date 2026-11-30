@@ -8,9 +8,62 @@
 
 300+ 条经过人工审核、可追溯 X 来源的 GPT-6 Astra 3D Prompt 与明确陈述的制作指令，覆盖 Blender、Three.js、WebGL、游戏、CAD、产品可视化和 Agent 工作流，并展示真实结果与作者署名。
 
-**[浏览全部 300+ 条 Prompt](https://beatapi.io/gpt-6-astra-3d-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-3d-prompts)** · **[通过 API 使用 GPT-6 Astra](https://beatapi.io/gpt-6-astra-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-3d-prompts)** · **[English](./README.md)** · **[贡献 Prompt](https://github.com/BeatAPI/awesome-3d-prompts/issues/new?template=prompt.yml)**
+**[浏览全部 300+ 条 Prompt](https://beatapi.io/gpt-6-astra-3d-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-3d-prompts)** · **[🧊 在线 3D 交互实验室](https://beatapi.github.io/awesome-3d-prompts/)** · **[通过 API 使用 GPT-6 Astra](https://beatapi.io/gpt-6-astra-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-3d-prompts)** · **[English](./README.md)** · **[贡献 Prompt](https://github.com/BeatAPI/awesome-3d-prompts/issues/new?template=prompt.yml)**
 
 300+ 条来源可追溯案例 · 6 类工作流 · 250 段 WebM 视频 · 56 张 WebP 图片 · 47 条逐字原文 · 163 条作者陈述 · 96 条来源陈述
+
+## 🧊 点开即玩：6 个浏览器实时 3D 交互场景（BeatAPI 3D Lab）
+
+无需安装、不跳外站，点击任意卡片即可在 **[BeatAPI 3D Lab](https://beatapi.github.io/awesome-3d-prompts/)** 中拖拽旋转、缩放并免费复制 Prompt：
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.github.io/awesome-3d-prompts/demos/cyber-city-orbit/"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/demos/demo-cyber-city-orbit.webp" alt="赛博霓虹都市 3D 环绕场景" width="100%"></a><br>
+<b><a href="https://beatapi.github.io/awesome-3d-prompts/demos/cyber-city-orbit/">赛博霓虹都市 3D 环绕场景</a></b><br>
+<sub>Claude Fable 5.2 · 浏览器直接旋转交互</sub><br>
+<sub>可拖拽旋转缩放的程序化赛博都市 3D 场景，含流光车流轨迹与 3 套霓虹配色切换。</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-3d-prompts/demos/cyber-city-orbit/"><b>🧊 点击直接把玩 3D</b></a> · <a href="https://beatapi.github.io/awesome-3d-prompts/?prompt=demo-cyber-city-orbit"><b>✨ 免费 Prompt</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.github.io/awesome-3d-prompts/demos/solar-orrery-3d/"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/demos/demo-solar-orrery-3d.webp" alt="交互式 3D 太阳系轨道仪" width="100%"></a><br>
+<b><a href="https://beatapi.github.io/awesome-3d-prompts/demos/solar-orrery-3d/">交互式 3D 太阳系轨道仪</a></b><br>
+<sub>GPT-6.2 Astra · 浏览器直接旋转交互</sub><br>
+<sub>实时 3D 太阳系天体轨道模拟，含太阳日冕、六大行星、地月系统、土星光环与倍速切换。</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-3d-prompts/demos/solar-orrery-3d/"><b>🧊 点击直接把玩 3D</b></a> · <a href="https://beatapi.github.io/awesome-3d-prompts/?prompt=demo-solar-orrery-3d"><b>✨ 免费 Prompt</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.github.io/awesome-3d-prompts/demos/fractal-terrain-3d/"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/demos/demo-fractal-terrain-3d.webp" alt="程序化 3D 高山地貌网格" width="100%"></a><br>
+<b><a href="https://beatapi.github.io/awesome-3d-prompts/demos/fractal-terrain-3d/">程序化 3D 高山地貌网格</a></b><br>
+<sub>Gemini 4 Neon · 浏览器直接旋转交互</sub><br>
+<sub>带深度排序的 3D 程序化地形高度图网格，含雪山、草地、水域着色，支持实时换种子与线框模式。</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-3d-prompts/demos/fractal-terrain-3d/"><b>🧊 点击直接把玩 3D</b></a> · <a href="https://beatapi.github.io/awesome-3d-prompts/?prompt=demo-fractal-terrain-3d"><b>✨ 免费 Prompt</b></a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.github.io/awesome-3d-prompts/demos/beating-heart-3d/"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/demos/demo-beating-heart-3d.webp" alt="参数化 3D 律动心脏粒子场" width="100%"></a><br>
+<b><a href="https://beatapi.github.io/awesome-3d-prompts/demos/beating-heart-3d/">参数化 3D 律动心脏粒子场</a></b><br>
+<sub>Claude Opus 5.5 · 浏览器直接旋转交互</sub><br>
+<sub>1,100 颗粒子构成的参数化 3D 跳动心脏模型，模拟真实双峰心搏律动，支持拖拽旋转与 BPM 切换。</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-3d-prompts/demos/beating-heart-3d/"><b>🧊 点击直接把玩 3D</b></a> · <a href="https://beatapi.github.io/awesome-3d-prompts/?prompt=demo-beating-heart-3d"><b>✨ 免费 Prompt</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.github.io/awesome-3d-prompts/demos/voxel-island-3d/"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/demos/demo-voxel-island-3d.webp" alt="漂浮 3D 体素天空岛" width="100%"></a><br>
+<b><a href="https://beatapi.github.io/awesome-3d-prompts/demos/voxel-island-3d/">漂浮 3D 体素天空岛</a></b><br>
+<sub>GPT-6.2 Astra · 浏览器直接旋转交互</sub><br>
+<sub>上下悬浮的 3D 体素浮空岛，含动态瀑布水流粒子、体素树与一键叠加方块交互。</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-3d-prompts/demos/voxel-island-3d/"><b>🧊 点击直接把玩 3D</b></a> · <a href="https://beatapi.github.io/awesome-3d-prompts/?prompt=demo-voxel-island-3d"><b>✨ 免费 Prompt</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.github.io/awesome-3d-prompts/demos/blackhole-lensing-3d/"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/demos/demo-blackhole-lensing-3d.webp" alt="相对论 3D 黑洞吸积盘模拟" width="100%"></a><br>
+<b><a href="https://beatapi.github.io/awesome-3d-prompts/demos/blackhole-lensing-3d/">相对论 3D 黑洞吸积盘模拟</a></b><br>
+<sub>Gemini 4 Carbon · 浏览器直接旋转交互</sub><br>
+<sub>1,400 粒子开普勒轨道 3D 黑洞吸积盘，含事件视界光子环、多普勒明暗偏移与旋转加速。</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-3d-prompts/demos/blackhole-lensing-3d/"><b>🧊 点击直接把玩 3D</b></a> · <a href="https://beatapi.github.io/awesome-3d-prompts/?prompt=demo-blackhole-lensing-3d"><b>✨ 免费 Prompt</b></a></sub>
+</td>
+</tr>
+</table>
 
 ## 按工作流浏览
 
@@ -33,91 +86,91 @@
 
 > GPT-6 Astra 是来源所述工作流使用的模型。BeatAPI 提供模型 API；Blender、Three.js、WebGL、Godot、MCP 服务和渲染工具属于工作流中的独立部分。
 
-## 🔥 多模型高赞 3D 精选（新增 48 条自托管案例）
+## 🔥 多模型高赞 3D 精选（新增 48 条 · media.beatapi.io 托管）
 
-除下方 306 条 GPT-6 Astra 完整归档外，以下精选来自 **Claude Fable 5.2、GPT-6.2 Astra、Gemini 4 Neon/Carbon、Claude Opus 5.5** 的高赞 3D 作品；所有预览图均自托管在本仓库 `./assets/multimodel-previews/`，零外部图床与聚合站链接。
+除下方 306 条 GPT-6 Astra 完整归档外，以下精选来自 **Claude Fable 5.2、GPT-6.2 Astra、Gemini 4 Neon/Carbon、Claude Opus 5.5** 的高赞 3D 作品；所有预览图均托管在 `media.beatapi.io`，保留原 X 帖溯源且不跳其他第三方网站。
 
 ### Claude Fable 5.2 — 爆款 3D 世界与场景 (12)
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-fable-5-2-2119925633564463609.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2119925633564463609.webp" alt="Saltline 第一人称射击" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2119925633564463609.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-fable-5-2-2119925633564463609.webp" alt="Saltline 第一人称射击" width="100%"></a><br>
 <a href="./details/multimodel/claude-fable-5-2-2119925633564463609.md"><strong>Saltline 第一人称射击</strong></a><br>
-<sub>@felixrieseberg · ♥ 15.1k · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/claude-fable-5-2-2119925633564463609.md">查看提示词与说明</a>
+<sub>@felixrieseberg · ♥ 15.1k · WebGL / Three.js · <a href="https://x.com/felixrieseberg/status/2119925633564463609">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2119925633564463609.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-fable-5-2-2120088745139638375.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2120088745139638375.webp" alt="用 3D 短片讲芝诺悖论：手指为什么永远碰不到" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2120088745139638375.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-fable-5-2-2120088745139638375.webp" alt="用 3D 短片讲芝诺悖论：手指为什么永远碰不到" width="100%"></a><br>
 <a href="./details/multimodel/claude-fable-5-2-2120088745139638375.md"><strong>用 3D 短片讲芝诺悖论：手指为什么永远碰不到</strong></a><br>
-<sub>@anxuanng · ♥ 9.9k · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/claude-fable-5-2-2120088745139638375.md">查看提示词与说明</a>
+<sub>@anxuanng · ♥ 9.9k · WebGL / Three.js · <a href="https://x.com/anxuanng/status/2120088745139638375">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2120088745139638375.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-fable-5-2-2122647483281015155.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2122647483281015155.webp" alt="Uno com Escada 车顶绑梯子的菲亚特 Uno 赛道" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2122647483281015155.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-fable-5-2-2122647483281015155.webp" alt="Uno com Escada 车顶绑梯子的菲亚特 Uno 赛道" width="100%"></a><br>
 <a href="./details/multimodel/claude-fable-5-2-2122647483281015155.md"><strong>Uno com Escada 车顶绑梯子的菲亚特 Uno 赛道</strong></a><br>
-<sub>@ViktorKav · ♥ 9.2k · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/claude-fable-5-2-2122647483281015155.md">查看提示词与说明</a>
+<sub>@ViktorKav · ♥ 9.2k · WebGL / Three.js · <a href="https://x.com/ViktorKav/status/2122647483281015155">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2122647483281015155.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-fable-5-2-2120282133503820150.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2120282133503820150.webp" alt="CROSSTOWN 纽约开放世界（早期试玩）" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2120282133503820150.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-fable-5-2-2120282133503820150.webp" alt="CROSSTOWN 纽约开放世界（早期试玩）" width="100%"></a><br>
 <a href="./details/multimodel/claude-fable-5-2-2120282133503820150.md"><strong>CROSSTOWN 纽约开放世界（早期试玩）</strong></a><br>
-<sub>@mattshumer_ · ♥ 7.5k · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/claude-fable-5-2-2120282133503820150.md">查看提示词与说明</a>
+<sub>@mattshumer_ · ♥ 7.5k · WebGL / Three.js · <a href="https://x.com/mattshumer_/status/2120282133503820150">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2120282133503820150.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-fable-5-2-2120175941616128277.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2120175941616128277.webp" alt="把 2D 平面图变成能逛的 3D 漫游" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2120175941616128277.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-fable-5-2-2120175941616128277.webp" alt="把 2D 平面图变成能逛的 3D 漫游" width="100%"></a><br>
 <a href="./details/multimodel/claude-fable-5-2-2120175941616128277.md"><strong>把 2D 平面图变成能逛的 3D 漫游</strong></a><br>
-<sub>@everestchris6 · ♥ 7.3k · Blender · Three.js</sub><br>
-<a href="./details/multimodel/claude-fable-5-2-2120175941616128277.md">查看提示词与说明</a>
+<sub>@everestchris6 · ♥ 7.3k · Blender · Three.js · <a href="https://x.com/everestchris6/status/2120175941616128277">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2120175941616128277.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-fable-5-2-2119902109709537708.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2119902109709537708.webp" alt="Blender 房间里的「Claude App」网页" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2119902109709537708.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-fable-5-2-2119902109709537708.webp" alt="Blender 房间里的「Claude App」网页" width="100%"></a><br>
 <a href="./details/multimodel/claude-fable-5-2-2119902109709537708.md"><strong>Blender 房间里的「Claude App」网页</strong></a><br>
-<sub>@rileybrown · ♥ 7.1k · Blender</sub><br>
-<a href="./details/multimodel/claude-fable-5-2-2119902109709537708.md">查看提示词与说明</a>
+<sub>@rileybrown · ♥ 7.1k · Blender · <a href="https://x.com/rileybrown/status/2119902109709537708">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2119902109709537708.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-fable-5-2-2122569461547098595.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2122569461547098595.webp" alt="用 Tripo 做 3D 模型，再让它做出手游风格的大厅界面，反馈两三次，背景和运镜都在对话里交代" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2122569461547098595.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-fable-5-2-2122569461547098595.webp" alt="用 Tripo 做 3D 模型，再让它做出手游风格的大厅界面，反馈两三次，背景和运镜都在对话里交代" width="100%"></a><br>
 <a href="./details/multimodel/claude-fable-5-2-2122569461547098595.md"><strong>用 Tripo 做 3D 模型，再让它做出手游风格的大厅界面，反馈两三次，背景和运镜都在对话里交代</strong></a><br>
-<sub>@Dstudio_ai · ♥ 5.4k · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/claude-fable-5-2-2122569461547098595.md">查看提示词与说明</a>
+<sub>@Dstudio_ai · ♥ 5.4k · WebGL / Three.js · <a href="https://x.com/Dstudio_ai/status/2122569461547098595">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2122569461547098595.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-fable-5-2-2120239217880268919.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2120239217880268919.webp" alt="Robotics Lab 机器人开发板实验室" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2120239217880268919.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-fable-5-2-2120239217880268919.webp" alt="Robotics Lab 机器人开发板实验室" width="100%"></a><br>
 <a href="./details/multimodel/claude-fable-5-2-2120239217880268919.md"><strong>Robotics Lab 机器人开发板实验室</strong></a><br>
-<sub>@0xMovez · ♥ 4.7k · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/claude-fable-5-2-2120239217880268919.md">查看提示词与说明</a>
+<sub>@0xMovez · ♥ 4.7k · WebGL / Three.js · <a href="https://x.com/0xMovez/status/2120239217880268919">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2120239217880268919.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-fable-5-2-2122013410309153042.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2122013410309153042.webp" alt="omw 油画笔触的城堡山谷" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2122013410309153042.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-fable-5-2-2122013410309153042.webp" alt="omw 油画笔触的城堡山谷" width="100%"></a><br>
 <a href="./details/multimodel/claude-fable-5-2-2122013410309153042.md"><strong>omw 油画笔触的城堡山谷</strong></a><br>
-<sub>@__morse · ♥ 4.5k · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/claude-fable-5-2-2122013410309153042.md">查看提示词与说明</a>
+<sub>@__morse · ♥ 4.5k · WebGL / Three.js · <a href="https://x.com/__morse/status/2122013410309153042">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2122013410309153042.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-fable-5-2-2120947265007440052.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2120947265007440052.webp" alt="Atlas + Fable 5.2 + three.js" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2120947265007440052.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-fable-5-2-2120947265007440052.webp" alt="Atlas + Fable 5.2 + three.js" width="100%"></a><br>
 <a href="./details/multimodel/claude-fable-5-2-2120947265007440052.md"><strong>Atlas + Fable 5.2 + three.js</strong></a><br>
-<sub>@XRarchitect · ♥ 4.4k · Three.js</sub><br>
-<a href="./details/multimodel/claude-fable-5-2-2120947265007440052.md">查看提示词与说明</a>
+<sub>@XRarchitect · ♥ 4.4k · Three.js · <a href="https://x.com/XRarchitect/status/2120947265007440052">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2120947265007440052.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-fable-5-2-2121176151234330707.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2121176151234330707.webp" alt="Crimson Loong 赤龙：90 秒巨龙短片" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2121176151234330707.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-fable-5-2-2121176151234330707.webp" alt="Crimson Loong 赤龙：90 秒巨龙短片" width="100%"></a><br>
 <a href="./details/multimodel/claude-fable-5-2-2121176151234330707.md"><strong>Crimson Loong 赤龙：90 秒巨龙短片</strong></a><br>
-<sub>@chetaslua · ♥ 3.8k · Three.js</sub><br>
-<a href="./details/multimodel/claude-fable-5-2-2121176151234330707.md">查看提示词与说明</a>
+<sub>@chetaslua · ♥ 3.8k · Three.js · <a href="https://x.com/chetaslua/status/2121176151234330707">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2121176151234330707.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-fable-5-2-2125321244686029289.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2125321244686029289.webp" alt="Brushwild 程序化开放世界 RPG" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2125321244686029289.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-fable-5-2-2125321244686029289.webp" alt="Brushwild 程序化开放世界 RPG" width="100%"></a><br>
 <a href="./details/multimodel/claude-fable-5-2-2125321244686029289.md"><strong>Brushwild 程序化开放世界 RPG</strong></a><br>
-<sub>@kevin_t_ngo · ♥ 2.7k · GLSL</sub><br>
-<a href="./details/multimodel/claude-fable-5-2-2125321244686029289.md">查看提示词与说明</a>
+<sub>@kevin_t_ngo · ♥ 2.7k · GLSL · <a href="https://x.com/kevin_t_ngo/status/2125321244686029289">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2125321244686029289.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 </tr>
 </table>
@@ -127,82 +180,82 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gpt-6-2-astra-2122862040326807696.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122862040326807696.webp" alt="不同模型的Three.js文件大小对比" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122862040326807696.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gpt-6-2-astra-2122862040326807696.webp" alt="不同模型的Three.js文件大小对比" width="100%"></a><br>
 <a href="./details/multimodel/gpt-6-2-astra-2122862040326807696.md"><strong>不同模型的Three.js文件大小对比</strong></a><br>
-<sub>@dom_scholz · ♥ 1.4k · Three.js</sub><br>
-<a href="./details/multimodel/gpt-6-2-astra-2122862040326807696.md">查看提示词与说明</a>
+<sub>@dom_scholz · ♥ 1.4k · Three.js · <a href="https://x.com/dom_scholz/status/2122862040326807696">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122862040326807696.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gpt-6-2-astra-2122803967272866254.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122803967272866254.webp" alt="四种模型生成的飞机渲染对比" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122803967272866254.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gpt-6-2-astra-2122803967272866254.webp" alt="四种模型生成的飞机渲染对比" width="100%"></a><br>
 <a href="./details/multimodel/gpt-6-2-astra-2122803967272866254.md"><strong>四种模型生成的飞机渲染对比</strong></a><br>
-<sub>@EnvolDev · ♥ 985 · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/gpt-6-2-astra-2122803967272866254.md">查看提示词与说明</a>
+<sub>@EnvolDev · ♥ 985 · WebGL / Three.js · <a href="https://x.com/EnvolDev/status/2122803967272866254">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122803967272866254.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gpt-6-2-astra-2122753859281928626.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122753859281928626.webp" alt="1比1还原的巴黎3D交互地图" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122753859281928626.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gpt-6-2-astra-2122753859281928626.webp" alt="1比1还原的巴黎3D交互地图" width="100%"></a><br>
 <a href="./details/multimodel/gpt-6-2-astra-2122753859281928626.md"><strong>1比1还原的巴黎3D交互地图</strong></a><br>
-<sub>@Dimillian · ♥ 882 · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/gpt-6-2-astra-2122753859281928626.md">查看提示词与说明</a>
+<sub>@Dimillian · ♥ 882 · WebGL / Three.js · <a href="https://x.com/Dimillian/status/2122753859281928626">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122753859281928626.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gpt-6-2-astra-2122815524124152216.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122815524124152216.webp" alt="Blender中的3D模型与动画对比" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122815524124152216.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gpt-6-2-astra-2122815524124152216.webp" alt="Blender中的3D模型与动画对比" width="100%"></a><br>
 <a href="./details/multimodel/gpt-6-2-astra-2122815524124152216.md"><strong>Blender中的3D模型与动画对比</strong></a><br>
-<sub>@AmirMushich · ♥ 809 · Blender</sub><br>
-<a href="./details/multimodel/gpt-6-2-astra-2122815524124152216.md">查看提示词与说明</a>
+<sub>@AmirMushich · ♥ 809 · Blender · <a href="https://x.com/AmirMushich/status/2122815524124152216">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122815524124152216.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gpt-6-2-astra-2122854206709051691.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122854206709051691.webp" alt="尝试构建3D霸王龙模型" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122854206709051691.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gpt-6-2-astra-2122854206709051691.webp" alt="尝试构建3D霸王龙模型" width="100%"></a><br>
 <a href="./details/multimodel/gpt-6-2-astra-2122854206709051691.md"><strong>尝试构建3D霸王龙模型</strong></a><br>
-<sub>@luckeyfaraday · ♥ 763 · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/gpt-6-2-astra-2122854206709051691.md">查看提示词与说明</a>
+<sub>@luckeyfaraday · ♥ 763 · WebGL / Three.js · <a href="https://x.com/luckeyfaraday/status/2122854206709051691">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122854206709051691.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gpt-6-2-astra-2122837291874070590.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122837291874070590.webp" alt="Blender牛仔玩具动画模型对比" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122837291874070590.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gpt-6-2-astra-2122837291874070590.webp" alt="Blender牛仔玩具动画模型对比" width="100%"></a><br>
 <a href="./details/multimodel/gpt-6-2-astra-2122837291874070590.md"><strong>Blender牛仔玩具动画模型对比</strong></a><br>
-<sub>@ChrisGPT · ♥ 733 · Blender</sub><br>
-<a href="./details/multimodel/gpt-6-2-astra-2122837291874070590.md">查看提示词与说明</a>
+<sub>@ChrisGPT · ♥ 733 · Blender · <a href="https://x.com/ChrisGPT/status/2122837291874070590">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122837291874070590.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gpt-6-2-astra-2122790354781192518.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122790354781192518.webp" alt="Blender中的3D建模与动态测试" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122790354781192518.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gpt-6-2-astra-2122790354781192518.webp" alt="Blender中的3D建模与动态测试" width="100%"></a><br>
 <a href="./details/multimodel/gpt-6-2-astra-2122790354781192518.md"><strong>Blender中的3D建模与动态测试</strong></a><br>
-<sub>@AmirMushich · ♥ 696 · Blender</sub><br>
-<a href="./details/multimodel/gpt-6-2-astra-2122790354781192518.md">查看提示词与说明</a>
+<sub>@AmirMushich · ♥ 696 · Blender · <a href="https://x.com/AmirMushich/status/2122790354781192518">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122790354781192518.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gpt-6-2-astra-2122797438326943962.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122797438326943962.webp" alt="类 GTA 开放世界可玩游戏原型" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122797438326943962.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gpt-6-2-astra-2122797438326943962.webp" alt="类 GTA 开放世界可玩游戏原型" width="100%"></a><br>
 <a href="./details/multimodel/gpt-6-2-astra-2122797438326943962.md"><strong>类 GTA 开放世界可玩游戏原型</strong></a><br>
-<sub>@ericmaskfr · ♥ 696 · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/gpt-6-2-astra-2122797438326943962.md">查看提示词与说明</a>
+<sub>@ericmaskfr · ♥ 696 · WebGL / Three.js · <a href="https://x.com/ericmaskfr/status/2122797438326943962">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122797438326943962.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gpt-6-2-astra-2122755434758967623.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122755434758967623.webp" alt="基于WebGPU的浏览器3D图形演示" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122755434758967623.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gpt-6-2-astra-2122755434758967623.webp" alt="基于WebGPU的浏览器3D图形演示" width="100%"></a><br>
 <a href="./details/multimodel/gpt-6-2-astra-2122755434758967623.md"><strong>基于WebGPU的浏览器3D图形演示</strong></a><br>
-<sub>@pvncher · ♥ 625 · WebGPU</sub><br>
-<a href="./details/multimodel/gpt-6-2-astra-2122755434758967623.md">查看提示词与说明</a>
+<sub>@pvncher · ♥ 625 · WebGPU · <a href="https://x.com/pvncher/status/2122755434758967623">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122755434758967623.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gpt-6-2-astra-2122822310428279136.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122822310428279136.webp" alt="Three.js 巨型机甲漫游纽约市动画" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122822310428279136.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gpt-6-2-astra-2122822310428279136.webp" alt="Three.js 巨型机甲漫游纽约市动画" width="100%"></a><br>
 <a href="./details/multimodel/gpt-6-2-astra-2122822310428279136.md"><strong>Three.js 巨型机甲漫游纽约市动画</strong></a><br>
-<sub>@simonw · ♥ 353 · Three.js</sub><br>
-<a href="./details/multimodel/gpt-6-2-astra-2122822310428279136.md">查看提示词与说明</a>
+<sub>@simonw · ♥ 353 · Three.js · <a href="https://x.com/simonw/status/2122822310428279136">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122822310428279136.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gpt-6-2-astra-2123045457958191393.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2123045457958191393.webp" alt="游戏着色器效果增强演示" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2123045457958191393.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gpt-6-2-astra-2123045457958191393.webp" alt="游戏着色器效果增强演示" width="100%"></a><br>
 <a href="./details/multimodel/gpt-6-2-astra-2123045457958191393.md"><strong>游戏着色器效果增强演示</strong></a><br>
-<sub>@p_rabtsevich · ♥ 230 · GLSL</sub><br>
-<a href="./details/multimodel/gpt-6-2-astra-2123045457958191393.md">查看提示词与说明</a>
+<sub>@p_rabtsevich · ♥ 230 · GLSL · <a href="https://x.com/p_rabtsevich/status/2123045457958191393">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2123045457958191393.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gpt-6-2-astra-2117222592536789149.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2117222592536789149.webp" alt="四款大模型生成3D开放世界RPG对比" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2117222592536789149.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gpt-6-2-astra-2117222592536789149.webp" alt="四款大模型生成3D开放世界RPG对比" width="100%"></a><br>
 <a href="./details/multimodel/gpt-6-2-astra-2117222592536789149.md"><strong>四款大模型生成3D开放世界RPG对比</strong></a><br>
-<sub>@noclipepe · ♥ 222 · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/gpt-6-2-astra-2117222592536789149.md">查看提示词与说明</a>
+<sub>@noclipepe · ♥ 222 · WebGL / Three.js · <a href="https://x.com/noclipepe/status/2117222592536789149">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2117222592536789149.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 </tr>
 </table>
@@ -212,82 +265,82 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gemini-4-2124565795003105494.md"><img src="./assets/multimodel-previews/gemini-4-2124565795003105494.webp" alt="《时之笛》纸艺风格Three.js滚动动画" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2124565795003105494.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gemini-4-2124565795003105494.webp" alt="《时之笛》纸艺风格Three.js滚动动画" width="100%"></a><br>
 <a href="./details/multimodel/gemini-4-2124565795003105494.md"><strong>《时之笛》纸艺风格Three.js滚动动画</strong></a><br>
-<sub>@xikhar · ♥ 3.3k · Three.js</sub><br>
-<a href="./details/multimodel/gemini-4-2124565795003105494.md">查看提示词与说明</a>
+<sub>@xikhar · ♥ 3.3k · Three.js · <a href="https://x.com/xikhar/status/2124565795003105494">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/gemini-4-2124565795003105494.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gemini-4-2123170821250400282.md"><img src="./assets/multimodel-previews/gemini-4-2123170821250400282.webp" alt="Three.js WebGPU 机器狗生物力学模拟" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2123170821250400282.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gemini-4-2123170821250400282.webp" alt="Three.js WebGPU 机器狗生物力学模拟" width="100%"></a><br>
 <a href="./details/multimodel/gemini-4-2123170821250400282.md"><strong>Three.js WebGPU 机器狗生物力学模拟</strong></a><br>
-<sub>@thebuggeddev · ♥ 2.7k · Three.js · WebGPU</sub><br>
-<a href="./details/multimodel/gemini-4-2123170821250400282.md">查看提示词与说明</a>
+<sub>@thebuggeddev · ♥ 2.7k · Three.js · WebGPU · <a href="https://x.com/thebuggeddev/status/2123170821250400282">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/gemini-4-2123170821250400282.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gemini-4-2123467103110078747.md"><img src="./assets/multimodel-previews/gemini-4-2123467103110078747.webp" alt="单张静态图像生成的Three.js可交互雨景" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2123467103110078747.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gemini-4-2123467103110078747.webp" alt="单张静态图像生成的Three.js可交互雨景" width="100%"></a><br>
 <a href="./details/multimodel/gemini-4-2123467103110078747.md"><strong>单张静态图像生成的Three.js可交互雨景</strong></a><br>
-<sub>@ai_for_success · ♥ 2.5k · Three.js</sub><br>
-<a href="./details/multimodel/gemini-4-2123467103110078747.md">查看提示词与说明</a>
+<sub>@ai_for_success · ♥ 2.5k · Three.js · <a href="https://x.com/ai_for_success/status/2123467103110078747">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/gemini-4-2123467103110078747.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gemini-4-2125157673448677586.md"><img src="./assets/multimodel-previews/gemini-4-2125157673448677586.webp" alt="具备物理系统的未来六轮装甲卡车" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2125157673448677586.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gemini-4-2125157673448677586.webp" alt="具备物理系统的未来六轮装甲卡车" width="100%"></a><br>
 <a href="./details/multimodel/gemini-4-2125157673448677586.md"><strong>具备物理系统的未来六轮装甲卡车</strong></a><br>
-<sub>@thebuggeddev · ♥ 2.1k · GLSL</sub><br>
-<a href="./details/multimodel/gemini-4-2125157673448677586.md">查看提示词与说明</a>
+<sub>@thebuggeddev · ♥ 2.1k · GLSL · <a href="https://x.com/thebuggeddev/status/2125157673448677586">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/gemini-4-2125157673448677586.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gemini-4-2123843882937155607.md"><img src="./assets/multimodel-previews/gemini-4-2123843882937155607.webp" alt="在 Three.js 中构建的 3D V12 发动机" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2123843882937155607.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gemini-4-2123843882937155607.webp" alt="在 Three.js 中构建的 3D V12 发动机" width="100%"></a><br>
 <a href="./details/multimodel/gemini-4-2123843882937155607.md"><strong>在 Three.js 中构建的 3D V12 发动机</strong></a><br>
-<sub>@thtbee_ · ♥ 1.2k · Three.js</sub><br>
-<a href="./details/multimodel/gemini-4-2123843882937155607.md">查看提示词与说明</a>
+<sub>@thtbee_ · ♥ 1.2k · Three.js · <a href="https://x.com/thtbee_/status/2123843882937155607">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/gemini-4-2123843882937155607.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gemini-4-2124508873897726028.md"><img src="./assets/multimodel-previews/gemini-4-2124508873897726028.webp" alt="探索视觉机制的人眼交互式 3D 模型" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2124508873897726028.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gemini-4-2124508873897726028.webp" alt="探索视觉机制的人眼交互式 3D 模型" width="100%"></a><br>
 <a href="./details/multimodel/gemini-4-2124508873897726028.md"><strong>探索视觉机制的人眼交互式 3D 模型</strong></a><br>
-<sub>@thebuggeddev · ♥ 1.2k · GLSL</sub><br>
-<a href="./details/multimodel/gemini-4-2124508873897726028.md">查看提示词与说明</a>
+<sub>@thebuggeddev · ♥ 1.2k · GLSL · <a href="https://x.com/thebuggeddev/status/2124508873897726028">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/gemini-4-2124508873897726028.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gemini-4-2124192968345338206.md"><img src="./assets/multimodel-previews/gemini-4-2124192968345338206.webp" alt="基于 MotionBricks 的交互式 3D 神经角色演示" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2124192968345338206.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gemini-4-2124192968345338206.webp" alt="基于 MotionBricks 的交互式 3D 神经角色演示" width="100%"></a><br>
 <a href="./details/multimodel/gemini-4-2124192968345338206.md"><strong>基于 MotionBricks 的交互式 3D 神经角色演示</strong></a><br>
-<sub>@ai_for_success · ♥ 1.1k · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/gemini-4-2124192968345338206.md">查看提示词与说明</a>
+<sub>@ai_for_success · ♥ 1.1k · WebGL / Three.js · <a href="https://x.com/ai_for_success/status/2124192968345338206">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/gemini-4-2124192968345338206.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gemini-4-2112827860713156853.md"><img src="./assets/multimodel-previews/gemini-4-2112827860713156853.webp" alt="带有Gemini吉祥物的碳稳定性3D视频" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2112827860713156853.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gemini-4-2112827860713156853.webp" alt="带有Gemini吉祥物的碳稳定性3D视频" width="100%"></a><br>
 <a href="./details/multimodel/gemini-4-2112827860713156853.md"><strong>带有Gemini吉祥物的碳稳定性3D视频</strong></a><br>
-<sub>@chetaslua · ♥ 761 · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/gemini-4-2112827860713156853.md">查看提示词与说明</a>
+<sub>@chetaslua · ♥ 761 · WebGL / Three.js · <a href="https://x.com/chetaslua/status/2112827860713156853">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/gemini-4-2112827860713156853.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gemini-4-2125001629850345678.md"><img src="./assets/multimodel-previews/gemini-4-2125001629850345678.webp" alt="一个基于HTML的着色器渲染游戏" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2125001629850345678.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gemini-4-2125001629850345678.webp" alt="一个基于HTML的着色器渲染游戏" width="100%"></a><br>
 <a href="./details/multimodel/gemini-4-2125001629850345678.md"><strong>一个基于HTML的着色器渲染游戏</strong></a><br>
-<sub>@kevin_t_ngo · ♥ 603 · GLSL</sub><br>
-<a href="./details/multimodel/gemini-4-2125001629850345678.md">查看提示词与说明</a>
+<sub>@kevin_t_ngo · ♥ 603 · GLSL · <a href="https://x.com/kevin_t_ngo/status/2125001629850345678">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/gemini-4-2125001629850345678.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gemini-4-2123259795172212871.md"><img src="./assets/multimodel-previews/gemini-4-2123259795172212871.webp" alt="Three.js 呈现的艺术蝴蝶" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2123259795172212871.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gemini-4-2123259795172212871.webp" alt="Three.js 呈现的艺术蝴蝶" width="100%"></a><br>
 <a href="./details/multimodel/gemini-4-2123259795172212871.md"><strong>Three.js 呈现的艺术蝴蝶</strong></a><br>
-<sub>@thtbee_ · ♥ 588 · Three.js</sub><br>
-<a href="./details/multimodel/gemini-4-2123259795172212871.md">查看提示词与说明</a>
+<sub>@thtbee_ · ♥ 588 · Three.js · <a href="https://x.com/thtbee_/status/2123259795172212871">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/gemini-4-2123259795172212871.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gemini-4-2123212198663323848.md"><img src="./assets/multimodel-previews/gemini-4-2123212198663323848.webp" alt="交互式3D历史帆船" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2123212198663323848.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gemini-4-2123212198663323848.webp" alt="交互式3D历史帆船" width="100%"></a><br>
 <a href="./details/multimodel/gemini-4-2123212198663323848.md"><strong>交互式3D历史帆船</strong></a><br>
-<sub>@abhinavflac · ♥ 575 · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/gemini-4-2123212198663323848.md">查看提示词与说明</a>
+<sub>@abhinavflac · ♥ 575 · WebGL / Three.js · <a href="https://x.com/abhinavflac/status/2123212198663323848">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/gemini-4-2123212198663323848.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gemini-4-2124572099750891577.md"><img src="./assets/multimodel-previews/gemini-4-2124572099750891577.webp" alt="使用Gemini 4 Neon制作的3D动态预告片" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2124572099750891577.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gemini-4-2124572099750891577.webp" alt="使用Gemini 4 Neon制作的3D动态预告片" width="100%"></a><br>
 <a href="./details/multimodel/gemini-4-2124572099750891577.md"><strong>使用Gemini 4 Neon制作的3D动态预告片</strong></a><br>
-<sub>@ai_for_success · ♥ 459 · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/gemini-4-2124572099750891577.md">查看提示词与说明</a>
+<sub>@ai_for_success · ♥ 459 · WebGL / Three.js · <a href="https://x.com/ai_for_success/status/2124572099750891577">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/gemini-4-2124572099750891577.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 </tr>
 </table>
@@ -297,82 +350,82 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-opus-5-5-2103835273813496100.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103835273813496100.webp" alt="3D scene · @twoclipping · 496100" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103835273813496100.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-opus-5-5-2103835273813496100.webp" alt="3D scene · @twoclipping · 496100" width="100%"></a><br>
 <a href="./details/multimodel/claude-opus-5-5-2103835273813496100.md"><strong>3D scene · @twoclipping · 496100</strong></a><br>
-<sub>@twoclipping · ♥ 2.2k · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/claude-opus-5-5-2103835273813496100.md">查看提示词与说明</a>
+<sub>@twoclipping · ♥ 2.2k · WebGL / Three.js · <a href="https://x.com/twoclipping/status/2103835273813496100">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103835273813496100.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-opus-5-5-2102466523164274839.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2102466523164274839.webp" alt="Historic city reconstruction" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2102466523164274839.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-opus-5-5-2102466523164274839.webp" alt="Historic city reconstruction" width="100%"></a><br>
 <a href="./details/multimodel/claude-opus-5-5-2102466523164274839.md"><strong>Historic city reconstruction</strong></a><br>
-<sub>@alexalbert__ · ♥ 1.2k · Blender</sub><br>
-<a href="./details/multimodel/claude-opus-5-5-2102466523164274839.md">查看提示词与说明</a>
+<sub>@alexalbert__ · ♥ 1.2k · Blender · <a href="https://x.com/alexalbert__/status/2102466523164274839">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2102466523164274839.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-opus-5-5-2103576084499358051.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103576084499358051.webp" alt="Motion graphics · @leonabboud · 358051" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103576084499358051.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-opus-5-5-2103576084499358051.webp" alt="Motion graphics · @leonabboud · 358051" width="100%"></a><br>
 <a href="./details/multimodel/claude-opus-5-5-2103576084499358051.md"><strong>Motion graphics · @leonabboud · 358051</strong></a><br>
-<sub>@leonabboud · ♥ 937 · Three.js</sub><br>
-<a href="./details/multimodel/claude-opus-5-5-2103576084499358051.md">查看提示词与说明</a>
+<sub>@leonabboud · ♥ 937 · Three.js · <a href="https://x.com/leonabboud/status/2103576084499358051">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103576084499358051.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-opus-5-5-2102919394775220530.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2102919394775220530.webp" alt="1990s demoscene" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2102919394775220530.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-opus-5-5-2102919394775220530.webp" alt="1990s demoscene" width="100%"></a><br>
 <a href="./details/multimodel/claude-opus-5-5-2102919394775220530.md"><strong>1990s demoscene</strong></a><br>
-<sub>@gandamu_ml · ♥ 770 · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/claude-opus-5-5-2102919394775220530.md">查看提示词与说明</a>
+<sub>@gandamu_ml · ♥ 770 · WebGL / Three.js · <a href="https://x.com/gandamu_ml/status/2102919394775220530">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2102919394775220530.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-opus-5-5-2103485566570369333.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103485566570369333.webp" alt="3D scene · @__morse · 369333" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103485566570369333.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-opus-5-5-2103485566570369333.webp" alt="3D scene · @__morse · 369333" width="100%"></a><br>
 <a href="./details/multimodel/claude-opus-5-5-2103485566570369333.md"><strong>3D scene · @__morse · 369333</strong></a><br>
-<sub>@__morse · ♥ 287 · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/claude-opus-5-5-2103485566570369333.md">查看提示词与说明</a>
+<sub>@__morse · ♥ 287 · WebGL / Three.js · <a href="https://x.com/__morse/status/2103485566570369333">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103485566570369333.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-opus-5-5-2103757371357229129.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103757371357229129.webp" alt="Motion graphics · @mattiapomelli · 229129" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103757371357229129.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-opus-5-5-2103757371357229129.webp" alt="Motion graphics · @mattiapomelli · 229129" width="100%"></a><br>
 <a href="./details/multimodel/claude-opus-5-5-2103757371357229129.md"><strong>Motion graphics · @mattiapomelli · 229129</strong></a><br>
-<sub>@mattiapomelli · ♥ 248 · Three.js · GLSL</sub><br>
-<a href="./details/multimodel/claude-opus-5-5-2103757371357229129.md">查看提示词与说明</a>
+<sub>@mattiapomelli · ♥ 248 · Three.js · GLSL · <a href="https://x.com/mattiapomelli/status/2103757371357229129">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103757371357229129.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-opus-5-5-2103789415323562325.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103789415323562325.webp" alt="Interactive scene · @froessell · 562325" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103789415323562325.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-opus-5-5-2103789415323562325.webp" alt="Interactive scene · @froessell · 562325" width="100%"></a><br>
 <a href="./details/multimodel/claude-opus-5-5-2103789415323562325.md"><strong>Interactive scene · @froessell · 562325</strong></a><br>
-<sub>@froessell · ♥ 226 · Three.js · Game Engine</sub><br>
-<a href="./details/multimodel/claude-opus-5-5-2103789415323562325.md">查看提示词与说明</a>
+<sub>@froessell · ♥ 226 · Three.js · Game Engine · <a href="https://x.com/froessell/status/2103789415323562325">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103789415323562325.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-opus-5-5-2103517930424332386.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103517930424332386.webp" alt="Motion graphics · @itisRazak · 332386" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103517930424332386.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-opus-5-5-2103517930424332386.webp" alt="Motion graphics · @itisRazak · 332386" width="100%"></a><br>
 <a href="./details/multimodel/claude-opus-5-5-2103517930424332386.md"><strong>Motion graphics · @itisRazak · 332386</strong></a><br>
-<sub>@itisRazak · ♥ 160 · Three.js</sub><br>
-<a href="./details/multimodel/claude-opus-5-5-2103517930424332386.md">查看提示词与说明</a>
+<sub>@itisRazak · ♥ 160 · Three.js · <a href="https://x.com/itisRazak/status/2103517930424332386">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103517930424332386.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-opus-5-5-2103802923465768972.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103802923465768972.webp" alt="Painting world exploration" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103802923465768972.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-opus-5-5-2103802923465768972.webp" alt="Painting world exploration" width="100%"></a><br>
 <a href="./details/multimodel/claude-opus-5-5-2103802923465768972.md"><strong>Painting world exploration</strong></a><br>
-<sub>@MandelDuck · ♥ 76 · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/claude-opus-5-5-2103802923465768972.md">查看提示词与说明</a>
+<sub>@MandelDuck · ♥ 76 · WebGL / Three.js · <a href="https://x.com/MandelDuck/status/2103802923465768972">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103802923465768972.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-opus-5-5-2103119648271290566.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103119648271290566.webp" alt="3D scene · @AxtonLiu · 290566" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103119648271290566.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-opus-5-5-2103119648271290566.webp" alt="3D scene · @AxtonLiu · 290566" width="100%"></a><br>
 <a href="./details/multimodel/claude-opus-5-5-2103119648271290566.md"><strong>3D scene · @AxtonLiu · 290566</strong></a><br>
-<sub>@AxtonLiu · ♥ 72 · WebGL · GLSL</sub><br>
-<a href="./details/multimodel/claude-opus-5-5-2103119648271290566.md">查看提示词与说明</a>
+<sub>@AxtonLiu · ♥ 72 · WebGL · GLSL · <a href="https://x.com/AxtonLiu/status/2103119648271290566">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103119648271290566.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-opus-5-5-2103800569584562538.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103800569584562538.webp" alt="Explainer animation · @ajith_io · 562538" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103800569584562538.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-opus-5-5-2103800569584562538.webp" alt="Explainer animation · @ajith_io · 562538" width="100%"></a><br>
 <a href="./details/multimodel/claude-opus-5-5-2103800569584562538.md"><strong>Explainer animation · @ajith_io · 562538</strong></a><br>
-<sub>@ajith_io · ♥ 62 · Three.js · GLSL</sub><br>
-<a href="./details/multimodel/claude-opus-5-5-2103800569584562538.md">查看提示词与说明</a>
+<sub>@ajith_io · ♥ 62 · Three.js · GLSL · <a href="https://x.com/ajith_io/status/2103800569584562538">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103800569584562538.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-opus-5-5-2103736579449868515.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103736579449868515.webp" alt="3D scene · @Sayan_shanky · 868515" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103736579449868515.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-opus-5-5-2103736579449868515.webp" alt="3D scene · @Sayan_shanky · 868515" width="100%"></a><br>
 <a href="./details/multimodel/claude-opus-5-5-2103736579449868515.md"><strong>3D scene · @Sayan_shanky · 868515</strong></a><br>
-<sub>@Sayan_shanky · ♥ 43 · Three.js · GLSL</sub><br>
-<a href="./details/multimodel/claude-opus-5-5-2103736579449868515.md">查看提示词与说明</a>
+<sub>@Sayan_shanky · ♥ 43 · Three.js · GLSL · <a href="https://x.com/Sayan_shanky/status/2103736579449868515">▶ X 原帖</a></sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103736579449868515.md"><b>✨ 免费查看 Prompt</b></a>
 </td>
 </tr>
 </table>
@@ -402,7 +455,7 @@ I asked Astra to turn an empty room into a furnished 3D concept—and keep every
 
 **模型:** GPT-6 Astra · **引擎:** Blender · **Prompt 类型:** 作者明确陈述
 
-**来源:** Generator · [完整证据与版权说明](details/20-m-bed-desk-sofa-kitchen-409988.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/20-m-bed-desk-sofa-kitchen-409988/video-748fe6a83741.webm)
+**来源:** Generator · [▶ X 原帖](https://x.com/groovestreetgen/status/2096377743701409988) · [完整证据与版权说明](details/20-m-bed-desk-sofa-kitchen-409988.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/20-m-bed-desk-sofa-kitchen-409988/video-748fe6a83741.webm)
 
 ---
 
@@ -425,7 +478,7 @@ I asked Astra to turn an empty room into a furnished 3D concept—and keep every
 
 **模型:** GPT-6 Astra · **引擎:** Blender · **Prompt 类型:** 来源明确陈述
 
-**来源:** ほーきー(Hawkie) | AI× ||||||||||||||||||||||||||||| · [完整证据与版权说明](details/3d-gpt-6-astra-blender-mcp-753410.md)
+**来源:** ほーきー(Hawkie) | AI× ||||||||||||||||||||||||||||| · [▶ X 原帖](https://x.com/hawkymisc/status/2096797700922753410) · [完整证据与版权说明](details/3d-gpt-6-astra-blender-mcp-753410.md)
 
 ---
 
@@ -448,7 +501,7 @@ a couple of weeks ago I built a 3d morphogenesis harness that builds better 3d m
 
 **模型:** GPT-6 Astra · **引擎:** Blender · **Prompt 类型:** 作者明确陈述
 
-**来源:** Andreas Xirtus 📐 · [完整证据与版权说明](details/a-couple-of-weeks-ago-i-built-a-3d-morphogenesis-harness-that-124515.md)
+**来源:** Andreas Xirtus 📐 · [▶ X 原帖](https://x.com/andreasxirtus/status/2095794528410124515) · [完整证据与版权说明](details/a-couple-of-weeks-ago-i-built-a-3d-morphogenesis-harness-that-124515.md)
 
 ---
 
@@ -489,7 +542,7 @@ Take control of my computer using GPT-6 Astra and do the following:
 
 **模型:** GPT-6 Astra · **引擎:** Blender · **Prompt 类型:** 逐字原文
 
-**来源:** Higgsfield AI 🧩 · [完整证据与版权说明](details/agi-is-100-solved-660277.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/agi-is-100-solved-660277/video-868d8555a801.webm)
+**来源:** Higgsfield AI 🧩 · [▶ X 原帖](https://x.com/higgsfield_ai/status/2096342420543660277) · [完整证据与版权说明](details/agi-is-100-solved-660277.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/agi-is-100-solved-660277/video-868d8555a801.webm)
 
 ---
 
@@ -512,7 +565,7 @@ Asked GPT-6 Astra to design the Arc du Carrousel in Blender and it literally pul
 
 **模型:** GPT-6 Astra · **引擎:** Blender · **Prompt 类型:** 来源明确陈述
 
-**来源:** Arthur Bouffard · [完整证据与版权说明](details/asked-gpt-6-astra-to-design-the-arc-du-carrousel-in-blender-129512.md)
+**来源:** Arthur Bouffard · [▶ X 原帖](https://x.com/arthurbfrd/status/2095849062545129512) · [完整证据与版权说明](details/asked-gpt-6-astra-to-design-the-arc-du-carrousel-in-blender-129512.md)
 
 ---
 
@@ -535,7 +588,7 @@ asked GPT 6 Astra to recreate the 2017 Roblox Anthem Trailer in Blender.
 
 **模型:** GPT-6 Astra · **引擎:** Blender · **Prompt 类型:** 来源明确陈述
 
-**来源:** HeIsTrollingLolEhmmRofl ☭ᛦ · [完整证据与版权说明](details/asked-gpt-6-astra-to-recreate-the-2017-roblox-anthem-trailer-in-161673.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-recreate-the-2017-roblox-anthem-trailer-in-161673/video-29b10efc02bd.webm)
+**来源:** HeIsTrollingLolEhmmRofl ☭ᛦ · [▶ X 原帖](https://x.com/LeftWingFash/status/2097193662283161673) · [完整证据与版权说明](details/asked-gpt-6-astra-to-recreate-the-2017-roblox-anthem-trailer-in-161673.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-recreate-the-2017-roblox-anthem-trailer-in-161673/video-29b10efc02bd.webm)
 
 ---
 
@@ -558,7 +611,7 @@ asked GPT 6 Astra to recreate the 2017 Roblox Anthem Trailer in Blender.
 
 **模型:** GPT-6 Astra · **引擎:** Three.js · **Prompt 类型:** 来源明确陈述
 
-**来源:** Adam也叫吉米 · [完整证据与版权说明](details/3d-551649.md)
+**来源:** Adam也叫吉米 · [▶ X 原帖](https://x.com/Adam38363368936/status/2096787471107551649) · [完整证据与版权说明](details/3d-551649.md)
 
 ---
 
@@ -587,7 +640,7 @@ Create an original interface that leaves the scene unobstructed. Build in stages
 
 **模型:** GPT-6 Astra · **引擎:** Blender + Three.js · **Prompt 类型:** 逐字原文
 
-**来源:** Larus Canus · [完整证据与版权说明](details/a-few-chats-with-gpt-6-astra-turned-into-an-interactive-3d-857181.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/a-few-chats-with-gpt-6-astra-turned-into-an-interactive-3d-857181/video-59479f233d0b.webm)
+**来源:** Larus Canus · [▶ X 原帖](https://x.com/MrLarus/status/2096971051334857181) · [完整证据与版权说明](details/a-few-chats-with-gpt-6-astra-turned-into-an-interactive-3d-857181.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/a-few-chats-with-gpt-6-astra-turned-into-an-interactive-3d-857181/video-59479f233d0b.webm)
 
 ---
 
@@ -610,7 +663,7 @@ AGI怕是真的要来了！！
 
 **模型:** GPT-6 Astra · **引擎:** Three.js · **Prompt 类型:** 作者明确陈述
 
-**来源:** Rion Wu · [完整证据与版权说明](details/agi-770671.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/agi-770671/video-b824d2a82541.webm)
+**来源:** Rion Wu · [▶ X 原帖](https://x.com/rionaifantasy/status/2096163579925770671) · [完整证据与版权说明](details/agi-770671.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/agi-770671/video-b824d2a82541.webm)
 
 ---
 
@@ -633,7 +686,7 @@ asked GPT 6 Astra to build a knight vs mage battle in threejs
 
 **模型:** GPT-6 Astra · **引擎:** Three.js · **Prompt 类型:** 来源明确陈述
 
-**来源:** Leon Lin · [完整证据与版权说明](details/asked-gpt-6-astra-to-build-a-knight-vs-mage-battle-in-357923.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-build-a-knight-vs-mage-battle-in-357923/video-6947046d9f83.webm)
+**来源:** Leon Lin · [▶ X 原帖](https://x.com/LexnLin/status/2096799556478357923) · [完整证据与版权说明](details/asked-gpt-6-astra-to-build-a-knight-vs-mage-battle-in-357923.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-build-a-knight-vs-mage-battle-in-357923/video-6947046d9f83.webm)
 
 ---
 
@@ -656,7 +709,7 @@ hey gpt-6 astra, make me VALORANT in three.js, make no mistakes. as a map use va
 
 **模型:** GPT-6 Astra · **引擎:** Three.js · **Prompt 类型:** 逐字原文
 
-**来源:** valohabercisi · [完整证据与版权说明](details/asked-gpt-6-astra-to-make-valorant-069548.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-make-valorant-069548/video-701f79da4797.webm)
+**来源:** valohabercisi · [▶ X 原帖](https://x.com/valohabercisi/status/2096550643599069548) · [完整证据与版权说明](details/asked-gpt-6-astra-to-make-valorant-069548.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-make-valorant-069548/video-701f79da4797.webm)
 
 ---
 
@@ -679,7 +732,7 @@ Build a finished, polished kart racer in Roblox Studio via Roblox MCP. Create co
 
 **模型:** GPT-6 Astra · **引擎:** Blender + Three.js · **Prompt 类型:** 逐字原文
 
-**来源:** Givros · [完整证据与版权说明](details/build-a-finished-polished-kart-racer-in-roblox-studio-via-roblox-mcp-331665.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/build-a-finished-polished-kart-racer-in-roblox-studio-via-roblox-mcp-331665/video-46c58fdbf0b7.webm)
+**来源:** Givros · [▶ X 原帖](https://x.com/givros/status/2096219700879331665) · [完整证据与版权说明](details/build-a-finished-polished-kart-racer-in-roblox-studio-via-roblox-mcp-331665.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/build-a-finished-polished-kart-racer-in-roblox-studio-via-roblox-mcp-331665/video-46c58fdbf0b7.webm)
 
 ---
 
@@ -702,7 +755,7 @@ Asked GPT-6 Astra to build The City Above in Three.js.
 
 **模型:** GPT-6 Astra · **引擎:** Three.js + Unreal Engine · **Prompt 类型:** 来源明确陈述
 
-**来源:** Pankaj Kumar · [完整证据与版权说明](details/asked-gpt-6-astra-to-build-the-city-above-in-three-js-536826.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-build-the-city-above-in-three-js-536826/video-777ffe454c38.webm)
+**来源:** Pankaj Kumar · [▶ X 原帖](https://x.com/pankajkumar_dev/status/2096795601828536826) · [完整证据与版权说明](details/asked-gpt-6-astra-to-build-the-city-above-in-three-js-536826.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-build-the-city-above-in-three-js-536826/video-777ffe454c38.webm)
 
 ---
 
@@ -725,7 +778,7 @@ higgsfield x gpt-6 astra turns one prompt into a 3d game
 
 **模型:** GPT-6 Astra · **引擎:** Unreal Engine + Unity + Godot · **Prompt 类型:** 来源明确陈述
 
-**来源:** cryptopsihoz · [完整证据与版权说明](details/astra-writes-the-game-higgsfield-dresses-it-you-just-play-929938.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/astra-writes-the-game-higgsfield-dresses-it-you-just-play-929938/video-11e998a566a9.webm)
+**来源:** cryptopsihoz · [▶ X 原帖](https://x.com/rimtoln/status/2096937327645929938) · [完整证据与版权说明](details/astra-writes-the-game-higgsfield-dresses-it-you-just-play-929938.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/astra-writes-the-game-higgsfield-dresses-it-you-just-play-929938/video-11e998a566a9.webm)
 
 ---
 
@@ -748,7 +801,7 @@ Build a new 3D city scene for me. I want several type of buildings (diff heights
 
 **模型:** GPT-6 Astra · **引擎:** Unity · **Prompt 类型:** 作者明确陈述
 
-**来源:** Andrew Walko · [完整证据与版权说明](details/build-a-new-3d-city-scene-for-me-i-want-several-type-834641.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/build-a-new-3d-city-scene-for-me-i-want-several-type-834641/video-f8d8ed010410.webm)
+**来源:** Andrew Walko · [▶ X 原帖](https://x.com/AndrewWalko/status/2095987508475834641) · [完整证据与版权说明](details/build-a-new-3d-city-scene-for-me-i-want-several-type-834641.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/build-a-new-3d-city-scene-for-me-i-want-several-type-834641/video-f8d8ed010410.webm)
 
 ---
 
@@ -800,7 +853,7 @@ When details are unspecified, choose whatever produces the most impressive, ener
 
 **模型:** GPT-6 Astra · **引擎:** Godot · **Prompt 类型:** 逐字原文
 
-**来源:** AiBattle · [完整证据与版权说明](details/create-a-visually-spectacular-highly-polished-3d-sonic-the-hedgehog-vertical-slice-536086.md)
+**来源:** AiBattle · [▶ X 原帖](https://x.com/AiBattle_/status/2096056285896536086) · [完整证据与版权说明](details/create-a-visually-spectacular-highly-polished-3d-sonic-the-hedgehog-vertical-slice-536086.md)
 
 ---
 
@@ -823,7 +876,7 @@ When details are unspecified, choose whatever produces the most impressive, ener
 
 **模型:** GPT-6 Astra · **引擎:** Unreal Engine · **Prompt 类型:** 作者明确陈述
 
-**来源:** Ran.627 · [完整证据与版权说明](details/gpt-6-astra-796943.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-796943/video-8dd49c8f39f1.webm)
+**来源:** Ran.627 · [▶ X 原帖](https://x.com/Nin19536/status/2097163153276796943) · [完整证据与版权说明](details/gpt-6-astra-796943.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-796943/video-8dd49c8f39f1.webm)
 
 ---
 
@@ -846,7 +899,7 @@ It one-shot a playable COD game on a small budget:
 
 **模型:** GPT-6 Astra · **引擎:** Unreal Engine · **Prompt 类型:** 来源明确陈述
 
-**来源:** Jay @ LegalOS · [完整证据与版权说明](details/gpt-6-astra-is-truly-insane-608401.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-truly-insane-608401/video-bfe166fe25e4.webm)
+**来源:** Jay @ LegalOS · [▶ X 原帖](https://x.com/jaykhan/status/2096775247328608401) · [完整证据与版权说明](details/gpt-6-astra-is-truly-insane-608401.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-truly-insane-608401/video-bfe166fe25e4.webm)
 
 ---
 
@@ -870,7 +923,7 @@ It gave me exact rebuilt in breathtaking 3D in a single prompt.
 
 **模型:** GPT-6 Astra · **引擎:** 原始来源未注明 · **Prompt 类型:** 来源明确陈述
 
-**来源:** Choblin · [完整证据与版权说明](details/asked-gpt-6-astra-to-recreate-the-titanic-s-final-night-290438.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-recreate-the-titanic-s-final-night-290438/video-d4475127aac0.webm)
+**来源:** Choblin · [▶ X 原帖](https://x.com/choblin29/status/2096490252865290438) · [完整证据与版权说明](details/asked-gpt-6-astra-to-recreate-the-titanic-s-final-night-290438.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-recreate-the-titanic-s-final-night-290438/video-d4475127aac0.webm)
 
 ---
 
@@ -894,7 +947,7 @@ It built this in Blender.
 
 **模型:** GPT-6 Astra · **引擎:** Blender · **Prompt 类型:** 来源明确陈述
 
-**来源:** Schmul Rosenzweig · [完整证据与版权说明](details/gave-gpt-6-astra-a-watch-photo-it-built-this-in-blender-997618.md)
+**来源:** Schmul Rosenzweig · [▶ X 原帖](https://x.com/Golfrrr69/status/2096670690912997618) · [完整证据与版权说明](details/gave-gpt-6-astra-a-watch-photo-it-built-this-in-blender-997618.md)
 
 ---
 
@@ -917,7 +970,7 @@ Starting from a four-angle reference image, we built a clean, textured and anima
 
 **模型:** GPT-6 Astra · **引擎:** Blender · **Prompt 类型:** 作者明确陈述
 
-**来源:** Xen Studios · [完整证据与版权说明](details/gpt-6-astra-higgsfield-blender-cinema-4d-a-new-era-for-product-397560.md)
+**来源:** Xen Studios · [▶ X 原帖](https://x.com/XenStudiosUK/status/2097064044146397560) · [完整证据与版权说明](details/gpt-6-astra-higgsfield-blender-cinema-4d-a-new-era-for-product-397560.md)
 
 ---
 
@@ -941,7 +994,7 @@ It opens blender, researches the map, builds it accurately and gives me some bas
 
 **模型:** GPT-6 Astra · **引擎:** Blender · **Prompt 类型:** 作者明确陈述
 
-**来源:** JeffDraws · [完整证据与版权说明](details/i-asked-gpt-6-astra-to-model-the-starting-village-from-xenogears-627798.md)
+**来源:** JeffDraws · [▶ X 原帖](https://x.com/JeffDraws/status/2096380719572627798) · [完整证据与版权说明](details/i-asked-gpt-6-astra-to-model-the-starting-village-from-xenogears-627798.md)
 
 ---
 
@@ -964,7 +1017,7 @@ I created this 3D motion for a website.
 
 **模型:** GPT-6 Astra · **引擎:** 原始来源未注明 · **Prompt 类型:** 作者明确陈述
 
-**来源:** Dmitry🍀 | AI Visuals · [完整证据与版权说明](details/i-created-this-3d-motion-for-a-website-650198.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-created-this-3d-motion-for-a-website-650198/video-06ee2762197d.webm)
+**来源:** Dmitry🍀 | AI Visuals · [▶ X 原帖](https://x.com/DmitryEdit/status/2096918983647650198) · [完整证据与版权说明](details/i-created-this-3d-motion-for-a-website-650198.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-created-this-3d-motion-for-a-website-650198/video-06ee2762197d.webm)
 
 ---
 
@@ -987,7 +1040,7 @@ I used GPT-6 Astra to create a 3D website that breaks down how Michelangelo carv
 
 **模型:** GPT-6 Astra · **引擎:** 原始来源未注明 · **Prompt 类型:** 作者明确陈述
 
-**来源:** Priyanka Vergadia · [完整证据与版权说明](details/i-used-gpt-6-astra-to-create-a-3d-website-that-breaks-176672.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-create-a-3d-website-that-breaks-176672/video-0bf7563fe2a0.webm)
+**来源:** Priyanka Vergadia · [▶ X 原帖](https://x.com/pvergadia/status/2097200054499176672) · [完整证据与版权说明](details/i-used-gpt-6-astra-to-create-a-3d-website-that-breaks-176672.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-create-a-3d-website-that-breaks-176672/video-0bf7563fe2a0.webm)
 
 ---
 
@@ -1010,7 +1063,7 @@ prototype me a full Microduck
 
 **模型:** GPT-6 Astra · **引擎:** 原始来源未注明 · **Prompt 类型:** 逐字原文
 
-**来源:** Ronin · [完整证据与版权说明](details/everyone-is-using-gpt-6-astra-to-make-games-i-had-it-354155.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/everyone-is-using-gpt-6-astra-to-make-games-i-had-it-354155/video-83276eb68915.webm)
+**来源:** Ronin · [▶ X 原帖](https://x.com/DeRonin_/status/2096567918859354155) · [完整证据与版权说明](details/everyone-is-using-gpt-6-astra-to-make-games-i-had-it-354155.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/everyone-is-using-gpt-6-astra-to-make-games-i-had-it-354155/video-83276eb68915.webm)
 
 ---
 
@@ -1050,7 +1103,7 @@ GPT-6 Astra 连续运行 8h 的成果（还在继续制作影片中……
 
 **模型:** GPT-6 Astra · **引擎:** 原始来源未注明 · **Prompt 类型:** 逐字原文
 
-**来源:** -Zho- · [完整证据与版权说明](details/gpt-6-astra-8h-093076.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-8h-093076/video-647498695b35.webm)
+**来源:** -Zho- · [▶ X 原帖](https://x.com/ZHO_ZHO_ZHO/status/2096195128927093076) · [完整证据与版权说明](details/gpt-6-astra-8h-093076.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-8h-093076/video-647498695b35.webm)
 
 ---
 
@@ -1073,7 +1126,7 @@ I asked GPT-6 Astra to build a complete CAD/CAM/MES system so our clients can qu
 
 **模型:** GPT-6 Astra · **引擎:** 原始来源未注明 · **Prompt 类型:** 作者明确陈述
 
-**来源:** Alfonso Tamés · [完整证据与版权说明](details/i-asked-gpt-6-astra-to-build-a-complete-cad-cam-mes-112766.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-a-complete-cad-cam-mes-112766/video-bd0fb53ca6ea.webm)
+**来源:** Alfonso Tamés · [▶ X 原帖](https://x.com/alfonsotames/status/2096698742439112766) · [完整证据与版权说明](details/i-asked-gpt-6-astra-to-build-a-complete-cad-cam-mes-112766.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-a-complete-cad-cam-mes-112766/video-bd0fb53ca6ea.webm)
 
 ---
 
@@ -1096,7 +1149,7 @@ I asked @openai GPT 6 Astra to create 3d printable model of Cybertruck.
 
 **模型:** GPT-6 Astra · **引擎:** 原始来源未注明 · **Prompt 类型:** 作者明确陈述
 
-**来源:** Sergeant Patel · [完整证据与版权说明](details/i-asked-openai-gpt-6-astra-to-create-3d-printable-model-of-194118.md)
+**来源:** Sergeant Patel · [▶ X 原帖](https://x.com/sgtpatel/status/2096685771688194118) · [完整证据与版权说明](details/i-asked-openai-gpt-6-astra-to-create-3d-printable-model-of-194118.md)
 
 ---
 
@@ -1119,7 +1172,7 @@ I told it to use computer use in Fusion 360.
 
 **模型:** GPT-6 Astra · **引擎:** 原始来源未注明 · **Prompt 类型:** 作者明确陈述
 
-**来源:** Daniel Griesser · [完整证据与版权说明](details/i-had-my-touch-of-agi-moment-yesterday-216790.md)
+**来源:** Daniel Griesser · [▶ X 原帖](https://x.com/DanielGri/status/2096852983468216790) · [完整证据与版权说明](details/i-had-my-touch-of-agi-moment-yesterday-216790.md)
 
 ---
 
@@ -1142,7 +1195,7 @@ I used GPT-6 Astra to create a 3D website that pulls apart the humanoid anatomy 
 
 **模型:** GPT-6 Astra · **引擎:** 原始来源未注明 · **Prompt 类型:** 作者明确陈述
 
-**来源:** Michelle Sun · [完整证据与版权说明](details/i-used-gpt-6-astra-to-create-a-3d-website-that-pulls-896065.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-create-a-3d-website-that-pulls-896065/video-b31e2a966eca.webm)
+**来源:** Michelle Sun · [▶ X 原帖](https://x.com/michellelsun/status/2097064000806896065) · [完整证据与版权说明](details/i-used-gpt-6-astra-to-create-a-3d-website-that-pulls-896065.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-create-a-3d-website-that-pulls-896065/video-b31e2a966eca.webm)
 
 ---
 
@@ -1165,7 +1218,7 @@ I used GPT-6 Astra to create a 3D website that pulls apart the humanoid anatomy 
 
 **模型:** GPT-6 Astra · **引擎:** 原始来源未注明 · **Prompt 类型:** 逐字原文
 
-**来源:** die · [完整证据与版权说明](details/1-1-r-type-541488.md)
+**来源:** die · [▶ X 原帖](https://x.com/die2000/status/2096101876735541488) · [完整证据与版权说明](details/1-1-r-type-541488.md)
 
 ---
 
@@ -1190,7 +1243,7 @@ make an intro video of 30-60s showing nice visuals (maybe the 3d of the car)? an
 
 **模型:** GPT-6 Astra · **引擎:** 原始来源未注明 · **Prompt 类型:** 逐字原文
 
-**来源:** Dan ⚡️ · [完整证据与版权说明](details/1-shotted-this-w-gpt-6-astra-964963.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/1-shotted-this-w-gpt-6-astra-964963/video-90bce189147d.webm)
+**来源:** Dan ⚡️ · [▶ X 原帖](https://x.com/d4m1n/status/2096258259459964963) · [完整证据与版权说明](details/1-shotted-this-w-gpt-6-astra-964963.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/1-shotted-this-w-gpt-6-astra-964963/video-90bce189147d.webm)
 
 ---
 
@@ -1213,7 +1266,7 @@ For complex elements like statues, I asked it to use Image Gen skill first to cr
 
 **模型:** GPT-6 Astra · **引擎:** 原始来源未注明 · **Prompt 类型:** 作者明确陈述
 
-**来源:** Tiago Antunes · [完整证据与版权说明](details/a-trick-that-improved-my-3d-results-with-gpt-6-astra-a-373286.md)
+**来源:** Tiago Antunes · [▶ X 原帖](https://x.com/tiagomanel/status/2096920387896373286) · [完整证据与版权说明](details/a-trick-that-improved-my-3d-results-with-gpt-6-astra-a-373286.md)
 
 ---
 
@@ -1237,7 +1290,7 @@ We ended up with an addictive Super Heavy catch game built around SpaceX’s Lou
 
 **模型:** GPT-6 Astra · **引擎:** 原始来源未注明 · **Prompt 类型:** 作者明确陈述
 
-**来源:** KD101 · [完整证据与版权说明](details/agi-is-here-381458.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/agi-is-here-381458/video-5f57315ebe71.webm)
+**来源:** KD101 · [▶ X 原帖](https://x.com/KushDaddyOG101/status/2097076033564381458) · [完整证据与版权说明](details/agi-is-here-381458.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/agi-is-here-381458/video-5f57315ebe71.webm)
 
 ---
 
@@ -1260,7 +1313,7 @@ GPT-6 Astraとblenderで街を作ってみた！
 
 **模型:** GPT-6 Astra · **引擎:** 原始来源未注明 · **Prompt 类型:** 来源明确陈述
 
-**来源:** MiraMusic · [完整证据与版权说明](details/ai-006358.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/ai-006358/video-f79ef2247a15.webm)
+**来源:** MiraMusic · [▶ X 原帖](https://x.com/MiraMusic_AI/status/2096441679847006358) · [完整证据与版权说明](details/ai-006358.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/ai-006358/video-f79ef2247a15.webm)
 
 ---
 
@@ -1283,7 +1336,7 @@ Asked GPT-6 Astra to build an interactive 3D visualization of a V8 engine.
 
 **模型:** GPT-6 Astra · **引擎:** 原始来源未注明 · **Prompt 类型:** 来源明确陈述
 
-**来源:** Dhruv · [完整证据与版权说明](details/asked-gpt-6-astra-to-build-an-interactive-3d-visualization-of-a-028703.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-build-an-interactive-3d-visualization-of-a-028703/video-75942cdd7848.webm)
+**来源:** Dhruv · [▶ X 原帖](https://x.com/HeyDhruvv/status/2096441229341028703) · [完整证据与版权说明](details/asked-gpt-6-astra-to-build-an-interactive-3d-visualization-of-a-028703.md) · [播放视频](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-build-an-interactive-3d-visualization-of-a-028703/video-75942cdd7848.webm)
 
 ---
 

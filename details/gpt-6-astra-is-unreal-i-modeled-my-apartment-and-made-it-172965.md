@@ -13,8 +13,8 @@ GPT 6 Astra is unreal. I modeled my apartment and made it the map of FPS game
 - **Category:** Game Engines
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Suleyman Dolaev
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Suleyman Dolaev · [Original Post on X](https://x.com/suleymandolaev/status/2097059667931172965)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

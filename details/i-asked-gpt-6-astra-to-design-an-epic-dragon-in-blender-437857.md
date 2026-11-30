@@ -13,8 +13,8 @@ I asked GPT-6 Astra to design an epic dragon in Blender and gave it creative fre
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Edward Noyola
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Edward Noyola · [Original Post on X](https://x.com/edwartnoyola/status/2096134057331437857)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

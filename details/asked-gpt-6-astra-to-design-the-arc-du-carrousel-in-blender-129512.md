@@ -13,8 +13,8 @@ Asked GPT-6 Astra to design the Arc du Carrousel in Blender and it literally pul
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Arthur Bouffard
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Arthur Bouffard · [Original Post on X](https://x.com/arthurbfrd/status/2095849062545129512)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

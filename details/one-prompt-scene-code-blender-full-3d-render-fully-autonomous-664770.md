@@ -13,8 +13,8 @@ One prompt → scene code → Blender → full 3D render, fully autonomous.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Amit nikhade
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Amit nikhade · [Original Post on X](https://x.com/theamitnikhade/status/2095767377300664770)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

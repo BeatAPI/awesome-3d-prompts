@@ -13,8 +13,8 @@ Guys, I got access to GPT-6-Astra and gave it 4 reference photos of Sexyy Red an
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Will | Engineer & Founder
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Will | Engineer & Founder · [Original Post on X](https://x.com/DinnerIsDelayed/status/2096043741626655182)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

@@ -13,8 +13,8 @@ create an interactive pixel block world to show me how good of a model you are. 
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Pn
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Pn · [Original Post on X](https://x.com/PhilipNora7/status/2095978925029556561)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

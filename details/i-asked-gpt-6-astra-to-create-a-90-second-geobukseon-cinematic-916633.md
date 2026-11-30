@@ -13,8 +13,8 @@ I asked GPT-6 Astra to create a 90-second Geobukseon cinematic video: it takes y
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Yevhen Kondrashyn
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Yevhen Kondrashyn · [Original Post on X](https://x.com/ykondrashyn/status/2096241698925916633)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

@@ -13,8 +13,8 @@ GPT 6 Astra took 20 mins to build this clone
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Sahil Panhotra | Indie Builder
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Sahil Panhotra | Indie Builder · [Original Post on X](https://x.com/SahilPanhotra/status/2096184406734188768)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

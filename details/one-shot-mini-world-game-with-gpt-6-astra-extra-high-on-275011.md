@@ -13,8 +13,8 @@ One-shot mini world game with gpt-6 Astra Extra High on Codex. Here is the promp
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Weijian Zhang
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Weijian Zhang · [Original Post on X](https://x.com/weijianzhang_/status/2096641728497275011)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

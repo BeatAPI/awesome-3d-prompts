@@ -13,8 +13,8 @@ Goddamn, GPT-6 Astra is something really Astraordinary
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** The Bugged Dev
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** The Bugged Dev · [Original Post on X](https://x.com/thebuggeddev/status/2096141728487178503)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

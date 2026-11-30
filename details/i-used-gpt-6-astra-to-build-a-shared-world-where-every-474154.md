@@ -13,8 +13,8 @@ I used GPT-6 Astra to build a shared world where every encounter leaves a trace.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Brandon Powers
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Brandon Powers · [Original Post on X](https://x.com/bpowtweets/status/2097153938818474154)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

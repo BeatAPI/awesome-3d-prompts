@@ -13,8 +13,8 @@ I asked GPT 6 Astra to compose a piano melody and build a 3D pianist to play it
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Leon Lin
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Leon Lin · [Original Post on X](https://x.com/LexnLin/status/2096166277849239804)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

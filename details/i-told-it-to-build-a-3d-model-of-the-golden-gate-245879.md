@@ -13,8 +13,8 @@ I told it to build a 3D model of the Golden Gate Bridge
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** John Rodrigues
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** John Rodrigues · [Original Post on X](https://x.com/john_rodrigues_/status/2096664695168245879)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

@@ -13,8 +13,8 @@ I asked Chat GPT 6 Astra to make me a Zelda video game, the result is mesmerizin
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Enrajé
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Enrajé · [Original Post on X](https://x.com/enraje/status/2096964523118739953)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

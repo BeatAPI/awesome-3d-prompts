@@ -13,8 +13,8 @@ Asked GPT-6 Astra to build The City Above in Three.js.
 - **Category:** Game Engines
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Pankaj Kumar
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Pankaj Kumar · [Original Post on X](https://x.com/pankajkumar_dev/status/2096795601828536826)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

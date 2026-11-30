@@ -13,8 +13,8 @@ gave GPT-6 Astra .aiff audio file containing a dog barking and asked it to recon
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Denis Shiryaev 💙💛
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Denis Shiryaev 💙💛 · [Original Post on X](https://x.com/literallydenis/status/2095989219390844985)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

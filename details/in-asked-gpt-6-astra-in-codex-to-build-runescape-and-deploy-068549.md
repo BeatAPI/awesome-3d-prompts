@@ -13,8 +13,8 @@ In asked GPT-6 Astra in Codex to build RuneScape and deploy it to a ChatGPT Site
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Rohan Varma
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Rohan Varma · [Original Post on X](https://x.com/TheRohanVarma/status/2096744577332068549)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

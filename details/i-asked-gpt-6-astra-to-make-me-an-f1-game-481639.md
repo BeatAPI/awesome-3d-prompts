@@ -13,8 +13,8 @@ I asked GPT-6 Astra to make me an F1 game.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** CHOI
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** CHOI · [Original Post on X](https://x.com/arrakis_ai/status/2097124880999481639)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

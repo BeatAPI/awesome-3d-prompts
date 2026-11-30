@@ -13,8 +13,8 @@ i gave GPT 6 ASTRA one prompt. it used blender on my mac and made this in 15 min
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Kerem
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Kerem · [Original Post on X](https://x.com/kerobt/status/2096034774020190506)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

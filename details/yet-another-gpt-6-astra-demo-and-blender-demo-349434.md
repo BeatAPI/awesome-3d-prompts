@@ -13,8 +13,8 @@ Yet another GPT 6 Astra demo and blender demo.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Sarang Borude
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Sarang Borude · [Original Post on X](https://x.com/doomdave/status/2096335588727349434)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

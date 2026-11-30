@@ -13,8 +13,8 @@ I asked GPT 6 Astra created a render of Silo in blender
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Pallav Agarwal
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Pallav Agarwal · [Original Post on X](https://x.com/pallavmac/status/2096640904132014390)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

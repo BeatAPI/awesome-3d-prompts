@@ -13,8 +13,8 @@ I gave GPT-6 Astra one prompt: build a playable 3D Persepolis.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Hossein H.
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Hossein H. · [Original Post on X](https://x.com/made_by_hossein/status/2096454262817534111)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

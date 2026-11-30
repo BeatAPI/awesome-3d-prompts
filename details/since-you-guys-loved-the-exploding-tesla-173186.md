@@ -13,8 +13,8 @@ since you guys loved the exploding tesla..
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** ashe
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** ashe · [Original Post on X](https://x.com/ashebytes/status/2096221988763173186)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

@@ -13,8 +13,8 @@ I asked GPT-6 Astra to create a fighting game character that is 'skillful' and '
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** yumi!
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** yumi! · [Original Post on X](https://x.com/yumigoeszoomi/status/2096793546003239093)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

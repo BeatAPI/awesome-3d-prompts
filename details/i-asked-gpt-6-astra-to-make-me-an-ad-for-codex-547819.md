@@ -13,8 +13,8 @@ I asked GPT-6 Astra to make me an ad for codex micro in OpenAI style.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** bluedev
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** bluedev · [Original Post on X](https://x.com/blueemi99/status/2097031518715547819)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

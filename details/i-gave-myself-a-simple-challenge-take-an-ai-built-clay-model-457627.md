@@ -13,8 +13,8 @@ I gave myself a simple challenge: take an AI-built clay model and turn it into f
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** roman
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** roman · [Original Post on X](https://x.com/Nozelcode/status/2097006404582457627)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

@@ -13,8 +13,8 @@ This is probably the most beautiful thing I’ve made with GPT-6 Astra so far, T
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Iam_
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Iam_ · [Original Post on X](https://x.com/SPAC89/status/2096661221164351839)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

@@ -13,8 +13,8 @@ GPT 6 Astra first blender Impressions.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Conor Dart
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Conor Dart · [Original Post on X](https://x.com/Conor_D_Dart/status/2096125193580113957)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

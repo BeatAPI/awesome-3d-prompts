@@ -13,8 +13,8 @@
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Servicer Of Software
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Servicer Of Software · [Original Post on X](https://x.com/nickaldn/status/2096595129108930871)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

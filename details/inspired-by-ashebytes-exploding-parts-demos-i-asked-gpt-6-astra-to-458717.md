@@ -13,8 +13,8 @@ inspired by @ashebytes exploding parts demos, I asked GPT-6 Astra to design and 
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Majid Manzarpour
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Majid Manzarpour · [Original Post on X](https://x.com/majidmanzarpour/status/2096740827179458717)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

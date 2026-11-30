@@ -22,7 +22,7 @@ It gave me exact rebuilt in breathtaking 3D in a single prompt.
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Source-stated
 
-**Source:** Choblin · [Full evidence and rights notes](../details/asked-gpt-6-astra-to-recreate-the-titanic-s-final-night-290438.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-recreate-the-titanic-s-final-night-290438/video-d4475127aac0.webm)
+**Source:** Choblin · [▶ Original X Post](https://x.com/choblin29/status/2096490252865290438) · [Full evidence and rights notes](../details/asked-gpt-6-astra-to-recreate-the-titanic-s-final-night-290438.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-recreate-the-titanic-s-final-night-290438/video-d4475127aac0.webm)
 
 ---
 
@@ -46,7 +46,7 @@ It built this in Blender.
 
 **Model:** GPT-6 Astra · **Engine:** Blender · **Prompt fidelity:** Source-stated
 
-**Source:** Schmul Rosenzweig · [Full evidence and rights notes](../details/gave-gpt-6-astra-a-watch-photo-it-built-this-in-blender-997618.md)
+**Source:** Schmul Rosenzweig · [▶ Original X Post](https://x.com/Golfrrr69/status/2096670690912997618) · [Full evidence and rights notes](../details/gave-gpt-6-astra-a-watch-photo-it-built-this-in-blender-997618.md)
 
 ---
 
@@ -69,7 +69,7 @@ Starting from a four-angle reference image, we built a clean, textured and anima
 
 **Model:** GPT-6 Astra · **Engine:** Blender · **Prompt fidelity:** Creator-stated
 
-**Source:** Xen Studios · [Full evidence and rights notes](../details/gpt-6-astra-higgsfield-blender-cinema-4d-a-new-era-for-product-397560.md)
+**Source:** Xen Studios · [▶ Original X Post](https://x.com/XenStudiosUK/status/2097064044146397560) · [Full evidence and rights notes](../details/gpt-6-astra-higgsfield-blender-cinema-4d-a-new-era-for-product-397560.md)
 
 ---
 
@@ -93,7 +93,7 @@ It opens blender, researches the map, builds it accurately and gives me some bas
 
 **Model:** GPT-6 Astra · **Engine:** Blender · **Prompt fidelity:** Creator-stated
 
-**Source:** JeffDraws · [Full evidence and rights notes](../details/i-asked-gpt-6-astra-to-model-the-starting-village-from-xenogears-627798.md)
+**Source:** JeffDraws · [▶ Original X Post](https://x.com/JeffDraws/status/2096380719572627798) · [Full evidence and rights notes](../details/i-asked-gpt-6-astra-to-model-the-starting-village-from-xenogears-627798.md)
 
 ---
 
@@ -116,7 +116,7 @@ I created this 3D motion for a website.
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Creator-stated
 
-**Source:** Dmitry🍀 | AI Visuals · [Full evidence and rights notes](../details/i-created-this-3d-motion-for-a-website-650198.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-created-this-3d-motion-for-a-website-650198/video-06ee2762197d.webm)
+**Source:** Dmitry🍀 | AI Visuals · [▶ Original X Post](https://x.com/DmitryEdit/status/2096918983647650198) · [Full evidence and rights notes](../details/i-created-this-3d-motion-for-a-website-650198.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-created-this-3d-motion-for-a-website-650198/video-06ee2762197d.webm)
 
 ---
 
@@ -139,7 +139,7 @@ I used GPT-6 Astra to create a 3D website that breaks down how Michelangelo carv
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Creator-stated
 
-**Source:** Priyanka Vergadia · [Full evidence and rights notes](../details/i-used-gpt-6-astra-to-create-a-3d-website-that-breaks-176672.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-create-a-3d-website-that-breaks-176672/video-0bf7563fe2a0.webm)
+**Source:** Priyanka Vergadia · [▶ Original X Post](https://x.com/pvergadia/status/2097200054499176672) · [Full evidence and rights notes](../details/i-used-gpt-6-astra-to-create-a-3d-website-that-breaks-176672.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-create-a-3d-website-that-breaks-176672/video-0bf7563fe2a0.webm)
 
 ---
 
@@ -162,7 +162,7 @@ Then I asked ChatGPT to make a flythrough of the 3D model for a game video.
 
 **Model:** GPT-6 Astra · **Engine:** Blender · **Prompt fidelity:** Creator-stated
 
-**Source:** Artem Vysotsky · [Full evidence and rights notes](../details/in-august-2022-before-chatgpt-ai-scared-me-605581.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/in-august-2022-before-chatgpt-ai-scared-me-605581/video-5a582150ae9c.webm)
+**Source:** Artem Vysotsky · [▶ Original X Post](https://x.com/avysotsky/status/2096453673530605581) · [Full evidence and rights notes](../details/in-august-2022-before-chatgpt-ai-scared-me-605581.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/in-august-2022-before-chatgpt-ai-scared-me-605581/video-5a582150ae9c.webm)
 
 ---
 
@@ -185,7 +185,7 @@ Build an interactive 3D exploded-view visualization of a modern smartphone. Sepa
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Verbatim
 
-**Source:** Zaira Laraib · [Full evidence and rights notes](../details/since-everyone-s-making-insane-stuff-with-gpt-6-astra-694556.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/since-everyone-s-making-insane-stuff-with-gpt-6-astra-694556/video-e413c82ba51d.webm)
+**Source:** Zaira Laraib · [▶ Original X Post](https://x.com/zairalaraib_/status/2096685163111694556) · [Full evidence and rights notes](../details/since-everyone-s-making-insane-stuff-with-gpt-6-astra-694556.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/since-everyone-s-making-insane-stuff-with-gpt-6-astra-694556/video-e413c82ba51d.webm)
 
 ---
 
@@ -208,7 +208,7 @@ I asked it to build a playable 3D driving game in a single HTML file.
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Creator-stated
 
-**Source:** Ricardo M. | AI & No-Code · [Full evidence and rights notes](../details/testing-openai-s-gpt-6-astra-in-chatgpt-work-033434.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/testing-openai-s-gpt-6-astra-in-chatgpt-work-033434/video-8612335d29b7.webm)
+**Source:** Ricardo M. | AI & No-Code · [▶ Original X Post](https://x.com/IamRicardoML/status/2096069303523033434) · [Full evidence and rights notes](../details/testing-openai-s-gpt-6-astra-in-chatgpt-work-033434.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/testing-openai-s-gpt-6-astra-in-chatgpt-work-033434/video-8612335d29b7.webm)
 
 ---
 
@@ -231,6 +231,6 @@ To test GPT-6 Astra, I created an interactive 3D assembly demo of the Tesla Mode
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Creator-stated
 
-**Source:** Benlee星球观察室 · [Full evidence and rights notes](../details/to-test-gpt-6-astra-i-created-an-interactive-3d-assembly-demo-622064.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/to-test-gpt-6-astra-i-created-an-interactive-3d-assembly-demo-622064/video-8627b669364e.webm)
+**Source:** Benlee星球观察室 · [▶ Original X Post](https://x.com/Bennydury/status/2096797928698622064) · [Full evidence and rights notes](../details/to-test-gpt-6-astra-i-created-an-interactive-3d-assembly-demo-622064.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/to-test-gpt-6-astra-i-created-an-interactive-3d-assembly-demo-622064/video-8627b669364e.webm)
 
 ---

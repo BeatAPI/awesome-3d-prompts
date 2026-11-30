@@ -13,8 +13,8 @@ I asked GPT-6 Astra to upgrade my basic 3D browser experiment
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Simone Andreotti
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Simone Andreotti · [Original Post on X](https://x.com/Simone_dev_com/status/2096961692693623244)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

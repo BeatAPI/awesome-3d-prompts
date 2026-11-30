@@ -13,8 +13,8 @@ GPT-6 Astra is insane.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Coin Shot ☁️
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Coin Shot ☁️ · [Original Post on X](https://x.com/CoinSh0t/status/2095898303019856230)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

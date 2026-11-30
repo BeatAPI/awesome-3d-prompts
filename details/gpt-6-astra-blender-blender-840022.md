@@ -13,8 +13,8 @@ GPT-6 Astra（最高）で、太陽系とスイフト・タットル彗星のモ
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** 加藤 治 / KATO Osamu @ AltairLLC★ 🐈🐈
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** 加藤 治 / KATO Osamu @ AltairLLC★ 🐈🐈 · [Original Post on X](https://x.com/AltairLLC/status/2096508317241840022)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

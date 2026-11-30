@@ -13,8 +13,8 @@ I rendered Rajbana Vihar (Buddhist Temple) in 3D using GPT-6 Astra.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Arik Chakma
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Arik Chakma · [Original Post on X](https://x.com/imarikchakma/status/2096860641420263791)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

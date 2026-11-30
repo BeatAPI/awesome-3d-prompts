@@ -13,8 +13,8 @@ Okay, this is genuinely impressive.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Emanuel AOF
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Emanuel AOF · [Original Post on X](https://x.com/Emanuel_Andre7/status/2096528986390085696)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

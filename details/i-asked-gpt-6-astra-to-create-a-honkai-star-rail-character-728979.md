@@ -13,8 +13,8 @@ I asked GPT-6 Astra to create a Honkai Star Rail character, and the results are 
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Wurmplize
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Wurmplize · [Original Post on X](https://x.com/Wurmplize/status/2097236088754728979)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

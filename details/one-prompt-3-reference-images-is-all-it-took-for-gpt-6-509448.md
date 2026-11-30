@@ -13,8 +13,8 @@ One prompt + 3 reference images is all it took for GPT-6 Astra to build this ins
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Mitch🦖
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Mitch🦖 · [Original Post on X](https://x.com/mitch_7w/status/2096606704972509448)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

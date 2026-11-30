@@ -13,8 +13,8 @@ tested OpenAI's new GPT-6 Astra for free via @silennai platform (platform . xpla
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** MotionViz
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** MotionViz · [Original Post on X](https://x.com/Motion_Viz/status/2096155883122413946)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

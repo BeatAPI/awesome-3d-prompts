@@ -13,8 +13,8 @@
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Sparky
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Sparky · [Original Post on X](https://x.com/Reagent_Sparky/status/2097093863966122272)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

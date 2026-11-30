@@ -13,8 +13,8 @@ GPT-6 AstraとBlenderで初めて「レム」を作ってみたよ〜 @thsottiau
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** cid kagenou (e/acc)
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** cid kagenou (e/acc) · [Original Post on X](https://x.com/cidkagenou_eacc/status/2097112476693459239)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

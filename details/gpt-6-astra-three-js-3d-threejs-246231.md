@@ -13,8 +13,8 @@ GPT-6 Astra + Three.js ，只使用简单的提示词就构建了一个3D解谜�
 - **Category:** Web 3D
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Steve的花园儿
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Steve的花园儿 · [Original Post on X](https://x.com/TvWoo/status/2096505740643246231)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

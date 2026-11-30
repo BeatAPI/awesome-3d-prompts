@@ -13,8 +13,8 @@ GPT-6 Astraえぐい
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Nano(ナノ)
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Nano(ナノ) · [Original Post on X](https://x.com/Dstudio_ai/status/2096420704636019105)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

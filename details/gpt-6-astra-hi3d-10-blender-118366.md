@@ -13,8 +13,8 @@ GPT-6 Astraで、Hi3Dで作って10万ポリゴンにリダクションした馬
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** 新清士@AIコンテンツ開発者
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** 新清士@AIコンテンツ開発者 · [Original Post on X](https://x.com/kiyoshi_shin/status/2096663033452118366)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

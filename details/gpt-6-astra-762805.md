@@ -13,8 +13,8 @@ GPT-6 Astraであっという間にゲームが完成！🎮
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** SSSS.CRYPTOMAN⚡️AI
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** SSSS.CRYPTOMAN⚡️AI · [Original Post on X](https://x.com/SSSS_CRYPTOMAN/status/2096248797873762805)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

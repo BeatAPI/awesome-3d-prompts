@@ -13,8 +13,8 @@ Gpt-6 Astra so far has been a delight to use
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Denis Spirin
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Denis Spirin · [Original Post on X](https://x.com/den_spirin/status/2095963199069692398)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

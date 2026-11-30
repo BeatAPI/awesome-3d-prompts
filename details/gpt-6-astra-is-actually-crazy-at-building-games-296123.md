@@ -13,8 +13,8 @@ GPT-6 Astra is actually crazy at building games
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Bero.x1
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Bero.x1 · [Original Post on X](https://x.com/berrockx1/status/2095956053431296123)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

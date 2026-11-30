@@ -13,8 +13,8 @@ This is my first "Holy Shit" moment with GPT-6 Astra
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** tony
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** tony · [Original Post on X](https://x.com/tonyBflako/status/2097147556274823369)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

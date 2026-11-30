@@ -13,8 +13,8 @@ GPT-6 Astra just took on the exact same @threejs  Ramayana inspired prompt I use
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Build Fast with AI
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Build Fast with AI · [Original Post on X](https://x.com/BuildFastWithAI/status/2096150942894948547)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

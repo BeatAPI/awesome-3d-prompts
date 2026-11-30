@@ -13,8 +13,8 @@ I gave it one of the prompts I sell on Gumroad, asking it to create a complete b
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Givros
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Givros · [Original Post on X](https://x.com/givros/status/2096149823216898445)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

@@ -13,8 +13,8 @@ I built a city in orbit with GPT-6 Astra and Blender.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** abed
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** abed · [Original Post on X](https://x.com/cxk4r4/status/2096790889968570627)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

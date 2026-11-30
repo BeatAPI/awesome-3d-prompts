@@ -13,8 +13,8 @@
 - **Category:** Game Engines
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Ran.627
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Ran.627 · [Original Post on X](https://x.com/Nin19536/status/2097163153276796943)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

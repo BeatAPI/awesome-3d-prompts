@@ -13,8 +13,8 @@ wtf i told gpt-6 astra to make a photorealistic 3d model of ur mom
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** bloomy btw !! 🌸
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** bloomy btw !! 🌸 · [Original Post on X](https://x.com/yungcontent/status/2096664538708054375)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

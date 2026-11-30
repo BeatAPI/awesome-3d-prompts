@@ -13,8 +13,8 @@ I made an alien stealth game inspired by games like Splinter Cell, the Batman: A
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Kaleb E.
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Kaleb E. · [Original Post on X](https://x.com/sleazer74/status/2097218512376811819)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

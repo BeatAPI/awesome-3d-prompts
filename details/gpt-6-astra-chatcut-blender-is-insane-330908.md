@@ -13,8 +13,8 @@ GPT-6 Astra + ChatCut + Blender is insane.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** ChatCut
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** ChatCut · [Original Post on X](https://x.com/chatcutapp/status/2096925943575330908)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

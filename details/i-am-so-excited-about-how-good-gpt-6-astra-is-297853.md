@@ -13,8 +13,8 @@ I am so excited about how good GPT-6 Astra is
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Ryan Caldwell
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Ryan Caldwell · [Original Post on X](https://x.com/RyanCaldwelll/status/2095889665425297853)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

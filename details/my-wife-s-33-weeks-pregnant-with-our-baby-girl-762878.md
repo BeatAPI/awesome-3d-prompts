@@ -13,8 +13,8 @@ My wife's 33 weeks pregnant with our baby girl.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Liam Colclough
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Liam Colclough · [Original Post on X](https://x.com/Liam2307/status/2097061152454762878)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

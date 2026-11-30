@@ -13,8 +13,8 @@ Create a visually spectacular, highly polished 3D Sonic the Hedgehog vertical sl
 - **Category:** Game Engines
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** AiBattle
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** AiBattle · [Original Post on X](https://x.com/AiBattle_/status/2096056285896536086)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

@@ -13,8 +13,8 @@ SOMEBODY ASKED GPT-6 ASTRA FOR AN ANATOMY SITE AND GOT 2,234 SEPARATELY MODELED 
 - **Category:** Web 3D
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** slash1s
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** slash1s · [Original Post on X](https://x.com/slash1sol/status/2096951082685493515)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

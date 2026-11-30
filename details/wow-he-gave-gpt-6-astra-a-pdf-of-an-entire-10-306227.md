@@ -13,8 +13,8 @@ wow... He gave GPT-6 Astra a PDF of an entire 10-acre estate…
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Agent Native
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Agent Native · [Original Post on X](https://x.com/agentnative_/status/2097089225510306227)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

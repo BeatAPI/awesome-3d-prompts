@@ -13,8 +13,8 @@ I used GPT-6 Astra to create a 3D website that breaks down how Michelangelo carv
 - **Category:** Product Visualization
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Priyanka Vergadia
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Priyanka Vergadia · [Original Post on X](https://x.com/pvergadia/status/2097200054499176672)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

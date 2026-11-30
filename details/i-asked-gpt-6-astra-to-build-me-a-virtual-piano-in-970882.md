@@ -13,8 +13,8 @@ I asked GPT-6 Astra to build me a virtual piano in Three.js
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Dana C
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Dana C · [Original Post on X](https://x.com/Dana_CRN/status/2096629414414970882)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

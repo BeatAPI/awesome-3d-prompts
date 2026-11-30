@@ -13,8 +13,8 @@ create a weird scene that def isnt in the game
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Wade Zhou
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Wade Zhou · [Original Post on X](https://x.com/wade_zhou/status/2096702586141200729)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

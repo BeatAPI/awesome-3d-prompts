@@ -13,8 +13,8 @@ Asked GPT-6 Astra to build an interactive 3D visualization of a V8 engine.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Dhruv
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Dhruv · [Original Post on X](https://x.com/HeyDhruvv/status/2096441229341028703)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

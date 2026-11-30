@@ -13,8 +13,8 @@ Asked GPT-6 Astra to recreate the Titanic’s final night
 - **Category:** Product Visualization
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Choblin
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Choblin · [Original Post on X](https://x.com/choblin29/status/2096490252865290438)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

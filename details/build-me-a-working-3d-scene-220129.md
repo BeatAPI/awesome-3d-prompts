@@ -13,8 +13,8 @@ build me a working 3D scene
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Danylo Fedorenko
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Danylo Fedorenko · [Original Post on X](https://x.com/Kinzf2121/status/2097009469016220129)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

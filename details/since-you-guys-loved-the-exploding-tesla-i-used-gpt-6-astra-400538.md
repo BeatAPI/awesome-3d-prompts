@@ -13,8 +13,8 @@ Since you guys loved the exploding Tesla… I used GPT-6 Astra to build a 3D web
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Cyber Leaks
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Cyber Leaks · [Original Post on X](https://x.com/Mohd_Jishan0/status/2096423862288400538)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

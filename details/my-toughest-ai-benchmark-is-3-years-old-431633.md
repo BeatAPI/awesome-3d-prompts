@@ -13,8 +13,8 @@ My toughest AI benchmark is 3 years old
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** imoutoftokens
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** imoutoftokens · [Original Post on X](https://x.com/imoutoftokensFR/status/2096713852314431633)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

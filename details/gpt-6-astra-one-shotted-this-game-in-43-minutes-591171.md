@@ -13,8 +13,8 @@ GPT-6 ASTRA ONE-SHOTTED THIS GAME IN 43 MINUTES.
 - **Category:** Web 3D
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** ZEUS⚡️
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** ZEUS⚡️ · [Original Post on X](https://x.com/zeuuss_01/status/2096337879173591171)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

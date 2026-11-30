@@ -13,8 +13,8 @@ GPT-6 Astraさん...僕は「ガチャ演出作って」って言っただけな
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** ギガビット@ゲームつくるひと
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** ギガビット@ゲームつくるひと · [Original Post on X](https://x.com/gigabit_million/status/2096094717989867681)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

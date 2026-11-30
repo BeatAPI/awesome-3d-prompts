@@ -13,8 +13,8 @@ I asked to GPT-6 Astra build a racing game inspired on Slingshot Racing, and thi
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Héctor Heredia
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Héctor Heredia · [Original Post on X](https://x.com/JHereM/status/2097064964859035759)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

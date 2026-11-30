@@ -13,8 +13,8 @@ I recreated Townscaper with GPT-6 Astra using @threejs  on @happycapyai
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Min Zhou
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Min Zhou · [Original Post on X](https://x.com/fMinZhou/status/2096923632920572296)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

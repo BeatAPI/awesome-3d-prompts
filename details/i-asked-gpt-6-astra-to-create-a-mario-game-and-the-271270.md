@@ -13,8 +13,8 @@ I asked GPT-6 Astra to create a Mario game, and the results are stunning!
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Charlotte 🏳️‍⚧️
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Charlotte 🏳️‍⚧️ · [Original Post on X](https://x.com/CherryCharIotte/status/2097081641940271270)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

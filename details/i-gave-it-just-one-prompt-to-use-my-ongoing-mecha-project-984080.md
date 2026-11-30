@@ -13,8 +13,8 @@ I gave it just one prompt to use my ongoing mecha project and build a pacific ri
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Aniket J
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Aniket J · [Original Post on X](https://x.com/aniketjart/status/2096019868713984080)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

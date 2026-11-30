@@ -13,8 +13,8 @@ Build a new 3D city scene for me. I want several type of buildings (diff heights
 - **Category:** Game Engines
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Andrew Walko
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Andrew Walko · [Original Post on X](https://x.com/AndrewWalko/status/2095987508475834641)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

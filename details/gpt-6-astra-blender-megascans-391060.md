@@ -13,8 +13,8 @@ GPT-6 AstraでのBlenderモデリングが、劇流行りしてますが、そ�
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Michiyoshi Shirota
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Michiyoshi Shirota · [Original Post on X](https://x.com/onihachi/status/2096778157999391060)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

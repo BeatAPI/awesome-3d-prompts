@@ -37,8 +37,12 @@ test('generated details surface every result with stable public media links', as
     if (item.result.video_public_url) {
       assert.match(detail, new RegExp(item.result.video_public_url.replaceAll('.', '\\.')));
     }
-    assert.doesNotMatch(detail, /https:\/\/x\.com\//);
     assert.match(detail, /BeatAPI Media/);
+    const withoutCodeBlocks = detail.replace(/~~~~text[\s\S]*?~~~~/g, '');
+    const externalLinks = [...withoutCodeBlocks.matchAll(/(?:href="|src="|\]\()(https?:\/\/[^)"'\s>]+)/g)].map((m) => m[1]);
+    for (const url of externalLinks) {
+      assert.match(url, /^https:\/\/(?:media\.beatapi\.io|beatapi\.io|github\.com\/BeatAPI|beatapi\.github\.io|x\.com)\//, `Unexpected third-party link: ${url}`);
+    }
   }
   assert.match(readme, /Featured 36/);
   const catalog = await readFile(new URL('catalog/README.md', root), 'utf8');

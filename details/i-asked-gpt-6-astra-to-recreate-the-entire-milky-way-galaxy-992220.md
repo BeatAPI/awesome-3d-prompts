@@ -13,8 +13,8 @@ I asked GPT-6 Astra to recreate the entire Milky Way galaxy down to the atomic l
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Tanishq (tk)
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Tanishq (tk) · [Original Post on X](https://x.com/tanishqk/status/2096010132991992220)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

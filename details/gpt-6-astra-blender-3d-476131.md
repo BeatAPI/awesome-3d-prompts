@@ -13,8 +13,8 @@ GPT-6 AstraでBlender 3D制作をおためし中
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** 布留川英一 / Hidekazu Furukawa
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** 布留川英一 / Hidekazu Furukawa · [Original Post on X](https://x.com/npaka123/status/2096367013652476131)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

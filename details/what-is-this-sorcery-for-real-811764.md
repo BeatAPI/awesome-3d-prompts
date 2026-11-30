@@ -13,8 +13,8 @@ What is this sorcery, for real?
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Pixlosopher 🔺🔸🔳
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Pixlosopher 🔺🔸🔳 · [Original Post on X](https://x.com/pixlosopher/status/2096446843420811764)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

@@ -13,8 +13,8 @@ You know I had to do it!!
 - **Category:** Web 3D
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Gonçalo Canhoto 🇵🇹
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Gonçalo Canhoto 🇵🇹 · [Original Post on X](https://x.com/goncalo_canhoto/status/2096298425914450021)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

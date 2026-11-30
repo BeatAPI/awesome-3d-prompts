@@ -13,8 +13,8 @@ I asked GPT-6 Astra to build an entire city in Blender.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Loofy
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Loofy · [Original Post on X](https://x.com/Loofyb0i/status/2095941061390573621)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

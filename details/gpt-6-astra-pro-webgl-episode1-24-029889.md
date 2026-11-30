@@ -13,8 +13,8 @@
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** 野生の男
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** 野生の男 · [Original Post on X](https://x.com/yasei_no_otoko/status/2095975195312029889)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

@@ -13,8 +13,8 @@ GPT-6 Astraに「ブラウザで動くクロノ・トリガー風のゲーム作
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** セカヤサ@AI×Web制作💻小林 秀樹
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** セカヤサ@AI×Web制作💻小林 秀樹 · [Original Post on X](https://x.com/hideki_climax/status/2096269008505053683)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

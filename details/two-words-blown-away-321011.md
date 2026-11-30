@@ -13,8 +13,8 @@ Two words: Blown. Away.
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Aesther
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Aesther · [Original Post on X](https://x.com/AestherML/status/2097028209271321011)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

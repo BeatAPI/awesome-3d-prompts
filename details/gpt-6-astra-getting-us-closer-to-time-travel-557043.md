@@ -13,8 +13,8 @@ GPT-6 Astra getting us closer to time travel
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Manish Gawali
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Manish Gawali · [Original Post on X](https://x.com/Gradient_Manish/status/2096750611165557043)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

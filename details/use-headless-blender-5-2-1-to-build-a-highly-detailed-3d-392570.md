@@ -13,8 +13,8 @@ use headless Blender 5.2.1 to build a highly detailed 3d model of the mech based
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Vatroslav Vrbanić
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Vatroslav Vrbanić · [Original Post on X](https://x.com/vatro_vrbanic/status/2095975726558392570)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

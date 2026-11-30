@@ -13,8 +13,8 @@ I made an interactive dumpling feast🥟
 - **Category:** Web 3D
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Gürsel Günacar
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Gürsel Günacar · [Original Post on X](https://x.com/mech_eng_dev/status/2096019217698967809)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

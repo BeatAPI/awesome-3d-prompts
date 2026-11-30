@@ -13,8 +13,8 @@ GPT-6 Astra + Higgsfield + Blender + Cinema 4D = a new era for product visualiza
 - **Category:** Product Visualization
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Xen Studios
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Xen Studios · [Original Post on X](https://x.com/XenStudiosUK/status/2097064044146397560)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

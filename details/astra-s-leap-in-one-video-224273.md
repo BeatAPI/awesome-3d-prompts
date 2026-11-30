@@ -13,8 +13,8 @@ Astra’s leap, in one video.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** 谢世杰｜AI游民
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** 谢世杰｜AI游民 · [Original Post on X](https://x.com/world_0618/status/2096960373136224273)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

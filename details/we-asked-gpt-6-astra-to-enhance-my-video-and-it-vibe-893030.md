@@ -13,8 +13,8 @@ we asked GPT-6 Astra to enhance my video and it vibe-coded this viral-looking mo
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Higgsfield AI 🧩
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Higgsfield AI 🧩 · [Original Post on X](https://x.com/higgsfield_ai/status/2096487610973893030)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

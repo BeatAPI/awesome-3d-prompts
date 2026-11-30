@@ -13,8 +13,8 @@
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Modengsir AI
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Modengsir AI · [Original Post on X](https://x.com/ModengSir/status/2097227942501954009)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

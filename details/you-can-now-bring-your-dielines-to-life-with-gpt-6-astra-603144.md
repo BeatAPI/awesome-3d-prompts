@@ -13,8 +13,8 @@ you can now bring your dielines to life with GPT 6 Astra
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Salma
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Salma · [Original Post on X](https://x.com/Salmaaboukarr/status/2096612394281603144)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

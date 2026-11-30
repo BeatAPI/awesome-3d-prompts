@@ -13,8 +13,8 @@ GPT-6 Astra got one prompt and came back with an A380 sitting inside Blender.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Rina
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Rina · [Original Post on X](https://x.com/irinatoxi/status/2095991176411119919)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

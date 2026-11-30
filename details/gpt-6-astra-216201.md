@@ -13,8 +13,8 @@ GPT 6 Astra やばいな…
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** 結パパ
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** 結パパ · [Original Post on X](https://x.com/Yuupapa_free/status/2096432585111216201)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

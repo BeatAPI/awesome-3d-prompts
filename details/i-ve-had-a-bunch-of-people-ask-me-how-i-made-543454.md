@@ -13,8 +13,8 @@ I've had a bunch of people ask me how I made this
 - **Category:** Game Engines
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Adam Lyttle
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Adam Lyttle · [Original Post on X](https://x.com/adamlyttleapps/status/2096558995494543454)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

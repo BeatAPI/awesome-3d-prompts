@@ -13,8 +13,8 @@ Someone told GPT-6 Astra to recreate CS2 in Three.js with basically one prompt
 - **Category:** Web 3D
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** CS2 Files
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** CS2 Files · [Original Post on X](https://x.com/cs2files/status/2096526852097749494)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

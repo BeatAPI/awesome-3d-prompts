@@ -13,8 +13,8 @@ Hi Friends, for my first project created with GPT-6 Astra, I built the entire ci
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** synabreu
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** synabreu · [Original Post on X](https://x.com/synabreu/status/2096557555086725159)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

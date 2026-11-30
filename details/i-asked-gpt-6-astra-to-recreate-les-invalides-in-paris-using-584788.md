@@ -13,8 +13,8 @@ I asked GPT-6 Astra to recreate Les Invalides in Paris using Blender, then bring
 - **Category:** Game Engines
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Emmanuel Guillo
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Emmanuel Guillo · [Original Post on X](https://x.com/emmanuelguillo/status/2096265936294584788)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

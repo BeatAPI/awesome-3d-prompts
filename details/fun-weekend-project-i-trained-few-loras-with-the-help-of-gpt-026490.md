@@ -13,8 +13,8 @@ fun weekend project, i trained few LoRAs with the help of GPT-6 Astra for H3 Max
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Ege Beşe
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Ege Beşe · [Original Post on X](https://x.com/egebese/status/2096638827595026490)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

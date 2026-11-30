@@ -13,8 +13,8 @@ I told GPT-6 Astra that I was working on a train video game in Unreal Engine and
 - **Category:** Game Engines
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Franco
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Franco · [Original Post on X](https://x.com/sir_franco_/status/2096793896906830124)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

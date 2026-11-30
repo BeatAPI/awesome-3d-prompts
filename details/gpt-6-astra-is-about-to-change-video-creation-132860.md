@@ -13,8 +13,8 @@ GPT-6 Astra is about to change video creation.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Renoise
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Renoise · [Original Post on X](https://x.com/renoiseai/status/2096926989018132860)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

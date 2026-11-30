@@ -13,8 +13,8 @@ GPT-6 Astra is incredible at 3D animation.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Yigit Kirca
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Yigit Kirca · [Original Post on X](https://x.com/kircastudio/status/2096933468257054754)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

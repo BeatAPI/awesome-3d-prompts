@@ -13,8 +13,8 @@
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Diego | AI 🚀 - e/acc
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Diego | AI 🚀 - e/acc · [Original Post on X](https://x.com/diegocabezas01/status/2096363788517663147)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

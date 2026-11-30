@@ -8,6 +8,13 @@ try {
 } catch {
   multimodelCases = [];
 }
+let interactiveDemos = [];
+try {
+  interactiveDemos = JSON.parse(await readFile(new URL('data/interactive-3d.json', root), 'utf8'));
+} catch {
+  interactiveDemos = [];
+}
+const PAGES_URL = 'https://beatapi.github.io/awesome-3d-prompts/';
 const detailsDir = new URL('details/', root);
 const multimodelDetailsDir = new URL('details/multimodel/', root);
 const catalogDir = new URL('catalog/', root);
@@ -119,6 +126,35 @@ function formatLikes(n = 0) {
   return `♥ ${n}`;
 }
 
+function renderInteractiveSection(language) {
+  if (!interactiveDemos.length) return '';
+  const isZh = language === 'zh';
+  const rows = [];
+  for (let i = 0; i < interactiveDemos.length; i += 3) {
+    const chunk = interactiveDemos.slice(i, i + 3);
+    const tds = chunk.map((d) => {
+      const title = isZh ? (d.titleZh || d.title) : d.title;
+      const summary = isZh ? (d.summaryZh || d.summary) : d.summary;
+      const imgUrl = d.mediaUrl || d.localPreview;
+      return `<td width="33%" valign="top">\n<a href="${escapeHtml(d.demoUrl)}"><img src="${escapeHtml(imgUrl)}" alt="${escapeHtml(title)}" width="100%"></a><br>\n<b><a href="${escapeHtml(d.demoUrl)}">${escapeHtml(title)}</a></b><br>\n<sub>${escapeHtml(d.modelLabel)} · ${isZh ? '浏览器直接旋转交互' : 'Live 3D Orbit'}</sub><br>\n<sub>${escapeHtml(summary)}</sub><br>\n<sub><a href="${escapeHtml(d.demoUrl)}"><b>🧊 ${isZh ? '点击直接把玩 3D' : 'Open Live 3D'}</b></a> · <a href="${PAGES_URL}?prompt=${escapeHtml(d.slug)}"><b>✨ ${isZh ? '免费 Prompt' : 'Free Prompt'}</b></a></sub>\n</td>`;
+    });
+    while (tds.length < 3) tds.push('<td width="33%" valign="top"></td>');
+    rows.push(`<tr>\n${tds.join('\n')}\n</tr>`);
+  }
+  return [
+    isZh
+      ? `## 🧊 点开即玩：${interactiveDemos.length} 个浏览器实时 3D 交互场景（BeatAPI 3D Lab）`
+      : `## 🧊 Live Interactive 3D Demos in Your Browser (${interactiveDemos.length} Self-Hosted Scenes)`,
+    '',
+    isZh
+      ? `无需安装、不跳外站，点击任意卡片即可在 **[BeatAPI 3D Lab](${PAGES_URL})** 中拖拽旋转、缩放并免费复制 Prompt：`
+      : `Drag to orbit, scroll to zoom, and copy every prompt for free in **[BeatAPI 3D Lab](${PAGES_URL})** — hosted on GitHub Pages with previews on \`media.beatapi.io\`:`,
+    '',
+    `<table>\n${rows.join('\n')}\n</table>`,
+    '',
+  ].join('\n');
+}
+
 function renderMultimodelSection(language) {
   if (!multimodelCases.length) return '';
   const isZh = language === 'zh';
@@ -130,12 +166,12 @@ function renderMultimodelSection(language) {
   ];
   const out = [
     isZh
-      ? `## 🔥 多模型高赞 3D 精选（新增 ${multimodelCases.length} 条自托管案例）`
-      : `## 🔥 High-Heat Multi-Model 3D Showcases (+${multimodelCases.length} Self-Hosted Cases)`,
+      ? `## 🔥 多模型高赞 3D 精选（新增 ${multimodelCases.length} 条 · media.beatapi.io 托管）`
+      : `## 🔥 High-Heat Multi-Model 3D Showcases (+${multimodelCases.length} Cases on media.beatapi.io)`,
     '',
     isZh
-      ? '除下方 306 条 GPT-6 Astra 完整归档外，以下精选来自 **Claude Fable 5.2、GPT-6.2 Astra、Gemini 4 Neon/Carbon、Claude Opus 5.5** 的高赞 3D 作品；所有预览图均自托管在本仓库 `./assets/multimodel-previews/`，零外部图床与聚合站链接。'
-      : 'Alongside the 306 verified GPT-6 Astra cases below, we curated high-engagement 3D demos across **Claude Fable 5.2, GPT-6.2 Astra, Gemini 4 Neon/Carbon, and Claude Opus 5.5**. Every preview is self-hosted in `./assets/multimodel-previews/` with zero third-party links.',
+      ? '除下方 306 条 GPT-6 Astra 完整归档外，以下精选来自 **Claude Fable 5.2、GPT-6.2 Astra、Gemini 4 Neon/Carbon、Claude Opus 5.5** 的高赞 3D 作品；所有预览图均托管在 `media.beatapi.io`，保留原 X 帖溯源且不跳其他第三方网站。'
+      : 'Alongside the 306 verified GPT-6 Astra cases below, we curated high-engagement 3D demos across **Claude Fable 5.2, GPT-6.2 Astra, Gemini 4 Neon/Carbon, and Claude Opus 5.5**. All previews are hosted on `media.beatapi.io` with original X post attribution and zero third-party aggregator redirects.',
     '',
   ];
   for (const g of groups) {
@@ -149,8 +185,10 @@ function renderMultimodelSection(language) {
         const title = isZh ? (item.titleZh || item.title) : item.title;
         const likes = formatLikes(item.likes);
         const detailHref = `./details/multimodel/${item.slug}.md`;
+        const imgUrl = item.mediaUrl || item.localPreview;
+        const xLink = item.tweetUrl ? ` · <a href="${escapeHtml(item.tweetUrl)}">${isZh ? '▶ X 原帖' : '▶ X Post'}</a>` : '';
         const meta = [item.author, likes, (item.engines || []).slice(0, 2).join(' · ')].filter(Boolean).join(' · ');
-        return `<td width="33%" valign="top">\n<a href="${detailHref}"><img src="${escapeHtml(item.localPreview)}" alt="${escapeHtml(title)}" width="100%"></a><br>\n<a href="${detailHref}"><strong>${escapeHtml(title)}</strong></a><br>\n<sub>${escapeHtml(meta)}</sub><br>\n<a href="${detailHref}">${isZh ? '查看提示词与说明' : 'View prompt & notes'}</a>\n</td>`;
+        return `<td width="33%" valign="top">\n<a href="${detailHref}"><img src="${escapeHtml(imgUrl)}" alt="${escapeHtml(title)}" width="100%"></a><br>\n<a href="${detailHref}"><strong>${escapeHtml(title)}</strong></a><br>\n<sub>${escapeHtml(meta)}${xLink}</sub><br>\n<a href="${detailHref}"><b>✨ ${isZh ? '免费查看 Prompt' : 'Free Prompt & Notes'}</b></a>\n</td>`;
       });
       while (tds.length < 3) tds.push('<td width="33%" valign="top"></td>');
       rows.push(`<tr>\n${tds.join('\n')}\n</tr>`);
@@ -198,7 +236,7 @@ function gallery(language, values = featuredPrompts, detailPrefix = 'details') {
           '',
           `**${labels.model}:** ${item.model.label} · **${labels.engine}:** ${engines} · **${labels.fidelity}:** ${fidelity}`,
           '',
-          `**${labels.source}:** ${item.source.author.name} · [${labels.detail}](${detailPrefix}/${item.slug}.md)${item.result.video_public_url ? ` · [${language === 'zh' ? '播放视频' : 'Watch WebM'}](${item.result.video_public_url})` : ''}`,
+          `**${labels.source}:** ${item.source.author.name}${item.source.url?.startsWith('https://x.com/') ? ` · [${language === 'zh' ? '▶ X 原帖' : '▶ Original X Post'}](${item.source.url})` : ''} · [${labels.detail}](${detailPrefix}/${item.slug}.md)${item.result.video_public_url ? ` · [${language === 'zh' ? '播放视频' : 'Watch WebM'}](${item.result.video_public_url})` : ''}`,
           '',
           '---',
           '',
@@ -223,10 +261,11 @@ function buildReadme(language) {
     '',
     labels.description,
     '',
-    `**[${labels.browse}](${galleryUrl})** · **[${labels.api}](${apiUrl})** · **[${labels.language}](${alternateReadme})** · **[${labels.contribute}](https://github.com/BeatAPI/awesome-3d-prompts/issues/new?template=prompt.yml)**`,
+    `**[${labels.browse}](${galleryUrl})** · **[🧊 ${language === 'zh' ? '在线 3D 交互实验室' : 'Live 3D Interactive Lab'}](${PAGES_URL})** · **[${labels.api}](${apiUrl})** · **[${labels.language}](${alternateReadme})** · **[${labels.contribute}](https://github.com/BeatAPI/awesome-3d-prompts/issues/new?template=prompt.yml)**`,
     '',
     labels.stats,
     '',
+    renderInteractiveSection(language),
     `## ${labels.explore}`,
     '',
     categoryNavigation(language),
@@ -357,7 +396,7 @@ const modelApiMap = {
 };
 
 for (const item of multimodelCases) {
-  const relImg = `../../${item.localPreview.replace(/^\.\//, '')}`;
+  const imgUrl = item.mediaUrl || `../../${item.localPreview.replace(/^\.\//, '')}`;
   const apiUrl = `${modelApiMap[item.modelId] || 'https://beatapi.io/model'}?utm_source=github&utm_medium=detail&utm_campaign=awesome-3d-prompts`;
   const mmBody = [
     '<!-- Generated by scripts/generate.mjs. -->',
@@ -365,12 +404,12 @@ for (const item of multimodelCases) {
     `# ${item.title}`,
     '',
     ...(item.titleZh && item.titleZh !== item.title ? [`> ${item.titleZh}`, ''] : []),
-    `<img src="${relImg}" alt="${escapeHtml(item.title)}" width="860" />`,
+    `<img src="${imgUrl}" alt="${escapeHtml(item.title)}" width="860" />`,
     '',
     `- **Model:** ${item.modelLabel}`,
     `- **Engine / Stack:** ${(item.engines || []).join(' + ')}`,
     ...(item.likes ? [`- **Community Heat:** ${formatLikes(item.likes)}`] : []),
-    `- **Creator Credit:** ${item.author}`,
+    `- **Creator Credit:** ${item.author}${item.tweetUrl ? ` · [Original Post on X](${item.tweetUrl})` : ''}`,
     '',
     ...(item.summary ? ['## Summary', '', item.summary, ''] : []),
     '## Prompt / Creator Notes',
@@ -427,8 +466,8 @@ for (const item of prompts) {
     `- **Category:** ${copy.en.categories[item.category]}`,
     `- **Prompt fidelity:** ${fidelity}`,
     `- **Source checked:** ${item.verification.verified_at}`,
-    `- **Creator Credit:** ${item.source.author.name}`,
-    `- **Rights:** ${item.rights.status}; self-hosted preview and prompt retain creator attribution`,
+    `- **Creator Credit:** ${item.source.author.name}${item.source.url?.startsWith('https://x.com/') ? ` · [Original Post on X](${item.source.url})` : ''}`,
+    `- **Rights:** ${item.rights.status}; self-hosted preview on \`media.beatapi.io\` and prompt retain creator attribution`,
     '',
     '## Prompt',
     '',

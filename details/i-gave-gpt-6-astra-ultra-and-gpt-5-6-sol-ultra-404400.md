@@ -13,8 +13,8 @@ i gave GPT-6 Astra Ultra and GPT-5.6 Sol Ultra the exact same prompt to build a 
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Disperatti
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Disperatti · [Original Post on X](https://x.com/arthurdisper/status/2096019292433404400)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

@@ -13,8 +13,8 @@ GPT-6 Astra looks ready to shake up the game industry.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Neurobin
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Neurobin · [Original Post on X](https://x.com/bbfu0382/status/2095772780692447578)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

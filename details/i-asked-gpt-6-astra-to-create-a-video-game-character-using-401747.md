@@ -13,8 +13,8 @@ I asked GPT-6 Astra to create a video game character using computer use, then we
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Acrid from Risk of Rain 2
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Acrid from Risk of Rain 2 · [Original Post on X](https://x.com/ACRIDDOGGO/status/2096940861376401747)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

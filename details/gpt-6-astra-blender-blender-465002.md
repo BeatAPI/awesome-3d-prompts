@@ -13,8 +13,8 @@ GPT-6 Astraでスチームパンク系の都市をBlenderで作ってみた。�
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** 新清士@AIコンテンツ開発者
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** 新清士@AIコンテンツ開発者 · [Original Post on X](https://x.com/kiyoshi_shin/status/2096959037963465002)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

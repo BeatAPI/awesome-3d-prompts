@@ -13,8 +13,8 @@ OpenAIのCodex開発者が公開した、
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** すぐる | ChatGPTガチ勢 𝕏
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** すぐる | ChatGPTガチ勢 𝕏 · [Original Post on X](https://x.com/SuguruKun_ai/status/2096121723783688597)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

@@ -13,8 +13,8 @@ GPT-6 Astra is insane.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** P.MAC🌬️
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** P.MAC🌬️ · [Original Post on X](https://x.com/pcmac_hq/status/2096593423213978072)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

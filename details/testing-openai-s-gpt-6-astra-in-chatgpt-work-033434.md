@@ -13,8 +13,8 @@ Testing @OpenAI’s GPT-6 Astra in ChatGPT Work.
 - **Category:** Product Visualization
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Ricardo M. | AI & No-Code
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Ricardo M. | AI & No-Code · [Original Post on X](https://x.com/IamRicardoML/status/2096069303523033434)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

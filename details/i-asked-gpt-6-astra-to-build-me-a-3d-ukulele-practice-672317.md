@@ -13,8 +13,8 @@ I asked GPT-6 Astra to build me a 3D ukulele practice room with Three.js.
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Peter
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Peter · [Original Post on X](https://x.com/Peter05704721/status/2096425300565672317)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

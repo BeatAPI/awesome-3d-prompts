@@ -13,8 +13,8 @@ I used GPT-6 Astra to create a 3D website that pulls apart the humanoid anatomy 
 - **Category:** CAD & 3D Printing
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Michelle Sun
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Michelle Sun · [Original Post on X](https://x.com/michellelsun/status/2097064000806896065)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

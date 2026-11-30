@@ -13,8 +13,8 @@ someone built this entire 3D city scene in Unity with one prompt to GPT-6 Astra
 - **Category:** Game Engines
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** rewind
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** rewind · [Original Post on X](https://x.com/rewind02/status/2096660367489298509)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

@@ -13,8 +13,8 @@ GPT-6 Astra just built a playable Pokémon Tibia in the browser with ONE prompt
 - **Category:** Web 3D
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Gabriel Dutra
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Gabriel Dutra · [Original Post on X](https://x.com/gabrielgdutra/status/2096713342731600240)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

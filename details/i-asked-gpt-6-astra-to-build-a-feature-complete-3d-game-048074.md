@@ -13,8 +13,8 @@ I asked GPT-6 Astra to build a feature-complete 3D game from scratch with no oth
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** DevGuyRash
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** DevGuyRash · [Original Post on X](https://x.com/DevGuyRash/status/2096340625126048074)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

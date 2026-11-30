@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Procedural Alpine Terrain 3D Mesh — BeatAPI Interactive 3D Gallery</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#050814;color:#eef2ff;font-family:Inter,system-ui,-apple-system,sans-serif;overflow:hidden;height:100vh;display:flex;flex-direction:column}
+  .top{height:48px;background:rgba(9,13,26,.95);border-bottom:1px solid rgba(148,163,184,.18);display:flex;align-items:center;justify-content:space-between;padding:0 14px;gap:10px;z-index:10;flex-shrink:0}
+  .brand{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700}
+  .brand a{color:#c7d2fe;text-decoration:none}
+  .pill{font-size:11px;padding:3px 8px;border-radius:999px;background:rgba(99,102,241,.22);border:1px solid rgba(129,140,248,.4);color:#c7d2fe}
+  .acts{display:flex;gap:8px;align-items:center}
+  .btn{font-size:12px;font-weight:600;padding:6px 11px;border-radius:8px;text-decoration:none;border:1px solid rgba(148,163,184,.28);color:#e2e8f0;background:rgba(30,41,59,.75);cursor:pointer;white-space:nowrap}
+  .btn-p{background:linear-gradient(135deg,#6366f1,#06b6d4);border:none;color:#fff}
+  .wrap{position:relative;flex:1;overflow:hidden}
+  canvas{width:100%;height:100%;display:block;cursor:grab}
+  canvas:active{cursor:grabbing}
+  .ctrl{position:absolute;top:14px;left:14px;display:flex;gap:8px;flex-wrap:wrap;z-index:5}
+  .hint{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);background:rgba(15,23,42,.82);border:1px solid rgba(148,163,184,.22);padding:6px 14px;border-radius:999px;font-size:12px;color:#cbd5e1;white-space:nowrap;pointer-events:none}
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="brand">
+    <a href="https://beatapi.github.io/awesome-3d-prompts/">← BeatAPI 3D Lab</a>
+    <span>|</span>
+    <span>Procedural Alpine Terrain 3D Mesh</span>
+    <span class="pill">Gemini 4 Neon</span>
+  </div>
+  <div class="acts">
+    <a class="btn" href="https://beatapi.github.io/awesome-3d-prompts/?prompt=demo-fractal-terrain-3d">✨ Free Prompt</a>
+    <a class="btn btn-p" href="https://beatapi.io/gemini-4-neon-api?utm_source=github&utm_medium=3d_demo&utm_campaign=awesome-3d-prompts" target="_blank" rel="noopener">Run with BeatAPI →</a>
+  </div>
+</div>
+<div class="wrap">
+  <div class="ctrl"><button class="btn" id="btnSeed">New Terrain Seed</button><button class="btn" id="btnWire">Toggle Wireframe</button></div>
+  <canvas id="c"></canvas>
+  <div class="hint">Drag to rotate mountain mesh · Scroll to zoom · Generate new seeds live</div>
+</div>
+<script>
+const c = document.getElementById('c'), ctx = c.getContext('2d');
+function fit(){ c.width = c.clientWidth * devicePixelRatio; c.height = c.clientHeight * devicePixelRatio; ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0); }
+addEventListener('resize', fit); fit();
+let yaw = 0.55, pitch = 0.42, zoom = 1.0, drag = false, lx = 0, ly = 0, autoSpin = true;
+c.addEventListener('mousedown', e => { drag = true; lx = e.clientX; ly = e.clientY; autoSpin = false; });
+addEventListener('mouseup', () => drag = false);
+addEventListener('mousemove', e => {
+  if (!drag) return;
+  yaw += (e.clientX - lx) * 0.008;
+  pitch = Math.max(-1.25, Math.min(1.25, pitch + (e.clientY - ly) * 0.008));
+  lx = e.clientX; ly = e.clientY;
+});
+c.addEventListener('wheel', e => { e.preventDefault(); zoom = Math.max(0.45, Math.min(2.4, zoom * (e.deltaY > 0 ? 0.92 : 1.08))); }, {passive:false});
+function project(x, y, z) {
+  const cy = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch);
+  const rx = x * cy - z * sy, rz = x * sy + z * cy;
+  const ry = y * cp - rz * sp, rz2 = y * sp + rz * cp + 6.5 / zoom;
+  const f = Math.min(c.clientWidth, c.clientHeight) * 0.9;
+  if (rz2 <= 0.2) return null;
+  return { x: c.clientWidth/2 + rx * f / rz2, y: c.clientHeight/2 - ry * f / rz2, z: rz2, s: f / rz2 };
+}
+
+let seed = 1.7, wire = false;
+document.getElementById('btnSeed').onclick = () => { seed += 2.3; buildMesh(); };
+document.getElementById('btnWire').onclick = () => { wire = !wire; };
+const N = 26;
+let grid = [];
+function hfn(x, z) {
+  const r = Math.hypot(x, z);
+  const v = Math.sin(x*1.4 + seed)*Math.cos(z*1.3 - seed)*0.65 + Math.sin((x+z)*2.1 + seed*2)*0.25 + Math.cos(r*2.2 - seed)*0.3;
+  return Math.max(-0.25, v * Math.max(0.15, 1 - r*0.24));
+}
+function buildMesh() {
+  grid = [];
+  for (let i=0;i<=N;i++) {
+    const row = [];
+    for (let j=0;j<=N;j++) {
+      const x = (i/N - 0.5) * 4.8, z = (j/N - 0.5) * 4.8;
+      row.push({ x, y: hfn(x,z), z });
+    }
+    grid.push(row);
+  }
+}
+buildMesh();
+function loop() {
+  if (autoSpin) yaw += 0.004;
+  ctx.fillStyle = '#060c1a'; ctx.fillRect(0, 0, c.clientWidth, c.clientHeight);
+  const quads = [];
+  for (let i=0;i<N;i++) for (let j=0;j<N;j++) {
+    const a=grid[i][j], b=grid[i+1][j], d=grid[i+1][j+1], e=grid[i][j+1];
+    const pa=project(a.x,a.y,a.z), pb=project(b.x,b.y,b.z), pd=project(d.x,d.y,d.z), pe=project(e.x,e.y,e.z);
+    if (!pa||!pb||!pd||!pe) continue;
+    const avgY = (a.y+b.y+d.y+e.y)/4, avgZ = (pa.z+pb.z+pd.z+pe.z)/4;
+    quads.push({ pts:[pa,pb,pd,pe], avgY, avgZ });
+  }
+  quads.sort((a,b) => b.avgZ - a.avgZ);
+  quads.forEach(q => {
+    const h = q.avgY;
+    let col = h < -0.18 ? '#0ea5e9' : h < 0.08 ? '#10b981' : h < 0.42 ? '#64748b' : '#f8fafc';
+    ctx.beginPath(); ctx.moveTo(q.pts[0].x,q.pts[0].y); ctx.lineTo(q.pts[1].x,q.pts[1].y); ctx.lineTo(q.pts[2].x,q.pts[2].y); ctx.lineTo(q.pts[3].x,q.pts[3].y); ctx.closePath();
+    if (!wire) { ctx.fillStyle = col; ctx.fill(); }
+    ctx.strokeStyle = wire ? col : 'rgba(15,23,42,0.35)'; ctx.lineWidth = wire ? 1.2 : 0.7; ctx.stroke();
+  });
+  requestAnimationFrame(loop);
+}
+loop();
+
+</script>
+</body>
+</html>

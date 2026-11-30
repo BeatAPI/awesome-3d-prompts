@@ -13,8 +13,8 @@
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** SuSu_酥酥👅
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** SuSu_酥酥👅 · [Original Post on X](https://x.com/NFT_Chen/status/2096933995271557598)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

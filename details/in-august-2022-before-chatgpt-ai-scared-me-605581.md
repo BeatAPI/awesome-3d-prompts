@@ -13,8 +13,8 @@ In August 2022, before ChatGPT, AI scared me.
 - **Category:** Product Visualization
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Artem Vysotsky
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Artem Vysotsky · [Original Post on X](https://x.com/avysotsky/status/2096453673530605581)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

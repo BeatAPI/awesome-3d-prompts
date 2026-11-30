@@ -13,8 +13,8 @@ I had early access to GPT-6 Astra and it's maybe the most insane model I've expe
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Max Weinbach
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Max Weinbach · [Original Post on X](https://x.com/mweinbach/status/2095596127286366501)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

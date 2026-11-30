@@ -13,8 +13,8 @@ Create a stylish, interactive 3D scene of a pelican riding a bicycle, and displa
 - **Category:** Web 3D
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** AI Builder Club
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** AI Builder Club · [Original Post on X](https://x.com/aibuilderclub_/status/2096213850383331489)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

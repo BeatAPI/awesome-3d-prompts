@@ -13,8 +13,8 @@ One prompt just turned a Space Shuttle reference into a Blender shot that looks 
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Rina
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Rina · [Original Post on X](https://x.com/irinatoxi/status/2096278988687569008)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

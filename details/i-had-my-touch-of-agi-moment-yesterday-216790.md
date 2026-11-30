@@ -13,8 +13,8 @@ I had my “touch of AGI” moment yesterday.
 - **Category:** CAD & 3D Printing
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Daniel Griesser
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Daniel Griesser · [Original Post on X](https://x.com/DanielGri/status/2096852983468216790)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

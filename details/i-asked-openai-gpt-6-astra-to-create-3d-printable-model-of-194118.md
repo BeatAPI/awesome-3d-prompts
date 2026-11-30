@@ -13,8 +13,8 @@ I asked @openai GPT 6 Astra to create 3d printable model of Cybertruck.
 - **Category:** CAD & 3D Printing
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Sergeant Patel
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Sergeant Patel · [Original Post on X](https://x.com/sgtpatel/status/2096685771688194118)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

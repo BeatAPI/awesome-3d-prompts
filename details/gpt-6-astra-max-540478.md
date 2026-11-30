@@ -13,8 +13,8 @@ GPT-6 Astra Max!
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Prompt Case
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Prompt Case · [Original Post on X](https://x.com/HiltonMisia/status/2096907617117540478)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

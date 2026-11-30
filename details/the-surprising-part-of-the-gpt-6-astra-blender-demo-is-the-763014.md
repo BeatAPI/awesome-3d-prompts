@@ -13,8 +13,8 @@ The surprising part of the GPT 6 Astra Blender demo is the workflow, not the bac
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** nomad
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** nomad · [Original Post on X](https://x.com/nomadfr3ak/status/2096627356194763014)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

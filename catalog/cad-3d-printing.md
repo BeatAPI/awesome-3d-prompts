@@ -21,7 +21,7 @@ prototype me a full Microduck
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Verbatim
 
-**Source:** Ronin · [Full evidence and rights notes](../details/everyone-is-using-gpt-6-astra-to-make-games-i-had-it-354155.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/everyone-is-using-gpt-6-astra-to-make-games-i-had-it-354155/video-83276eb68915.webm)
+**Source:** Ronin · [▶ Original X Post](https://x.com/DeRonin_/status/2096567918859354155) · [Full evidence and rights notes](../details/everyone-is-using-gpt-6-astra-to-make-games-i-had-it-354155.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/everyone-is-using-gpt-6-astra-to-make-games-i-had-it-354155/video-83276eb68915.webm)
 
 ---
 
@@ -61,7 +61,7 @@ GPT-6 Astra 连续运行 8h 的成果（还在继续制作影片中……
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Verbatim
 
-**Source:** -Zho- · [Full evidence and rights notes](../details/gpt-6-astra-8h-093076.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-8h-093076/video-647498695b35.webm)
+**Source:** -Zho- · [▶ Original X Post](https://x.com/ZHO_ZHO_ZHO/status/2096195128927093076) · [Full evidence and rights notes](../details/gpt-6-astra-8h-093076.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-8h-093076/video-647498695b35.webm)
 
 ---
 
@@ -84,7 +84,7 @@ I asked GPT-6 Astra to build a complete CAD/CAM/MES system so our clients can qu
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Creator-stated
 
-**Source:** Alfonso Tamés · [Full evidence and rights notes](../details/i-asked-gpt-6-astra-to-build-a-complete-cad-cam-mes-112766.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-a-complete-cad-cam-mes-112766/video-bd0fb53ca6ea.webm)
+**Source:** Alfonso Tamés · [▶ Original X Post](https://x.com/alfonsotames/status/2096698742439112766) · [Full evidence and rights notes](../details/i-asked-gpt-6-astra-to-build-a-complete-cad-cam-mes-112766.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-a-complete-cad-cam-mes-112766/video-bd0fb53ca6ea.webm)
 
 ---
 
@@ -107,7 +107,7 @@ I asked @openai GPT 6 Astra to create 3d printable model of Cybertruck.
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Creator-stated
 
-**Source:** Sergeant Patel · [Full evidence and rights notes](../details/i-asked-openai-gpt-6-astra-to-create-3d-printable-model-of-194118.md)
+**Source:** Sergeant Patel · [▶ Original X Post](https://x.com/sgtpatel/status/2096685771688194118) · [Full evidence and rights notes](../details/i-asked-openai-gpt-6-astra-to-create-3d-printable-model-of-194118.md)
 
 ---
 
@@ -130,7 +130,7 @@ I told it to use computer use in Fusion 360.
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Creator-stated
 
-**Source:** Daniel Griesser · [Full evidence and rights notes](../details/i-had-my-touch-of-agi-moment-yesterday-216790.md)
+**Source:** Daniel Griesser · [▶ Original X Post](https://x.com/DanielGri/status/2096852983468216790) · [Full evidence and rights notes](../details/i-had-my-touch-of-agi-moment-yesterday-216790.md)
 
 ---
 
@@ -153,7 +153,7 @@ I used GPT-6 Astra to create a 3D website that pulls apart the humanoid anatomy 
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Creator-stated
 
-**Source:** Michelle Sun · [Full evidence and rights notes](../details/i-used-gpt-6-astra-to-create-a-3d-website-that-pulls-896065.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-create-a-3d-website-that-pulls-896065/video-b31e2a966eca.webm)
+**Source:** Michelle Sun · [▶ Original X Post](https://x.com/michellelsun/status/2097064000806896065) · [Full evidence and rights notes](../details/i-used-gpt-6-astra-to-create-a-3d-website-that-pulls-896065.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-create-a-3d-website-that-pulls-896065/video-b31e2a966eca.webm)
 
 ---
 
@@ -177,6 +177,6 @@ The model is schematic, not manufacturing CAD.
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Creator-stated
 
-**Source:** Feraser · [Full evidence and rights notes](../details/this-is-not-a-3d-render-it-is-a-working-four-stroke-786884.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/this-is-not-a-3d-render-it-is-a-working-four-stroke-786884/video-d4c6ffa4b38a.webm)
+**Source:** Feraser · [▶ Original X Post](https://x.com/Feraser8/status/2097227711680786884) · [Full evidence and rights notes](../details/this-is-not-a-3d-render-it-is-a-working-four-stroke-786884.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/this-is-not-a-3d-render-it-is-a-working-four-stroke-786884/video-d4c6ffa4b38a.webm)
 
 ---

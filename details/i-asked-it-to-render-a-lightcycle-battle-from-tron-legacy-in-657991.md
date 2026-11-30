@@ -13,8 +13,8 @@ I asked it to render a lightcycle battle from Tron Legacy in Blender
 - **Category:** Game Engines
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Pallav Agarwal
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Pallav Agarwal · [Original Post on X](https://x.com/pallavmac/status/2097016391903657991)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

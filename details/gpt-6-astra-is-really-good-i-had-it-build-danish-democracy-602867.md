@@ -13,8 +13,8 @@ GPT-6 Astra is really good. I had it build Danish democracy in 3D 🇩🇰
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Peter Assentorp
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Peter Assentorp · [Original Post on X](https://x.com/assentorp/status/2097221882189602867)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

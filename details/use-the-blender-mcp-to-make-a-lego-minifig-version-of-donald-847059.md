@@ -13,8 +13,8 @@ Use the Blender MCP to make a LEGO minifig version of Donald Trump that I can us
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Simon Smith
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Simon Smith · [Original Post on X](https://x.com/_simonsmith/status/2096766465730847059)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

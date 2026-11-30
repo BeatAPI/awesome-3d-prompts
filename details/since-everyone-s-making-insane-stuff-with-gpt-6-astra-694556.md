@@ -13,8 +13,8 @@ since everyone's making insane stuff with GPT-6 Astra
 - **Category:** Product Visualization
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Zaira Laraib
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Zaira Laraib · [Original Post on X](https://x.com/zairalaraib_/status/2096685163111694556)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

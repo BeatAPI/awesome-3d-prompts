@@ -13,8 +13,8 @@ GPT-6 Astraのモデル性能評価
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** ステスロス@2号機
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** ステスロス@2号機 · [Original Post on X](https://x.com/StelsRay2/status/2096083014845636816)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

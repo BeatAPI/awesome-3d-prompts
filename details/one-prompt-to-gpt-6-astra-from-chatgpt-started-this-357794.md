@@ -13,8 +13,8 @@ One prompt to GPT-6 Astra from @ChatGPT started this.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Himanshu Jha
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Himanshu Jha · [Original Post on X](https://x.com/jhahimanshu653/status/2097172185513357794)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

@@ -13,8 +13,8 @@ I made this footer diorama with GPT-6 Astra and @threejs
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Emil
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Emil · [Original Post on X](https://x.com/EmilHovv/status/2096950384485093783)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

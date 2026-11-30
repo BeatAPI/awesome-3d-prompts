@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Awesome 3D Prompts — Live 3D Interactive Lab & Multi-Model Gallery by BeatAPI</title>
+<meta name="description" content="Interactive 3D browser scenes + 354 multi-model 3D prompts across GPT-6/6.2 Astra, Claude Fable 5.2, Gemini 4, and Claude Opus 5.5 — hosted by BeatAPI." />
+<style>
+  :root{--bg:#060914;--card:#0f1526;--border:rgba(255,255,255,.09);--text:#f8fafc;--muted:#94a3b8;--accent:#6366f1;--cyan:#06b6d4}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.5}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1240px;margin:0 auto;padding:24px 20px 64px}
+  .nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding-bottom:18px;border-bottom:1px solid var(--border);margin-bottom:24px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px}
+  .pill{font-size:12px;padding:4px 10px;border-radius:999px;background:rgba(6,182,212,.18);color:#67e8f9;border:1px solid rgba(6,182,212,.35)}
+  .btn{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:10px;font-size:13px;font-weight:600;border:1px solid var(--border);background:var(--card);color:var(--text);cursor:pointer;transition:.15s}
+  .btn:hover{border-color:rgba(255,255,255,.28)}
+  .btn-primary{background:linear-gradient(90deg,var(--accent),var(--cyan));border:none;color:#fff}
+  .hero{background:linear-gradient(135deg,#0c1528,#120e28);border:1px solid var(--border);border-radius:18px;padding:28px;margin-bottom:28px}
+  .hero h1{font-size:34px;line-height:1.15;margin:10px 0 12px}
+  .hero p{color:var(--muted);font-size:15px;max-width:780px;margin-bottom:18px}
+  h2{font-size:20px;margin:26px 0 14px;display:flex;align-items:center;gap:8px}
+  .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+  .tab{padding:6px 12px;border-radius:999px;font-size:12px;font-weight:600;background:var(--card);border:1px solid var(--border);color:var(--muted);cursor:pointer}
+  .tab.active{background:var(--cyan);color:#041218;border-color:var(--cyan)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:18px}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:.15s}
+  .card:hover{transform:translateY(-2px);border-color:rgba(6,182,212,.55)}
+  .thumb{position:relative;aspect-ratio:16/10;background:#080c1a;overflow:hidden}
+  .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+  .badge{position:absolute;top:10px;left:10px;font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;background:rgba(7,9,18,.82);border:1px solid rgba(255,255,255,.15)}
+  .badge.live{background:linear-gradient(90deg,#06b6d4,#6366f1);color:#fff;border:none}
+  .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .title{font-size:15px;font-weight:700;line-height:1.35}
+  .meta{font-size:12px;color:var(--muted)}
+  .desc{font-size:13px;color:#cbd5e1;flex:1}
+  .actions{display:flex;gap:8px;margin-top:6px;flex-wrap:wrap}
+  .actions .btn{padding:6px 11px;font-size:12px}
+  .modal-bg{position:fixed;inset:0;background:rgba(3,5,12,.82);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:20px;z-index:100}
+  .modal-bg.open{display:flex}
+  .modal{background:#0e1324;border:1px solid rgba(255,255,255,.14);border-radius:16px;max-width:740px;width:100%;max-height:88vh;overflow:auto;padding:22px}
+  .modal pre{background:#060812;border:1px solid var(--border);border-radius:10px;padding:14px;white-space:pre-wrap;word-break:break-word;font-size:13px;color:#e2e8f0;margin:12px 0;max-height:300px;overflow:auto}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="nav">
+    <div class="brand">🧊 Awesome 3D Prompts <span class="pill">BeatAPI 3D Lab</span></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <a class="btn" href="https://github.com/BeatAPI/awesome-3d-prompts" target="_blank" rel="noopener">⭐ GitHub Repo</a>
+      <a class="btn" href="https://beatapi.github.io/awesome-ai-games/" target="_blank" rel="noopener">🎮 AI Games Arcade</a>
+      <a class="btn btn-primary" href="https://beatapi.io/gpt-6-astra-3d-prompts?utm_source=github_pages&utm_medium=3d_lab&utm_campaign=awesome-3d-prompts" target="_blank" rel="noopener">Full 306 GPT-6 Astra 3D Gallery →</a>
+    </div>
+  </div>
+
+  <div class="hero">
+    <span class="pill">Live Browser 3D Orbit · 354 Total 3D Cases · Media on media.beatapi.io</span>
+    <h1>Interactive 3D Browser Scenes & Multi-Model 3D Prompts</h1>
+    <p>Orbit, zoom, and test live single-file 3D scenes right in your browser, plus browse high-heat 3D worlds built with Claude Fable 5.2, GPT-6 / 6.2 Astra, Gemini 4 Neon/Carbon, and Claude Opus 5.5 — every prompt 100% free.</p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap">
+      <a class="btn btn-primary" href="#live-demos">🧊 Try 6 Live 3D Demos</a>
+      <a class="btn" href="https://beatapi.io/gpt-6-2-astra-api?utm_source=github_pages&utm_medium=hero&utm_campaign=awesome-3d-prompts" target="_blank" rel="noopener">GPT-6.2 Astra API</a>
+      <a class="btn" href="https://beatapi.io/claude-fable-5-2-api?utm_source=github_pages&utm_medium=hero&utm_campaign=awesome-3d-prompts" target="_blank" rel="noopener">Claude Fable 5.2 API</a>
+      <a class="btn" href="https://beatapi.io/gemini-4-neon-api?utm_source=github_pages&utm_medium=hero&utm_campaign=awesome-3d-prompts" target="_blank" rel="noopener">Gemini 4 API</a>
+    </div>
+  </div>
+
+  <h2 id="live-demos">🧊 Live Interactive 3D Browser Scenes (Drag to Orbit · Scroll to Zoom)</h2>
+  <div class="grid" id="demoGrid"></div>
+
+  <h2>🔥 Multi-Model 3D Showcases (48 High-Heat Cases · Free Prompts)</h2>
+  <div class="tabs" id="modelTabs"></div>
+  <div class="grid" id="mmGrid"></div>
+</div>
+
+<div class="modal-bg" id="modalBg" onclick="if(event.target===this)closeModal()">
+  <div class="modal" id="modal"></div>
+</div>
+
+<script>
+const MODEL_APIS = {
+  'claude-fable-5-2': ['Claude Fable 5.2 API', 'https://beatapi.io/claude-fable-5-2-api'],
+  'gpt-6-2-astra': ['GPT-6.2 Astra API', 'https://beatapi.io/gpt-6-2-astra-api'],
+  'gemini-4': ['Gemini 4 Neon API', 'https://beatapi.io/gemini-4-neon-api'],
+  'claude-opus-5-5': ['Claude Opus 5.5 API', 'https://beatapi.io/claude-opus-5-5-api'],
+};
+let DEMOS = [], MM = [], activeModel = 'all';
+const esc = (s='') => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const fmtLikes = (n) => !n ? '' : (n>=1000 ? `♥ ${(n/1000).toFixed(1)}k` : `♥ ${n}`);
+
+function openPrompt(slug) {
+  const item = [...DEMOS, ...MM].find(x => x.slug === slug || x.id === slug);
+  if (!item) return;
+  const [apiName, apiBase] = MODEL_APIS[item.modelId] || ['BeatAPI Models', 'https://beatapi.io/model'];
+  const apiUrl = `${apiBase}?utm_source=github_pages&utm_medium=prompt_modal&utm_campaign=awesome-3d-prompts`;
+  document.getElementById('modal').innerHTML = `
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px">
+      <div>
+        <div class="pill" style="display:inline-block;margin-bottom:8px">${esc(item.modelLabel)}</div>
+        <h2 style="font-size:20px;margin:0">${esc(item.title)}</h2>
+        <div class="meta" style="margin-top:4px">${esc(item.author || 'BeatAPI 3D Lab')} ${fmtLikes(item.likes)}</div>
+      </div>
+      <button class="btn" onclick="closeModal()">✕ Close</button>
+    </div>
+    <img src="${esc(item.mediaUrl || item.localPreview)}" style="width:100%;max-height:260px;object-fit:cover;border-radius:10px;margin-top:14px;border:1px solid rgba(255,255,255,.1)" />
+    <h3 style="font-size:14px;margin-top:14px;color:#67e8f9">✨ Free Prompt / Build Notes</h3>
+    <pre id="pText">${esc(item.prompt || item.summary)}</pre>
+    <div style="display:flex;gap:10px;flex-wrap:wrap">
+      <button class="btn" onclick="navigator.clipboard.writeText(document.getElementById('pText').innerText);this.innerText='✅ Copied!'">📋 Copy Prompt</button>
+      ${item.demoRelPath ? `<a class="btn btn-primary" href="${esc(item.demoRelPath)}">🧊 Launch Live 3D Scene</a>` : ''}
+      ${item.tweetUrl ? `<a class="btn" href="${esc(item.tweetUrl)}" target="_blank" rel="noopener">▶ Original X Post</a>` : ''}
+      <a class="btn btn-primary" href="${apiUrl}" target="_blank" rel="noopener">⚡ Run with ${esc(apiName)} →</a>
+    </div>`;
+  document.getElementById('modalBg').classList.add('open');
+}
+function closeModal(){ document.getElementById('modalBg').classList.remove('open'); }
+function setModel(m){ activeModel = m; renderMM(); }
+
+function renderDemos() {
+  document.getElementById('demoGrid').innerHTML = DEMOS.map(d => `
+    <div class="card">
+      <div class="thumb">
+        <a href="${esc(d.demoRelPath)}"><img src="${esc(d.mediaUrl || d.localPreview)}" alt="${esc(d.title)}" loading="lazy" /></a>
+        <span class="badge live">🧊 LIVE 3D</span>
+      </div>
+      <div class="body">
+        <div class="title">${esc(d.title)}</div>
+        <div class="meta">${esc(d.modelLabel)} · Drag to Orbit · Scroll to Zoom</div>
+        <div class="desc">${esc(d.summary)}</div>
+        <div class="actions">
+          <a class="btn btn-primary" href="${esc(d.demoRelPath)}">▶ Open 3D Scene</a>
+          <button class="btn" onclick="openPrompt('${esc(d.slug)}')">✨ Free Prompt</button>
+        </div>
+      </div>
+    </div>`).join('');
+}
+
+function renderMM() {
+  const models = [
+    ['all', `All (${MM.length})`],
+    ['claude-fable-5-2', `Claude Fable 5.2 (${MM.filter(x=>x.modelId==='claude-fable-5-2').length})`],
+    ['gpt-6-2-astra', `GPT-6.2 Astra (${MM.filter(x=>x.modelId==='gpt-6-2-astra').length})`],
+    ['gemini-4', `Gemini 4 (${MM.filter(x=>x.modelId==='gemini-4').length})`],
+    ['claude-opus-5-5', `Claude Opus 5.5 (${MM.filter(x=>x.modelId==='claude-opus-5-5').length})`],
+  ];
+  document.getElementById('modelTabs').innerHTML = models.map(([id,lbl])=>`<button class="tab ${activeModel===id?'active':''}" onclick="setModel('${id}')">${lbl}</button>`).join('');
+  const list = activeModel === 'all' ? MM : MM.filter(x => x.modelId === activeModel);
+  document.getElementById('mmGrid').innerHTML = list.map(x => {
+    const [, apiBase] = MODEL_APIS[x.modelId] || ['BeatAPI', 'https://beatapi.io/model'];
+    return `<div class="card">
+      <div class="thumb">
+        <a href="javascript:void(0)" onclick="openPrompt('${esc(x.slug)}')"><img src="${esc(x.mediaUrl || x.localPreview)}" alt="${esc(x.title)}" loading="lazy" /></a>
+        <span class="badge">${esc(x.modelLabel)}</span>
+      </div>
+      <div class="body">
+        <div class="title">${esc(x.title)}</div>
+        <div class="meta">${esc(x.author)} ${fmtLikes(x.likes) ? '· ' + fmtLikes(x.likes) : ''}</div>
+        <div class="desc">${esc(x.summary)}</div>
+        <div class="actions">
+          <button class="btn" onclick="openPrompt('${esc(x.slug)}')">✨ Free Prompt</button>
+          ${x.tweetUrl ? `<a class="btn" href="${esc(x.tweetUrl)}" target="_blank" rel="noopener">𝕏 Post</a>` : ''}
+          <a class="btn" href="${apiBase}?utm_source=github_pages&utm_medium=card&utm_campaign=awesome-3d-prompts" target="_blank" rel="noopener">⚡ API</a>
+        </div>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+Promise.all([
+  fetch('./data/interactive-3d.json').then(r=>r.json()),
+  fetch('./data/multimodel-3d.json').then(r=>r.json()),
+]).then(([demos, mm]) => {
+  DEMOS = demos; MM = mm;
+  renderDemos(); renderMM();
+  const p = new URLSearchParams(location.search).get('prompt');
+  if (p) openPrompt(p);
+});
+</script>
+</body>
+</html>

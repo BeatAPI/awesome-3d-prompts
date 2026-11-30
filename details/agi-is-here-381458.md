@@ -13,8 +13,8 @@ AGI is here.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** KD101
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** KD101 · [Original Post on X](https://x.com/KushDaddyOG101/status/2097076033564381458)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

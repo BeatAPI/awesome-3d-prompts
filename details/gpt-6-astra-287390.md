@@ -13,8 +13,8 @@ GPT-6 Astraが完全自動でポン出し
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** ガガロット
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** ガガロット · [Original Post on X](https://x.com/gagarot200/status/2095789680931287390)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

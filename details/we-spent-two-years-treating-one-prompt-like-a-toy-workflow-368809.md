@@ -13,8 +13,8 @@ We spent two years treating “one prompt” like a toy workflow.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Rina
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Rina · [Original Post on X](https://x.com/irinatoxi/status/2096164527339368809)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

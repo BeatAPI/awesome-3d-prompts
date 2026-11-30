@@ -13,8 +13,8 @@ gave GPT 6 Astra about 5 hours to create a forest as detailed as possible
 - **Category:** Web 3D
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Leon Lin
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Leon Lin · [Original Post on X](https://x.com/LexnLin/status/2096263046918197609)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

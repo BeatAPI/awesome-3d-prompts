@@ -13,8 +13,8 @@ ASTRA WRITES THE GAME. HIGGSFIELD DRESSES IT. YOU JUST PLAY.
 - **Category:** Game Engines
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** cryptopsihoz
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** cryptopsihoz · [Original Post on X](https://x.com/rimtoln/status/2096937327645929938)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

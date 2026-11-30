@@ -13,8 +13,8 @@ Built this Train simulator game one shot prompt
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** A Santhosh
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** A Santhosh · [Original Post on X](https://x.com/ASh466390/status/2096117245131063809)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

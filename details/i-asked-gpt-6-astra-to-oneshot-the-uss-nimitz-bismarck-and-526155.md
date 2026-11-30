@@ -13,8 +13,8 @@ I asked GPT-6 astra to oneshot the USS Nimitz, Bismarck, and a Spitfire using th
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Bill Yang
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Bill Yang · [Original Post on X](https://x.com/yang_frog/status/2096091253146526155)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

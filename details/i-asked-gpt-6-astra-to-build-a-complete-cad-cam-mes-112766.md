@@ -13,8 +13,8 @@ I asked GPT-6 Astra to build a complete CAD/CAM/MES system so our clients can qu
 - **Category:** CAD & 3D Printing
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Alfonso Tamés
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Alfonso Tamés · [Original Post on X](https://x.com/alfonsotames/status/2096698742439112766)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

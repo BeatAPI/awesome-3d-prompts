@@ -13,8 +13,8 @@ How I built this house in Blender 🏠
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** AiSongMan｜AI Workflow Lab
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** AiSongMan｜AI Workflow Lab · [Original Post on X](https://x.com/aisongman/status/2096876083094466863)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

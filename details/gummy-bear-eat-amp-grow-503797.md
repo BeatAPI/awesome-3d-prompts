@@ -13,8 +13,8 @@
 - **Category:** Web 3D
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Victoria Wu
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Victoria Wu · [Original Post on X](https://x.com/victoriawu77/status/2097222359929503797)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

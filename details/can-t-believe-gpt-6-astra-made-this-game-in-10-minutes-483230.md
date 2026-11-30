@@ -13,8 +13,8 @@ Can’t believe GPT-6 Astra made this game in 10 minutes with just one prompt.
 - **Category:** Web 3D
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Margi Shah
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Margi Shah · [Original Post on X](https://x.com/MargiShah_18/status/2096757175389483230)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

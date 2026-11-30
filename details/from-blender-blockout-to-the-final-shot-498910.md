@@ -13,8 +13,8 @@ From Blender blockout to the final shot. 🎬
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Deevid AI
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Deevid AI · [Original Post on X](https://x.com/Deevid_AI/status/2095919830423498910)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

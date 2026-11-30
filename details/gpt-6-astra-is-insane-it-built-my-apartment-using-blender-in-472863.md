@@ -13,8 +13,8 @@ GPT-6 Astra is insane. It built my apartment using Blender in less than 20mins.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** andreicovaciu
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** andreicovaciu · [Original Post on X](https://x.com/imalittledev/status/2096159697363472863)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

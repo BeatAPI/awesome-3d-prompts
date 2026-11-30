@@ -13,8 +13,8 @@ I used GPT-6 Astra to make a VR Gorilla Tag clone but with graphics that don't s
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** French blob
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** French blob · [Original Post on X](https://x.com/undrstanding_ai/status/2096345392753295691)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

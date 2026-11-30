@@ -13,8 +13,8 @@
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** テツメモ｜AI図解×検証｜Newsletter
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** テツメモ｜AI図解×検証｜Newsletter · [Original Post on X](https://x.com/tetumemo/status/2096470599963136058)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

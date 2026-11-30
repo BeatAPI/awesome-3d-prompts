@@ -13,8 +13,8 @@ everyone is using GPT-6 Astra to make games... i had it build me a robot prototy
 - **Category:** CAD & 3D Printing
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Ronin
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Ronin · [Original Post on X](https://x.com/DeRonin_/status/2096567918859354155)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

@@ -13,8 +13,8 @@ I told GPT-6-Astra to model me an A-4 Skyhawk with the Blender MCP.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** ZD1908
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** ZD1908 · [Original Post on X](https://x.com/ZDi____/status/2097093409546645638)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

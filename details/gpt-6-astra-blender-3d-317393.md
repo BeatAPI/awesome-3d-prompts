@@ -13,8 +13,8 @@ gpt-6 astraにblenderを操作してもらって美少女の3Dモデルを作っ
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** ギタープレイヤー@重金属雌小鬼
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** ギタープレイヤー@重金属雌小鬼 · [Original Post on X](https://x.com/8guitar_player/status/2097148768630317393)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

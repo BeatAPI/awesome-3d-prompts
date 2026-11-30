@@ -13,8 +13,8 @@ I asked GPT-6 Astra in Codex to build me an explorable 3D Mysuru Palace
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** MV Karan
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** MV Karan · [Original Post on X](https://x.com/mvkaran/status/2096249702937460876)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

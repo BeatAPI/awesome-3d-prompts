@@ -13,8 +13,8 @@ I asked GPT-6 Astra to build out the Geometry Runtime and Dynamic Irradiance fou
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Logik Security
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Logik Security · [Original Post on X](https://x.com/lgksec/status/2096745655037227088)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

@@ -13,8 +13,8 @@ GPT 6 ASTRA IS THE BEST THING HAPPENED THIS YEAR.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** NOCTAVIA™
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** NOCTAVIA™ · [Original Post on X](https://x.com/noctav1a/status/2096107343268257953)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

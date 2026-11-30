@@ -13,8 +13,8 @@ GPT-6 Astra is seriously insane.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Superlob
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Superlob · [Original Post on X](https://x.com/Superlob_com/status/2096584379682476163)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

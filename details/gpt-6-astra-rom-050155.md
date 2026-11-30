@@ -13,8 +13,8 @@ GPT-6 Astra（高）にスーパーファミコンROM形式でマリオカート
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** 岩尾
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** 岩尾 · [Original Post on X](https://x.com/iwao0/status/2096961494043050155)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

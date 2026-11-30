@@ -13,8 +13,8 @@ I asked GPT-6 ASTRA to create the best Metal Gear game and this is the result af
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Everything Metal Gear ❗
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Everything Metal Gear ❗ · [Original Post on X](https://x.com/MetalGear_QWC/status/2097081249257152937)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

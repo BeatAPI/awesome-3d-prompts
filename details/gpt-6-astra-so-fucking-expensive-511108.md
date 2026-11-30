@@ -13,8 +13,8 @@ gpt 6 astra so fucking expensive！
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Yomi
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Yomi · [Original Post on X](https://x.com/YomiAISlight/status/2096814136315511108)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

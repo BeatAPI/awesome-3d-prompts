@@ -13,8 +13,8 @@ I gave GPT-6 Astra and Fable 5.1 four photos of my 4x3090 rig from different ang
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Alexey Fateev
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Alexey Fateev · [Original Post on X](https://x.com/superalesha/status/2096706133121540436)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

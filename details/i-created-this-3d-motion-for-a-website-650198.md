@@ -13,8 +13,8 @@ I created this 3D motion for a website
 - **Category:** Product Visualization
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Dmitry🍀 | AI Visuals
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Dmitry🍀 | AI Visuals · [Original Post on X](https://x.com/DmitryEdit/status/2096918983647650198)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

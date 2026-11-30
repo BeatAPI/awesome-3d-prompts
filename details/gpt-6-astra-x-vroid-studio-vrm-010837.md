@@ -13,8 +13,8 @@ GPT-6 Astra x VRoid Studio でVRM作成をおためし中
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** 布留川英一 / Hidekazu Furukawa
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** 布留川英一 / Hidekazu Furukawa · [Original Post on X](https://x.com/npaka123/status/2096435985425010837)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

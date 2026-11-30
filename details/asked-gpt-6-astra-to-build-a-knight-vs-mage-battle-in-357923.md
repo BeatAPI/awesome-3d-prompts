@@ -13,8 +13,8 @@ asked GPT 6 Astra to build a knight vs mage battle in threejs
 - **Category:** Web 3D
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Leon Lin
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Leon Lin · [Original Post on X](https://x.com/LexnLin/status/2096799556478357923)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

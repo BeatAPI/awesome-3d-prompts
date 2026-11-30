@@ -13,8 +13,8 @@ GPT-6 Astra Max One Shot: Recreate multiplayer garys mod dark rp in 3js as accur
 - **Category:** Web 3D
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Devan Metz
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Devan Metz · [Original Post on X](https://x.com/devanmetz/status/2096994663970263195)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

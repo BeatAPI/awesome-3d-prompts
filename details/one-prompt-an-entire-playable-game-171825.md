@@ -13,8 +13,8 @@ One prompt → an entire playable game? 🎮
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** The AI Pathway
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** The AI Pathway · [Original Post on X](https://x.com/AnanyaK90791/status/2096392863496171825)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

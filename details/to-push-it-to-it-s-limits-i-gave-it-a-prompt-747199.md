@@ -13,8 +13,8 @@ To push it to it's limits, I gave it a prompt to build a real-scale video fly th
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Vaibhav (VB) Srivastav
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Vaibhav (VB) Srivastav · [Original Post on X](https://x.com/reach_vb/status/2095973112097747199)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

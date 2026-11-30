@@ -13,8 +13,8 @@ I asked GPT 6 Astra to recreate the 2017 Roblox Anthem Trailer in Blender.
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** aura
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** aura · [Original Post on X](https://x.com/aur4less/status/2097132460773614056)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

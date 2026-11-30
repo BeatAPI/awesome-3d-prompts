@@ -13,8 +13,8 @@
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Kichitaro (Kichi Shotaro)
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Kichitaro (Kichi Shotaro) · [Original Post on X](https://x.com/TaroKichijo/status/2097167383576383502)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

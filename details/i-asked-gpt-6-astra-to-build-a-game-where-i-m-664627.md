@@ -13,8 +13,8 @@ I asked GPT-6 Astra to build a game where I'm a fish.
 - **Category:** Web 3D
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Ayush Vachaspati
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Ayush Vachaspati · [Original Post on X](https://x.com/AVachaspat92841/status/2096156244180664627)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

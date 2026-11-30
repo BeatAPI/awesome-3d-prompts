@@ -13,8 +13,8 @@ I used GPT-6 Astra to create a 3D website that pulls apart a Tesla Model X into 
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** ashe
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** ashe · [Original Post on X](https://x.com/ashebytes/status/2096009146248122416)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

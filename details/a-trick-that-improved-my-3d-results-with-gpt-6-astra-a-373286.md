@@ -13,8 +13,8 @@ A trick that improved my 3D results with GPT 6 Astra a lot
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Tiago Antunes
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Tiago Antunes · [Original Post on X](https://x.com/tiagomanel/status/2096920387896373286)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

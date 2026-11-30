@@ -13,8 +13,8 @@ I asked GPT-6 Astra to code a 3D bust of Napoleon with @threejs
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Le PLOUTOS
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Le PLOUTOS · [Original Post on X](https://x.com/leploutos/status/2096234355395903672)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

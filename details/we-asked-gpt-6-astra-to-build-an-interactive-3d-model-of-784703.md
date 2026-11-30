@@ -13,8 +13,8 @@ We asked GPT-6 Astra to build an interactive 3D model of a ship engine.
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Higgsfield AI 🧩
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Higgsfield AI 🧩 · [Original Post on X](https://x.com/higgsfield_ai/status/2097079590254784703)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

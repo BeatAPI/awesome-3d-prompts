@@ -13,8 +13,8 @@ I asked GPT-6 Astra to create a sonic game, and the results are horrible!
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** 𝑅𝒜𝐿𝒮𝐸𝐼 (takeover
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** 𝑅𝒜𝐿𝒮𝐸𝐼 (takeover · [Original Post on X](https://x.com/H3LLSLAYER/status/2097156068631838812)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

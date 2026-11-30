@@ -13,8 +13,8 @@ I built a Chrome extension that turns YouTube into a 3D cassette player.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** otter
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** otter · [Original Post on X](https://x.com/meaningmean_/status/2096785553111036262)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

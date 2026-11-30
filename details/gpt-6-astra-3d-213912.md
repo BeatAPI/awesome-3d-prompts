@@ -13,8 +13,8 @@
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** 向髙 立一郎
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** 向髙 立一郎 · [Original Post on X](https://x.com/gpmaker_com/status/2096422861154213912)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

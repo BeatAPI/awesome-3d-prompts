@@ -13,8 +13,8 @@ GPT-6 Astra 连续运行 8h 的成果（还在继续制作影片中……
 - **Category:** CAD & 3D Printing
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** -Zho-
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** -Zho- · [Original Post on X](https://x.com/ZHO_ZHO_ZHO/status/2096195128927093076)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

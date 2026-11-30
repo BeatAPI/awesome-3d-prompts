@@ -13,8 +13,8 @@ Using GPT-6 Astra with Blender, I just made something that made me very emotiona
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Derya Unutmaz, MD
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Derya Unutmaz, MD · [Original Post on X](https://x.com/DeryaTR_/status/2096062355692048605)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

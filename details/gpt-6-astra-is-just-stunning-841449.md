@@ -13,8 +13,8 @@ gpt-6 astra is just… stunning!
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** amber shen
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** amber shen · [Original Post on X](https://x.com/whosamberella/status/2096096998092841449)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

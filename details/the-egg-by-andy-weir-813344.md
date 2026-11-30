@@ -13,8 +13,8 @@ The Egg by Andy Weir
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** bloomy btw !! 🌸
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** bloomy btw !! 🌸 · [Original Post on X](https://x.com/yungcontent/status/2097198172661813344)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

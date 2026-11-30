@@ -13,8 +13,8 @@ GPT-6 Astra + Cinema 4D + Higgsfield = 3D animation on another level.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Higgsfield AI 🧩
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Higgsfield AI 🧩 · [Original Post on X](https://x.com/higgsfield_ai/status/2096325376809341069)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

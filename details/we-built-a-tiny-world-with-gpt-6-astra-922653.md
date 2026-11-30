@@ -13,8 +13,8 @@ we built a tiny world with GPT-6 Astra.
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Coursiv · Learn AI Skills
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Coursiv · Learn AI Skills · [Original Post on X](https://x.com/Coursiv_io/status/2097061541069922653)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

@@ -13,8 +13,8 @@ I built this zombie survivor style game with endless weapon combinations using G
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Gus
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Gus · [Original Post on X](https://x.com/gugufinalboss/status/2096137313495478475)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

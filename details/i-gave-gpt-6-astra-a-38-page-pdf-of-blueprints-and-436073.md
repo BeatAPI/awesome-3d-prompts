@@ -13,8 +13,8 @@ I gave GPT-6 Astra a 38 page PDF of blueprints and renders of a cabin
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Luke Wroblewski
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Luke Wroblewski · [Original Post on X](https://x.com/LukeW/status/2096318130507436073)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

@@ -13,8 +13,8 @@ GPT-6 Astra is crazy good at building games
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Bero.x2
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Bero.x2 · [Original Post on X](https://x.com/Moonlitscrolls_/status/2095957460779725310)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

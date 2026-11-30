@@ -8,9 +8,62 @@
 
 300+ hand-reviewed, source-backed GPT-6 Astra 3D prompts and stated instructions for Blender, Three.js, WebGL, games, CAD, product visualization, and agent workflows—with visual results and creator attribution.
 
-**[Browse all 300+ prompts](https://beatapi.io/gpt-6-astra-3d-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-3d-prompts)** · **[Use GPT-6 Astra via API](https://beatapi.io/gpt-6-astra-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-3d-prompts)** · **[中文说明](./README.zh-CN.md)** · **[Contribute a prompt](https://github.com/BeatAPI/awesome-3d-prompts/issues/new?template=prompt.yml)**
+**[Browse all 300+ prompts](https://beatapi.io/gpt-6-astra-3d-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-3d-prompts)** · **[🧊 Live 3D Interactive Lab](https://beatapi.github.io/awesome-3d-prompts/)** · **[Use GPT-6 Astra via API](https://beatapi.io/gpt-6-astra-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-3d-prompts)** · **[中文说明](./README.zh-CN.md)** · **[Contribute a prompt](https://github.com/BeatAPI/awesome-3d-prompts/issues/new?template=prompt.yml)**
 
 300+ source-backed cases · 6 workflows · 250 WebM videos · 56 WebP images · 47 verbatim · 163 creator-stated · 96 source-stated
+
+## 🧊 Live Interactive 3D Demos in Your Browser (6 Self-Hosted Scenes)
+
+Drag to orbit, scroll to zoom, and copy every prompt for free in **[BeatAPI 3D Lab](https://beatapi.github.io/awesome-3d-prompts/)** — hosted on GitHub Pages with previews on `media.beatapi.io`:
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.github.io/awesome-3d-prompts/demos/cyber-city-orbit/"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/demos/demo-cyber-city-orbit.webp" alt="Neon Cyberpunk City 3D Orbit" width="100%"></a><br>
+<b><a href="https://beatapi.github.io/awesome-3d-prompts/demos/cyber-city-orbit/">Neon Cyberpunk City 3D Orbit</a></b><br>
+<sub>Claude Fable 5.2 · Live 3D Orbit</sub><br>
+<sub>Interactive procedural 3D wireframe city skyline with glowing neon traffic streams, drag-orbit camera, scroll zoom, and 3 color palettes.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-3d-prompts/demos/cyber-city-orbit/"><b>🧊 Open Live 3D</b></a> · <a href="https://beatapi.github.io/awesome-3d-prompts/?prompt=demo-cyber-city-orbit"><b>✨ Free Prompt</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.github.io/awesome-3d-prompts/demos/solar-orrery-3d/"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/demos/demo-solar-orrery-3d.webp" alt="Interactive 3D Solar Orrery" width="100%"></a><br>
+<b><a href="https://beatapi.github.io/awesome-3d-prompts/demos/solar-orrery-3d/">Interactive 3D Solar Orrery</a></b><br>
+<sub>GPT-6.2 Astra · Live 3D Orbit</sub><br>
+<sub>Real-time 3D orbital mechanics simulation with glowing sun corona, 6 planets, Earth's moon, Saturn's rings, starfield, and speed controls.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-3d-prompts/demos/solar-orrery-3d/"><b>🧊 Open Live 3D</b></a> · <a href="https://beatapi.github.io/awesome-3d-prompts/?prompt=demo-solar-orrery-3d"><b>✨ Free Prompt</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.github.io/awesome-3d-prompts/demos/fractal-terrain-3d/"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/demos/demo-fractal-terrain-3d.webp" alt="Procedural Alpine Terrain 3D Mesh" width="100%"></a><br>
+<b><a href="https://beatapi.github.io/awesome-3d-prompts/demos/fractal-terrain-3d/">Procedural Alpine Terrain 3D Mesh</a></b><br>
+<sub>Gemini 4 Neon · Live 3D Orbit</sub><br>
+<sub>Depth-sorted 3D heightmap terrain mesh with snow peaks, alpine valleys, water basins, live seed generator, and wireframe mode.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-3d-prompts/demos/fractal-terrain-3d/"><b>🧊 Open Live 3D</b></a> · <a href="https://beatapi.github.io/awesome-3d-prompts/?prompt=demo-fractal-terrain-3d"><b>✨ Free Prompt</b></a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.github.io/awesome-3d-prompts/demos/beating-heart-3d/"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/demos/demo-beating-heart-3d.webp" alt="Parametric 3D Beating Heart Particles" width="100%"></a><br>
+<b><a href="https://beatapi.github.io/awesome-3d-prompts/demos/beating-heart-3d/">Parametric 3D Beating Heart Particles</a></b><br>
+<sub>Claude Opus 5.5 · Live 3D Orbit</sub><br>
+<sub>1,100-particle 3D parametric heart surface pulsing with realistic double-beat cardiac rhythm, motion trails, and adjustable BPM.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-3d-prompts/demos/beating-heart-3d/"><b>🧊 Open Live 3D</b></a> · <a href="https://beatapi.github.io/awesome-3d-prompts/?prompt=demo-beating-heart-3d"><b>✨ Free Prompt</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.github.io/awesome-3d-prompts/demos/voxel-island-3d/"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/demos/demo-voxel-island-3d.webp" alt="Floating Voxel Sky Island 3D" width="100%"></a><br>
+<b><a href="https://beatapi.github.io/awesome-3d-prompts/demos/voxel-island-3d/">Floating Voxel Sky Island 3D</a></b><br>
+<sub>GPT-6.2 Astra · Live 3D Orbit</sub><br>
+<sub>Gently bobbing 3D voxel island with animated waterfall particles, voxel tree, shrine, orbit camera, and live voxel block spawner.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-3d-prompts/demos/voxel-island-3d/"><b>🧊 Open Live 3D</b></a> · <a href="https://beatapi.github.io/awesome-3d-prompts/?prompt=demo-voxel-island-3d"><b>✨ Free Prompt</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.github.io/awesome-3d-prompts/demos/blackhole-lensing-3d/"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/demos/demo-blackhole-lensing-3d.webp" alt="Relativistic Black Hole Accretion 3D" width="100%"></a><br>
+<b><a href="https://beatapi.github.io/awesome-3d-prompts/demos/blackhole-lensing-3d/">Relativistic Black Hole Accretion 3D</a></b><br>
+<sub>Gemini 4 Carbon · Live 3D Orbit</sub><br>
+<sub>1,400-particle 3D Keplerian accretion disk orbiting an event horizon with Doppler brightness shift, glowing photon ring, and warp boost.</sub><br>
+<sub><a href="https://beatapi.github.io/awesome-3d-prompts/demos/blackhole-lensing-3d/"><b>🧊 Open Live 3D</b></a> · <a href="https://beatapi.github.io/awesome-3d-prompts/?prompt=demo-blackhole-lensing-3d"><b>✨ Free Prompt</b></a></sub>
+</td>
+</tr>
+</table>
 
 ## Explore by workflow
 
@@ -33,91 +86,91 @@ This is more than a list of prompt text. Every case pairs a publicly stated prom
 
 > GPT-6 Astra identifies the model used in the cited workflow. BeatAPI provides model API access; Blender, Three.js, WebGL, Godot, MCP servers, and rendering tools remain separate parts of the workflow.
 
-## 🔥 High-Heat Multi-Model 3D Showcases (+48 Self-Hosted Cases)
+## 🔥 High-Heat Multi-Model 3D Showcases (+48 Cases on media.beatapi.io)
 
-Alongside the 306 verified GPT-6 Astra cases below, we curated high-engagement 3D demos across **Claude Fable 5.2, GPT-6.2 Astra, Gemini 4 Neon/Carbon, and Claude Opus 5.5**. Every preview is self-hosted in `./assets/multimodel-previews/` with zero third-party links.
+Alongside the 306 verified GPT-6 Astra cases below, we curated high-engagement 3D demos across **Claude Fable 5.2, GPT-6.2 Astra, Gemini 4 Neon/Carbon, and Claude Opus 5.5**. All previews are hosted on `media.beatapi.io` with original X post attribution and zero third-party aggregator redirects.
 
 ### Claude Fable 5.2 — Viral 3D Worlds & Games (12)
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-fable-5-2-2119925633564463609.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2119925633564463609.webp" alt="Saltline — first-person shooter" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2119925633564463609.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-fable-5-2-2119925633564463609.webp" alt="Saltline — first-person shooter" width="100%"></a><br>
 <a href="./details/multimodel/claude-fable-5-2-2119925633564463609.md"><strong>Saltline — first-person shooter</strong></a><br>
-<sub>@felixrieseberg · ♥ 15.1k · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/claude-fable-5-2-2119925633564463609.md">View prompt & notes</a>
+<sub>@felixrieseberg · ♥ 15.1k · WebGL / Three.js · <a href="https://x.com/felixrieseberg/status/2119925633564463609">▶ X Post</a></sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2119925633564463609.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-fable-5-2-2120088745139638375.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2120088745139638375.webp" alt="A 3D film explaining Zeno's paradox" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2120088745139638375.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-fable-5-2-2120088745139638375.webp" alt="A 3D film explaining Zeno's paradox" width="100%"></a><br>
 <a href="./details/multimodel/claude-fable-5-2-2120088745139638375.md"><strong>A 3D film explaining Zeno's paradox</strong></a><br>
-<sub>@anxuanng · ♥ 9.9k · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/claude-fable-5-2-2120088745139638375.md">View prompt & notes</a>
+<sub>@anxuanng · ♥ 9.9k · WebGL / Three.js · <a href="https://x.com/anxuanng/status/2120088745139638375">▶ X Post</a></sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2120088745139638375.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-fable-5-2-2122647483281015155.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2122647483281015155.webp" alt="Uno com Escada: a Fiat Uno with a ladder on a race circuit" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2122647483281015155.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-fable-5-2-2122647483281015155.webp" alt="Uno com Escada: a Fiat Uno with a ladder on a race circuit" width="100%"></a><br>
 <a href="./details/multimodel/claude-fable-5-2-2122647483281015155.md"><strong>Uno com Escada: a Fiat Uno with a ladder on a race circuit</strong></a><br>
-<sub>@ViktorKav · ♥ 9.2k · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/claude-fable-5-2-2122647483281015155.md">View prompt & notes</a>
+<sub>@ViktorKav · ♥ 9.2k · WebGL / Three.js · <a href="https://x.com/ViktorKav/status/2122647483281015155">▶ X Post</a></sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2122647483281015155.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-fable-5-2-2120282133503820150.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2120282133503820150.webp" alt="CROSSTOWN — open-world New York (early preview)" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2120282133503820150.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-fable-5-2-2120282133503820150.webp" alt="CROSSTOWN — open-world New York (early preview)" width="100%"></a><br>
 <a href="./details/multimodel/claude-fable-5-2-2120282133503820150.md"><strong>CROSSTOWN — open-world New York (early preview)</strong></a><br>
-<sub>@mattshumer_ · ♥ 7.5k · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/claude-fable-5-2-2120282133503820150.md">View prompt & notes</a>
+<sub>@mattshumer_ · ♥ 7.5k · WebGL / Three.js · <a href="https://x.com/mattshumer_/status/2120282133503820150">▶ X Post</a></sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2120282133503820150.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-fable-5-2-2120175941616128277.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2120175941616128277.webp" alt="2D blueprints turned into 3D walkthroughs" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2120175941616128277.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-fable-5-2-2120175941616128277.webp" alt="2D blueprints turned into 3D walkthroughs" width="100%"></a><br>
 <a href="./details/multimodel/claude-fable-5-2-2120175941616128277.md"><strong>2D blueprints turned into 3D walkthroughs</strong></a><br>
-<sub>@everestchris6 · ♥ 7.3k · Blender · Three.js</sub><br>
-<a href="./details/multimodel/claude-fable-5-2-2120175941616128277.md">View prompt & notes</a>
+<sub>@everestchris6 · ♥ 7.3k · Blender · Three.js · <a href="https://x.com/everestchris6/status/2120175941616128277">▶ X Post</a></sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2120175941616128277.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-fable-5-2-2119902109709537708.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2119902109709537708.webp" alt="Claude App on a Blender laptop" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2119902109709537708.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-fable-5-2-2119902109709537708.webp" alt="Claude App on a Blender laptop" width="100%"></a><br>
 <a href="./details/multimodel/claude-fable-5-2-2119902109709537708.md"><strong>Claude App on a Blender laptop</strong></a><br>
-<sub>@rileybrown · ♥ 7.1k · Blender</sub><br>
-<a href="./details/multimodel/claude-fable-5-2-2119902109709537708.md">View prompt & notes</a>
+<sub>@rileybrown · ♥ 7.1k · Blender · <a href="https://x.com/rileybrown/status/2119902109709537708">▶ X Post</a></sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2119902109709537708.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-fable-5-2-2122569461547098595.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2122569461547098595.webp" alt="A mobile-game style lobby screen with a Tripo 3D model" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2122569461547098595.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-fable-5-2-2122569461547098595.webp" alt="A mobile-game style lobby screen with a Tripo 3D model" width="100%"></a><br>
 <a href="./details/multimodel/claude-fable-5-2-2122569461547098595.md"><strong>A mobile-game style lobby screen with a Tripo 3D model</strong></a><br>
-<sub>@Dstudio_ai · ♥ 5.4k · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/claude-fable-5-2-2122569461547098595.md">View prompt & notes</a>
+<sub>@Dstudio_ai · ♥ 5.4k · WebGL / Three.js · <a href="https://x.com/Dstudio_ai/status/2122569461547098595">▶ X Post</a></sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2122569461547098595.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-fable-5-2-2120239217880268919.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2120239217880268919.webp" alt="Robotics Lab" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2120239217880268919.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-fable-5-2-2120239217880268919.webp" alt="Robotics Lab" width="100%"></a><br>
 <a href="./details/multimodel/claude-fable-5-2-2120239217880268919.md"><strong>Robotics Lab</strong></a><br>
-<sub>@0xMovez · ♥ 4.7k · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/claude-fable-5-2-2120239217880268919.md">View prompt & notes</a>
+<sub>@0xMovez · ♥ 4.7k · WebGL / Three.js · <a href="https://x.com/0xMovez/status/2120239217880268919">▶ X Post</a></sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2120239217880268919.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-fable-5-2-2122013410309153042.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2122013410309153042.webp" alt="omw: a castle valley in oil brush strokes" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2122013410309153042.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-fable-5-2-2122013410309153042.webp" alt="omw: a castle valley in oil brush strokes" width="100%"></a><br>
 <a href="./details/multimodel/claude-fable-5-2-2122013410309153042.md"><strong>omw: a castle valley in oil brush strokes</strong></a><br>
-<sub>@__morse · ♥ 4.5k · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/claude-fable-5-2-2122013410309153042.md">View prompt & notes</a>
+<sub>@__morse · ♥ 4.5k · WebGL / Three.js · <a href="https://x.com/__morse/status/2122013410309153042">▶ X Post</a></sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2122013410309153042.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-fable-5-2-2120947265007440052.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2120947265007440052.webp" alt="Atlas + Fable 5.2 + three.js" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2120947265007440052.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-fable-5-2-2120947265007440052.webp" alt="Atlas + Fable 5.2 + three.js" width="100%"></a><br>
 <a href="./details/multimodel/claude-fable-5-2-2120947265007440052.md"><strong>Atlas + Fable 5.2 + three.js</strong></a><br>
-<sub>@XRarchitect · ♥ 4.4k · Three.js</sub><br>
-<a href="./details/multimodel/claude-fable-5-2-2120947265007440052.md">View prompt & notes</a>
+<sub>@XRarchitect · ♥ 4.4k · Three.js · <a href="https://x.com/XRarchitect/status/2120947265007440052">▶ X Post</a></sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2120947265007440052.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-fable-5-2-2121176151234330707.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2121176151234330707.webp" alt="Crimson Loong" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2121176151234330707.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-fable-5-2-2121176151234330707.webp" alt="Crimson Loong" width="100%"></a><br>
 <a href="./details/multimodel/claude-fable-5-2-2121176151234330707.md"><strong>Crimson Loong</strong></a><br>
-<sub>@chetaslua · ♥ 3.8k · Three.js</sub><br>
-<a href="./details/multimodel/claude-fable-5-2-2121176151234330707.md">View prompt & notes</a>
+<sub>@chetaslua · ♥ 3.8k · Three.js · <a href="https://x.com/chetaslua/status/2121176151234330707">▶ X Post</a></sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2121176151234330707.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-fable-5-2-2125321244686029289.md"><img src="./assets/multimodel-previews/claude-fable-5-2-2125321244686029289.webp" alt="Brushwild: a procedural open-world RPG" width="100%"></a><br>
+<a href="./details/multimodel/claude-fable-5-2-2125321244686029289.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-fable-5-2-2125321244686029289.webp" alt="Brushwild: a procedural open-world RPG" width="100%"></a><br>
 <a href="./details/multimodel/claude-fable-5-2-2125321244686029289.md"><strong>Brushwild: a procedural open-world RPG</strong></a><br>
-<sub>@kevin_t_ngo · ♥ 2.7k · GLSL</sub><br>
-<a href="./details/multimodel/claude-fable-5-2-2125321244686029289.md">View prompt & notes</a>
+<sub>@kevin_t_ngo · ♥ 2.7k · GLSL · <a href="https://x.com/kevin_t_ngo/status/2125321244686029289">▶ X Post</a></sub><br>
+<a href="./details/multimodel/claude-fable-5-2-2125321244686029289.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 </tr>
 </table>
@@ -127,82 +180,82 @@ Alongside the 306 verified GPT-6 Astra cases below, we curated high-engagement 3
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gpt-6-2-astra-2122862040326807696.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122862040326807696.webp" alt="Three.js file size comparison across models" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122862040326807696.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gpt-6-2-astra-2122862040326807696.webp" alt="Three.js file size comparison across models" width="100%"></a><br>
 <a href="./details/multimodel/gpt-6-2-astra-2122862040326807696.md"><strong>Three.js file size comparison across models</strong></a><br>
-<sub>@dom_scholz · ♥ 1.4k · Three.js</sub><br>
-<a href="./details/multimodel/gpt-6-2-astra-2122862040326807696.md">View prompt & notes</a>
+<sub>@dom_scholz · ♥ 1.4k · Three.js · <a href="https://x.com/dom_scholz/status/2122862040326807696">▶ X Post</a></sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122862040326807696.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gpt-6-2-astra-2122803967272866254.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122803967272866254.webp" alt="Airplane 3D model comparison across models" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122803967272866254.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gpt-6-2-astra-2122803967272866254.webp" alt="Airplane 3D model comparison across models" width="100%"></a><br>
 <a href="./details/multimodel/gpt-6-2-astra-2122803967272866254.md"><strong>Airplane 3D model comparison across models</strong></a><br>
-<sub>@EnvolDev · ♥ 985 · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/gpt-6-2-astra-2122803967272866254.md">View prompt & notes</a>
+<sub>@EnvolDev · ♥ 985 · WebGL / Three.js · <a href="https://x.com/EnvolDev/status/2122803967272866254">▶ X Post</a></sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122803967272866254.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gpt-6-2-astra-2122753859281928626.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122753859281928626.webp" alt="A full scale 3D map of Paris" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122753859281928626.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gpt-6-2-astra-2122753859281928626.webp" alt="A full scale 3D map of Paris" width="100%"></a><br>
 <a href="./details/multimodel/gpt-6-2-astra-2122753859281928626.md"><strong>A full scale 3D map of Paris</strong></a><br>
-<sub>@Dimillian · ♥ 882 · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/gpt-6-2-astra-2122753859281928626.md">View prompt & notes</a>
+<sub>@Dimillian · ♥ 882 · WebGL / Three.js · <a href="https://x.com/Dimillian/status/2122753859281928626">▶ X Post</a></sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122753859281928626.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gpt-6-2-astra-2122815524124152216.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122815524124152216.webp" alt="Blender 3D model and animation comparison" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122815524124152216.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gpt-6-2-astra-2122815524124152216.webp" alt="Blender 3D model and animation comparison" width="100%"></a><br>
 <a href="./details/multimodel/gpt-6-2-astra-2122815524124152216.md"><strong>Blender 3D model and animation comparison</strong></a><br>
-<sub>@AmirMushich · ♥ 809 · Blender</sub><br>
-<a href="./details/multimodel/gpt-6-2-astra-2122815524124152216.md">View prompt & notes</a>
+<sub>@AmirMushich · ♥ 809 · Blender · <a href="https://x.com/AmirMushich/status/2122815524124152216">▶ X Post</a></sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122815524124152216.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gpt-6-2-astra-2122854206709051691.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122854206709051691.webp" alt="Attempting to build a 3D T-Rex model" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122854206709051691.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gpt-6-2-astra-2122854206709051691.webp" alt="Attempting to build a 3D T-Rex model" width="100%"></a><br>
 <a href="./details/multimodel/gpt-6-2-astra-2122854206709051691.md"><strong>Attempting to build a 3D T-Rex model</strong></a><br>
-<sub>@luckeyfaraday · ♥ 763 · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/gpt-6-2-astra-2122854206709051691.md">View prompt & notes</a>
+<sub>@luckeyfaraday · ♥ 763 · WebGL / Three.js · <a href="https://x.com/luckeyfaraday/status/2122854206709051691">▶ X Post</a></sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122854206709051691.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gpt-6-2-astra-2122837291874070590.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122837291874070590.webp" alt="Cowboy toy animation comparison in Blender" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122837291874070590.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gpt-6-2-astra-2122837291874070590.webp" alt="Cowboy toy animation comparison in Blender" width="100%"></a><br>
 <a href="./details/multimodel/gpt-6-2-astra-2122837291874070590.md"><strong>Cowboy toy animation comparison in Blender</strong></a><br>
-<sub>@ChrisGPT · ♥ 733 · Blender</sub><br>
-<a href="./details/multimodel/gpt-6-2-astra-2122837291874070590.md">View prompt & notes</a>
+<sub>@ChrisGPT · ♥ 733 · Blender · <a href="https://x.com/ChrisGPT/status/2122837291874070590">▶ X Post</a></sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122837291874070590.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gpt-6-2-astra-2122790354781192518.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122790354781192518.webp" alt="3D modelling and motion test in Blender" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122790354781192518.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gpt-6-2-astra-2122790354781192518.webp" alt="3D modelling and motion test in Blender" width="100%"></a><br>
 <a href="./details/multimodel/gpt-6-2-astra-2122790354781192518.md"><strong>3D modelling and motion test in Blender</strong></a><br>
-<sub>@AmirMushich · ♥ 696 · Blender</sub><br>
-<a href="./details/multimodel/gpt-6-2-astra-2122790354781192518.md">View prompt & notes</a>
+<sub>@AmirMushich · ♥ 696 · Blender · <a href="https://x.com/AmirMushich/status/2122790354781192518">▶ X Post</a></sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122790354781192518.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gpt-6-2-astra-2122797438326943962.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122797438326943962.webp" alt="Playable open world game prototype" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122797438326943962.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gpt-6-2-astra-2122797438326943962.webp" alt="Playable open world game prototype" width="100%"></a><br>
 <a href="./details/multimodel/gpt-6-2-astra-2122797438326943962.md"><strong>Playable open world game prototype</strong></a><br>
-<sub>@ericmaskfr · ♥ 696 · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/gpt-6-2-astra-2122797438326943962.md">View prompt & notes</a>
+<sub>@ericmaskfr · ♥ 696 · WebGL / Three.js · <a href="https://x.com/ericmaskfr/status/2122797438326943962">▶ X Post</a></sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122797438326943962.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gpt-6-2-astra-2122755434758967623.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122755434758967623.webp" alt="Interactive WebGPU 3D graphics demo" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122755434758967623.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gpt-6-2-astra-2122755434758967623.webp" alt="Interactive WebGPU 3D graphics demo" width="100%"></a><br>
 <a href="./details/multimodel/gpt-6-2-astra-2122755434758967623.md"><strong>Interactive WebGPU 3D graphics demo</strong></a><br>
-<sub>@pvncher · ♥ 625 · WebGPU</sub><br>
-<a href="./details/multimodel/gpt-6-2-astra-2122755434758967623.md">View prompt & notes</a>
+<sub>@pvncher · ♥ 625 · WebGPU · <a href="https://x.com/pvncher/status/2122755434758967623">▶ X Post</a></sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122755434758967623.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gpt-6-2-astra-2122822310428279136.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2122822310428279136.webp" alt="Mech walking through New York in Three.js" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122822310428279136.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gpt-6-2-astra-2122822310428279136.webp" alt="Mech walking through New York in Three.js" width="100%"></a><br>
 <a href="./details/multimodel/gpt-6-2-astra-2122822310428279136.md"><strong>Mech walking through New York in Three.js</strong></a><br>
-<sub>@simonw · ♥ 353 · Three.js</sub><br>
-<a href="./details/multimodel/gpt-6-2-astra-2122822310428279136.md">View prompt & notes</a>
+<sub>@simonw · ♥ 353 · Three.js · <a href="https://x.com/simonw/status/2122822310428279136">▶ X Post</a></sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2122822310428279136.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gpt-6-2-astra-2123045457958191393.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2123045457958191393.webp" alt="Enhanced video game shader" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2123045457958191393.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gpt-6-2-astra-2123045457958191393.webp" alt="Enhanced video game shader" width="100%"></a><br>
 <a href="./details/multimodel/gpt-6-2-astra-2123045457958191393.md"><strong>Enhanced video game shader</strong></a><br>
-<sub>@p_rabtsevich · ♥ 230 · GLSL</sub><br>
-<a href="./details/multimodel/gpt-6-2-astra-2123045457958191393.md">View prompt & notes</a>
+<sub>@p_rabtsevich · ♥ 230 · GLSL · <a href="https://x.com/p_rabtsevich/status/2123045457958191393">▶ X Post</a></sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2123045457958191393.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gpt-6-2-astra-2117222592536789149.md"><img src="./assets/multimodel-previews/gpt-6-2-astra-2117222592536789149.webp" alt="Four-model comparison creating a 3D open-world RPG" width="100%"></a><br>
+<a href="./details/multimodel/gpt-6-2-astra-2117222592536789149.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gpt-6-2-astra-2117222592536789149.webp" alt="Four-model comparison creating a 3D open-world RPG" width="100%"></a><br>
 <a href="./details/multimodel/gpt-6-2-astra-2117222592536789149.md"><strong>Four-model comparison creating a 3D open-world RPG</strong></a><br>
-<sub>@noclipepe · ♥ 222 · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/gpt-6-2-astra-2117222592536789149.md">View prompt & notes</a>
+<sub>@noclipepe · ♥ 222 · WebGL / Three.js · <a href="https://x.com/noclipepe/status/2117222592536789149">▶ X Post</a></sub><br>
+<a href="./details/multimodel/gpt-6-2-astra-2117222592536789149.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 </tr>
 </table>
@@ -212,82 +265,82 @@ Alongside the 306 verified GPT-6 Astra cases below, we curated high-engagement 3
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gemini-4-2124565795003105494.md"><img src="./assets/multimodel-previews/gemini-4-2124565795003105494.webp" alt="Ocarina of Time papercraft animation in Three.js" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2124565795003105494.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gemini-4-2124565795003105494.webp" alt="Ocarina of Time papercraft animation in Three.js" width="100%"></a><br>
 <a href="./details/multimodel/gemini-4-2124565795003105494.md"><strong>Ocarina of Time papercraft animation in Three.js</strong></a><br>
-<sub>@xikhar · ♥ 3.3k · Three.js</sub><br>
-<a href="./details/multimodel/gemini-4-2124565795003105494.md">View prompt & notes</a>
+<sub>@xikhar · ♥ 3.3k · Three.js · <a href="https://x.com/xikhar/status/2124565795003105494">▶ X Post</a></sub><br>
+<a href="./details/multimodel/gemini-4-2124565795003105494.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gemini-4-2123170821250400282.md"><img src="./assets/multimodel-previews/gemini-4-2123170821250400282.webp" alt="Robotic dog biomechanics simulation in Three.js WebGPU" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2123170821250400282.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gemini-4-2123170821250400282.webp" alt="Robotic dog biomechanics simulation in Three.js WebGPU" width="100%"></a><br>
 <a href="./details/multimodel/gemini-4-2123170821250400282.md"><strong>Robotic dog biomechanics simulation in Three.js WebGPU</strong></a><br>
-<sub>@thebuggeddev · ♥ 2.7k · Three.js · WebGPU</sub><br>
-<a href="./details/multimodel/gemini-4-2123170821250400282.md">View prompt & notes</a>
+<sub>@thebuggeddev · ♥ 2.7k · Three.js · WebGPU · <a href="https://x.com/thebuggeddev/status/2123170821250400282">▶ X Post</a></sub><br>
+<a href="./details/multimodel/gemini-4-2123170821250400282.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gemini-4-2123467103110078747.md"><img src="./assets/multimodel-previews/gemini-4-2123467103110078747.webp" alt="Interactive Three.js rainy scene from a static image" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2123467103110078747.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gemini-4-2123467103110078747.webp" alt="Interactive Three.js rainy scene from a static image" width="100%"></a><br>
 <a href="./details/multimodel/gemini-4-2123467103110078747.md"><strong>Interactive Three.js rainy scene from a static image</strong></a><br>
-<sub>@ai_for_success · ♥ 2.5k · Three.js</sub><br>
-<a href="./details/multimodel/gemini-4-2123467103110078747.md">View prompt & notes</a>
+<sub>@ai_for_success · ♥ 2.5k · Three.js · <a href="https://x.com/ai_for_success/status/2123467103110078747">▶ X Post</a></sub><br>
+<a href="./details/multimodel/gemini-4-2123467103110078747.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gemini-4-2125157673448677586.md"><img src="./assets/multimodel-previews/gemini-4-2125157673448677586.webp" alt="A futuristic six-wheel armored monster truck with physics" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2125157673448677586.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gemini-4-2125157673448677586.webp" alt="A futuristic six-wheel armored monster truck with physics" width="100%"></a><br>
 <a href="./details/multimodel/gemini-4-2125157673448677586.md"><strong>A futuristic six-wheel armored monster truck with physics</strong></a><br>
-<sub>@thebuggeddev · ♥ 2.1k · GLSL</sub><br>
-<a href="./details/multimodel/gemini-4-2125157673448677586.md">View prompt & notes</a>
+<sub>@thebuggeddev · ♥ 2.1k · GLSL · <a href="https://x.com/thebuggeddev/status/2125157673448677586">▶ X Post</a></sub><br>
+<a href="./details/multimodel/gemini-4-2125157673448677586.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gemini-4-2123843882937155607.md"><img src="./assets/multimodel-previews/gemini-4-2123843882937155607.webp" alt="A 3D V12 engine built in Three.js" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2123843882937155607.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gemini-4-2123843882937155607.webp" alt="A 3D V12 engine built in Three.js" width="100%"></a><br>
 <a href="./details/multimodel/gemini-4-2123843882937155607.md"><strong>A 3D V12 engine built in Three.js</strong></a><br>
-<sub>@thtbee_ · ♥ 1.2k · Three.js</sub><br>
-<a href="./details/multimodel/gemini-4-2123843882937155607.md">View prompt & notes</a>
+<sub>@thtbee_ · ♥ 1.2k · Three.js · <a href="https://x.com/thtbee_/status/2123843882937155607">▶ X Post</a></sub><br>
+<a href="./details/multimodel/gemini-4-2123843882937155607.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gemini-4-2124508873897726028.md"><img src="./assets/multimodel-previews/gemini-4-2124508873897726028.webp" alt="Interactive 3D model of the human eye" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2124508873897726028.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gemini-4-2124508873897726028.webp" alt="Interactive 3D model of the human eye" width="100%"></a><br>
 <a href="./details/multimodel/gemini-4-2124508873897726028.md"><strong>Interactive 3D model of the human eye</strong></a><br>
-<sub>@thebuggeddev · ♥ 1.2k · GLSL</sub><br>
-<a href="./details/multimodel/gemini-4-2124508873897726028.md">View prompt & notes</a>
+<sub>@thebuggeddev · ♥ 1.2k · GLSL · <a href="https://x.com/thebuggeddev/status/2124508873897726028">▶ X Post</a></sub><br>
+<a href="./details/multimodel/gemini-4-2124508873897726028.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gemini-4-2124192968345338206.md"><img src="./assets/multimodel-previews/gemini-4-2124192968345338206.webp" alt="Interactive 3D neural character demo with MotionBricks" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2124192968345338206.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gemini-4-2124192968345338206.webp" alt="Interactive 3D neural character demo with MotionBricks" width="100%"></a><br>
 <a href="./details/multimodel/gemini-4-2124192968345338206.md"><strong>Interactive 3D neural character demo with MotionBricks</strong></a><br>
-<sub>@ai_for_success · ♥ 1.1k · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/gemini-4-2124192968345338206.md">View prompt & notes</a>
+<sub>@ai_for_success · ♥ 1.1k · WebGL / Three.js · <a href="https://x.com/ai_for_success/status/2124192968345338206">▶ X Post</a></sub><br>
+<a href="./details/multimodel/gemini-4-2124192968345338206.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gemini-4-2112827860713156853.md"><img src="./assets/multimodel-previews/gemini-4-2112827860713156853.webp" alt="3D video of carbon stability with Gemini mascot" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2112827860713156853.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gemini-4-2112827860713156853.webp" alt="3D video of carbon stability with Gemini mascot" width="100%"></a><br>
 <a href="./details/multimodel/gemini-4-2112827860713156853.md"><strong>3D video of carbon stability with Gemini mascot</strong></a><br>
-<sub>@chetaslua · ♥ 761 · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/gemini-4-2112827860713156853.md">View prompt & notes</a>
+<sub>@chetaslua · ♥ 761 · WebGL / Three.js · <a href="https://x.com/chetaslua/status/2112827860713156853">▶ X Post</a></sub><br>
+<a href="./details/multimodel/gemini-4-2112827860713156853.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gemini-4-2125001629850345678.md"><img src="./assets/multimodel-previews/gemini-4-2125001629850345678.webp" alt="A shader rendered game in HTML" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2125001629850345678.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gemini-4-2125001629850345678.webp" alt="A shader rendered game in HTML" width="100%"></a><br>
 <a href="./details/multimodel/gemini-4-2125001629850345678.md"><strong>A shader rendered game in HTML</strong></a><br>
-<sub>@kevin_t_ngo · ♥ 603 · GLSL</sub><br>
-<a href="./details/multimodel/gemini-4-2125001629850345678.md">View prompt & notes</a>
+<sub>@kevin_t_ngo · ♥ 603 · GLSL · <a href="https://x.com/kevin_t_ngo/status/2125001629850345678">▶ X Post</a></sub><br>
+<a href="./details/multimodel/gemini-4-2125001629850345678.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gemini-4-2123259795172212871.md"><img src="./assets/multimodel-previews/gemini-4-2123259795172212871.webp" alt="Artistic butterflies rendered in Three.js" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2123259795172212871.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gemini-4-2123259795172212871.webp" alt="Artistic butterflies rendered in Three.js" width="100%"></a><br>
 <a href="./details/multimodel/gemini-4-2123259795172212871.md"><strong>Artistic butterflies rendered in Three.js</strong></a><br>
-<sub>@thtbee_ · ♥ 588 · Three.js</sub><br>
-<a href="./details/multimodel/gemini-4-2123259795172212871.md">View prompt & notes</a>
+<sub>@thtbee_ · ♥ 588 · Three.js · <a href="https://x.com/thtbee_/status/2123259795172212871">▶ X Post</a></sub><br>
+<a href="./details/multimodel/gemini-4-2123259795172212871.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gemini-4-2123212198663323848.md"><img src="./assets/multimodel-previews/gemini-4-2123212198663323848.webp" alt="Interactive 3D historical sailing ship" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2123212198663323848.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gemini-4-2123212198663323848.webp" alt="Interactive 3D historical sailing ship" width="100%"></a><br>
 <a href="./details/multimodel/gemini-4-2123212198663323848.md"><strong>Interactive 3D historical sailing ship</strong></a><br>
-<sub>@abhinavflac · ♥ 575 · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/gemini-4-2123212198663323848.md">View prompt & notes</a>
+<sub>@abhinavflac · ♥ 575 · WebGL / Three.js · <a href="https://x.com/abhinavflac/status/2123212198663323848">▶ X Post</a></sub><br>
+<a href="./details/multimodel/gemini-4-2123212198663323848.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/gemini-4-2124572099750891577.md"><img src="./assets/multimodel-previews/gemini-4-2124572099750891577.webp" alt="A 3D motion teaser using Gemini 4 Neon" width="100%"></a><br>
+<a href="./details/multimodel/gemini-4-2124572099750891577.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/gemini-4-2124572099750891577.webp" alt="A 3D motion teaser using Gemini 4 Neon" width="100%"></a><br>
 <a href="./details/multimodel/gemini-4-2124572099750891577.md"><strong>A 3D motion teaser using Gemini 4 Neon</strong></a><br>
-<sub>@ai_for_success · ♥ 459 · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/gemini-4-2124572099750891577.md">View prompt & notes</a>
+<sub>@ai_for_success · ♥ 459 · WebGL / Three.js · <a href="https://x.com/ai_for_success/status/2124572099750891577">▶ X Post</a></sub><br>
+<a href="./details/multimodel/gemini-4-2124572099750891577.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 </tr>
 </table>
@@ -297,82 +350,82 @@ Alongside the 306 verified GPT-6 Astra cases below, we curated high-engagement 3
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-opus-5-5-2103835273813496100.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103835273813496100.webp" alt="3D scene · @twoclipping · 496100" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103835273813496100.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-opus-5-5-2103835273813496100.webp" alt="3D scene · @twoclipping · 496100" width="100%"></a><br>
 <a href="./details/multimodel/claude-opus-5-5-2103835273813496100.md"><strong>3D scene · @twoclipping · 496100</strong></a><br>
-<sub>@twoclipping · ♥ 2.2k · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/claude-opus-5-5-2103835273813496100.md">View prompt & notes</a>
+<sub>@twoclipping · ♥ 2.2k · WebGL / Three.js · <a href="https://x.com/twoclipping/status/2103835273813496100">▶ X Post</a></sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103835273813496100.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-opus-5-5-2102466523164274839.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2102466523164274839.webp" alt="Historic city reconstruction" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2102466523164274839.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-opus-5-5-2102466523164274839.webp" alt="Historic city reconstruction" width="100%"></a><br>
 <a href="./details/multimodel/claude-opus-5-5-2102466523164274839.md"><strong>Historic city reconstruction</strong></a><br>
-<sub>@alexalbert__ · ♥ 1.2k · Blender</sub><br>
-<a href="./details/multimodel/claude-opus-5-5-2102466523164274839.md">View prompt & notes</a>
+<sub>@alexalbert__ · ♥ 1.2k · Blender · <a href="https://x.com/alexalbert__/status/2102466523164274839">▶ X Post</a></sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2102466523164274839.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-opus-5-5-2103576084499358051.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103576084499358051.webp" alt="Motion graphics · @leonabboud · 358051" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103576084499358051.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-opus-5-5-2103576084499358051.webp" alt="Motion graphics · @leonabboud · 358051" width="100%"></a><br>
 <a href="./details/multimodel/claude-opus-5-5-2103576084499358051.md"><strong>Motion graphics · @leonabboud · 358051</strong></a><br>
-<sub>@leonabboud · ♥ 937 · Three.js</sub><br>
-<a href="./details/multimodel/claude-opus-5-5-2103576084499358051.md">View prompt & notes</a>
+<sub>@leonabboud · ♥ 937 · Three.js · <a href="https://x.com/leonabboud/status/2103576084499358051">▶ X Post</a></sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103576084499358051.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-opus-5-5-2102919394775220530.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2102919394775220530.webp" alt="1990s demoscene" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2102919394775220530.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-opus-5-5-2102919394775220530.webp" alt="1990s demoscene" width="100%"></a><br>
 <a href="./details/multimodel/claude-opus-5-5-2102919394775220530.md"><strong>1990s demoscene</strong></a><br>
-<sub>@gandamu_ml · ♥ 770 · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/claude-opus-5-5-2102919394775220530.md">View prompt & notes</a>
+<sub>@gandamu_ml · ♥ 770 · WebGL / Three.js · <a href="https://x.com/gandamu_ml/status/2102919394775220530">▶ X Post</a></sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2102919394775220530.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-opus-5-5-2103485566570369333.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103485566570369333.webp" alt="3D scene · @__morse · 369333" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103485566570369333.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-opus-5-5-2103485566570369333.webp" alt="3D scene · @__morse · 369333" width="100%"></a><br>
 <a href="./details/multimodel/claude-opus-5-5-2103485566570369333.md"><strong>3D scene · @__morse · 369333</strong></a><br>
-<sub>@__morse · ♥ 287 · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/claude-opus-5-5-2103485566570369333.md">View prompt & notes</a>
+<sub>@__morse · ♥ 287 · WebGL / Three.js · <a href="https://x.com/__morse/status/2103485566570369333">▶ X Post</a></sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103485566570369333.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-opus-5-5-2103757371357229129.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103757371357229129.webp" alt="Motion graphics · @mattiapomelli · 229129" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103757371357229129.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-opus-5-5-2103757371357229129.webp" alt="Motion graphics · @mattiapomelli · 229129" width="100%"></a><br>
 <a href="./details/multimodel/claude-opus-5-5-2103757371357229129.md"><strong>Motion graphics · @mattiapomelli · 229129</strong></a><br>
-<sub>@mattiapomelli · ♥ 248 · Three.js · GLSL</sub><br>
-<a href="./details/multimodel/claude-opus-5-5-2103757371357229129.md">View prompt & notes</a>
+<sub>@mattiapomelli · ♥ 248 · Three.js · GLSL · <a href="https://x.com/mattiapomelli/status/2103757371357229129">▶ X Post</a></sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103757371357229129.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-opus-5-5-2103789415323562325.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103789415323562325.webp" alt="Interactive scene · @froessell · 562325" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103789415323562325.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-opus-5-5-2103789415323562325.webp" alt="Interactive scene · @froessell · 562325" width="100%"></a><br>
 <a href="./details/multimodel/claude-opus-5-5-2103789415323562325.md"><strong>Interactive scene · @froessell · 562325</strong></a><br>
-<sub>@froessell · ♥ 226 · Three.js · Game Engine</sub><br>
-<a href="./details/multimodel/claude-opus-5-5-2103789415323562325.md">View prompt & notes</a>
+<sub>@froessell · ♥ 226 · Three.js · Game Engine · <a href="https://x.com/froessell/status/2103789415323562325">▶ X Post</a></sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103789415323562325.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-opus-5-5-2103517930424332386.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103517930424332386.webp" alt="Motion graphics · @itisRazak · 332386" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103517930424332386.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-opus-5-5-2103517930424332386.webp" alt="Motion graphics · @itisRazak · 332386" width="100%"></a><br>
 <a href="./details/multimodel/claude-opus-5-5-2103517930424332386.md"><strong>Motion graphics · @itisRazak · 332386</strong></a><br>
-<sub>@itisRazak · ♥ 160 · Three.js</sub><br>
-<a href="./details/multimodel/claude-opus-5-5-2103517930424332386.md">View prompt & notes</a>
+<sub>@itisRazak · ♥ 160 · Three.js · <a href="https://x.com/itisRazak/status/2103517930424332386">▶ X Post</a></sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103517930424332386.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-opus-5-5-2103802923465768972.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103802923465768972.webp" alt="Painting world exploration" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103802923465768972.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-opus-5-5-2103802923465768972.webp" alt="Painting world exploration" width="100%"></a><br>
 <a href="./details/multimodel/claude-opus-5-5-2103802923465768972.md"><strong>Painting world exploration</strong></a><br>
-<sub>@MandelDuck · ♥ 76 · WebGL / Three.js</sub><br>
-<a href="./details/multimodel/claude-opus-5-5-2103802923465768972.md">View prompt & notes</a>
+<sub>@MandelDuck · ♥ 76 · WebGL / Three.js · <a href="https://x.com/MandelDuck/status/2103802923465768972">▶ X Post</a></sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103802923465768972.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-opus-5-5-2103119648271290566.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103119648271290566.webp" alt="3D scene · @AxtonLiu · 290566" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103119648271290566.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-opus-5-5-2103119648271290566.webp" alt="3D scene · @AxtonLiu · 290566" width="100%"></a><br>
 <a href="./details/multimodel/claude-opus-5-5-2103119648271290566.md"><strong>3D scene · @AxtonLiu · 290566</strong></a><br>
-<sub>@AxtonLiu · ♥ 72 · WebGL · GLSL</sub><br>
-<a href="./details/multimodel/claude-opus-5-5-2103119648271290566.md">View prompt & notes</a>
+<sub>@AxtonLiu · ♥ 72 · WebGL · GLSL · <a href="https://x.com/AxtonLiu/status/2103119648271290566">▶ X Post</a></sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103119648271290566.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-opus-5-5-2103800569584562538.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103800569584562538.webp" alt="Explainer animation · @ajith_io · 562538" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103800569584562538.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-opus-5-5-2103800569584562538.webp" alt="Explainer animation · @ajith_io · 562538" width="100%"></a><br>
 <a href="./details/multimodel/claude-opus-5-5-2103800569584562538.md"><strong>Explainer animation · @ajith_io · 562538</strong></a><br>
-<sub>@ajith_io · ♥ 62 · Three.js · GLSL</sub><br>
-<a href="./details/multimodel/claude-opus-5-5-2103800569584562538.md">View prompt & notes</a>
+<sub>@ajith_io · ♥ 62 · Three.js · GLSL · <a href="https://x.com/ajith_io/status/2103800569584562538">▶ X Post</a></sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103800569584562538.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 <td width="33%" valign="top">
-<a href="./details/multimodel/claude-opus-5-5-2103736579449868515.md"><img src="./assets/multimodel-previews/claude-opus-5-5-2103736579449868515.webp" alt="3D scene · @Sayan_shanky · 868515" width="100%"></a><br>
+<a href="./details/multimodel/claude-opus-5-5-2103736579449868515.md"><img src="https://media.beatapi.io/showcase/awesome-3d-prompts/multimodel/claude-opus-5-5-2103736579449868515.webp" alt="3D scene · @Sayan_shanky · 868515" width="100%"></a><br>
 <a href="./details/multimodel/claude-opus-5-5-2103736579449868515.md"><strong>3D scene · @Sayan_shanky · 868515</strong></a><br>
-<sub>@Sayan_shanky · ♥ 43 · Three.js · GLSL</sub><br>
-<a href="./details/multimodel/claude-opus-5-5-2103736579449868515.md">View prompt & notes</a>
+<sub>@Sayan_shanky · ♥ 43 · Three.js · GLSL · <a href="https://x.com/Sayan_shanky/status/2103736579449868515">▶ X Post</a></sub><br>
+<a href="./details/multimodel/claude-opus-5-5-2103736579449868515.md"><b>✨ Free Prompt & Notes</b></a>
 </td>
 </tr>
 </table>
@@ -402,7 +455,7 @@ I asked Astra to turn an empty room into a furnished 3D concept—and keep every
 
 **Model:** GPT-6 Astra · **Engine:** Blender · **Prompt fidelity:** Creator-stated
 
-**Source:** Generator · [Full evidence and rights notes](details/20-m-bed-desk-sofa-kitchen-409988.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/20-m-bed-desk-sofa-kitchen-409988/video-748fe6a83741.webm)
+**Source:** Generator · [▶ Original X Post](https://x.com/groovestreetgen/status/2096377743701409988) · [Full evidence and rights notes](details/20-m-bed-desk-sofa-kitchen-409988.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/20-m-bed-desk-sofa-kitchen-409988/video-748fe6a83741.webm)
 
 ---
 
@@ -425,7 +478,7 @@ I asked Astra to turn an empty room into a furnished 3D concept—and keep every
 
 **Model:** GPT-6 Astra · **Engine:** Blender · **Prompt fidelity:** Source-stated
 
-**Source:** ほーきー(Hawkie) | AI× ||||||||||||||||||||||||||||| · [Full evidence and rights notes](details/3d-gpt-6-astra-blender-mcp-753410.md)
+**Source:** ほーきー(Hawkie) | AI× ||||||||||||||||||||||||||||| · [▶ Original X Post](https://x.com/hawkymisc/status/2096797700922753410) · [Full evidence and rights notes](details/3d-gpt-6-astra-blender-mcp-753410.md)
 
 ---
 
@@ -448,7 +501,7 @@ a couple of weeks ago I built a 3d morphogenesis harness that builds better 3d m
 
 **Model:** GPT-6 Astra · **Engine:** Blender · **Prompt fidelity:** Creator-stated
 
-**Source:** Andreas Xirtus 📐 · [Full evidence and rights notes](details/a-couple-of-weeks-ago-i-built-a-3d-morphogenesis-harness-that-124515.md)
+**Source:** Andreas Xirtus 📐 · [▶ Original X Post](https://x.com/andreasxirtus/status/2095794528410124515) · [Full evidence and rights notes](details/a-couple-of-weeks-ago-i-built-a-3d-morphogenesis-harness-that-124515.md)
 
 ---
 
@@ -489,7 +542,7 @@ Take control of my computer using GPT-6 Astra and do the following:
 
 **Model:** GPT-6 Astra · **Engine:** Blender · **Prompt fidelity:** Verbatim
 
-**Source:** Higgsfield AI 🧩 · [Full evidence and rights notes](details/agi-is-100-solved-660277.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/agi-is-100-solved-660277/video-868d8555a801.webm)
+**Source:** Higgsfield AI 🧩 · [▶ Original X Post](https://x.com/higgsfield_ai/status/2096342420543660277) · [Full evidence and rights notes](details/agi-is-100-solved-660277.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/agi-is-100-solved-660277/video-868d8555a801.webm)
 
 ---
 
@@ -512,7 +565,7 @@ Asked GPT-6 Astra to design the Arc du Carrousel in Blender and it literally pul
 
 **Model:** GPT-6 Astra · **Engine:** Blender · **Prompt fidelity:** Source-stated
 
-**Source:** Arthur Bouffard · [Full evidence and rights notes](details/asked-gpt-6-astra-to-design-the-arc-du-carrousel-in-blender-129512.md)
+**Source:** Arthur Bouffard · [▶ Original X Post](https://x.com/arthurbfrd/status/2095849062545129512) · [Full evidence and rights notes](details/asked-gpt-6-astra-to-design-the-arc-du-carrousel-in-blender-129512.md)
 
 ---
 
@@ -535,7 +588,7 @@ asked GPT 6 Astra to recreate the 2017 Roblox Anthem Trailer in Blender.
 
 **Model:** GPT-6 Astra · **Engine:** Blender · **Prompt fidelity:** Source-stated
 
-**Source:** HeIsTrollingLolEhmmRofl ☭ᛦ · [Full evidence and rights notes](details/asked-gpt-6-astra-to-recreate-the-2017-roblox-anthem-trailer-in-161673.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-recreate-the-2017-roblox-anthem-trailer-in-161673/video-29b10efc02bd.webm)
+**Source:** HeIsTrollingLolEhmmRofl ☭ᛦ · [▶ Original X Post](https://x.com/LeftWingFash/status/2097193662283161673) · [Full evidence and rights notes](details/asked-gpt-6-astra-to-recreate-the-2017-roblox-anthem-trailer-in-161673.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-recreate-the-2017-roblox-anthem-trailer-in-161673/video-29b10efc02bd.webm)
 
 ---
 
@@ -558,7 +611,7 @@ asked GPT 6 Astra to recreate the 2017 Roblox Anthem Trailer in Blender.
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Source-stated
 
-**Source:** Adam也叫吉米 · [Full evidence and rights notes](details/3d-551649.md)
+**Source:** Adam也叫吉米 · [▶ Original X Post](https://x.com/Adam38363368936/status/2096787471107551649) · [Full evidence and rights notes](details/3d-551649.md)
 
 ---
 
@@ -587,7 +640,7 @@ Create an original interface that leaves the scene unobstructed. Build in stages
 
 **Model:** GPT-6 Astra · **Engine:** Blender + Three.js · **Prompt fidelity:** Verbatim
 
-**Source:** Larus Canus · [Full evidence and rights notes](details/a-few-chats-with-gpt-6-astra-turned-into-an-interactive-3d-857181.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/a-few-chats-with-gpt-6-astra-turned-into-an-interactive-3d-857181/video-59479f233d0b.webm)
+**Source:** Larus Canus · [▶ Original X Post](https://x.com/MrLarus/status/2096971051334857181) · [Full evidence and rights notes](details/a-few-chats-with-gpt-6-astra-turned-into-an-interactive-3d-857181.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/a-few-chats-with-gpt-6-astra-turned-into-an-interactive-3d-857181/video-59479f233d0b.webm)
 
 ---
 
@@ -610,7 +663,7 @@ AGI怕是真的要来了！！
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Creator-stated
 
-**Source:** Rion Wu · [Full evidence and rights notes](details/agi-770671.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/agi-770671/video-b824d2a82541.webm)
+**Source:** Rion Wu · [▶ Original X Post](https://x.com/rionaifantasy/status/2096163579925770671) · [Full evidence and rights notes](details/agi-770671.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/agi-770671/video-b824d2a82541.webm)
 
 ---
 
@@ -633,7 +686,7 @@ asked GPT 6 Astra to build a knight vs mage battle in threejs
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Source-stated
 
-**Source:** Leon Lin · [Full evidence and rights notes](details/asked-gpt-6-astra-to-build-a-knight-vs-mage-battle-in-357923.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-build-a-knight-vs-mage-battle-in-357923/video-6947046d9f83.webm)
+**Source:** Leon Lin · [▶ Original X Post](https://x.com/LexnLin/status/2096799556478357923) · [Full evidence and rights notes](details/asked-gpt-6-astra-to-build-a-knight-vs-mage-battle-in-357923.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-build-a-knight-vs-mage-battle-in-357923/video-6947046d9f83.webm)
 
 ---
 
@@ -656,7 +709,7 @@ hey gpt-6 astra, make me VALORANT in three.js, make no mistakes. as a map use va
 
 **Model:** GPT-6 Astra · **Engine:** Three.js · **Prompt fidelity:** Verbatim
 
-**Source:** valohabercisi · [Full evidence and rights notes](details/asked-gpt-6-astra-to-make-valorant-069548.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-make-valorant-069548/video-701f79da4797.webm)
+**Source:** valohabercisi · [▶ Original X Post](https://x.com/valohabercisi/status/2096550643599069548) · [Full evidence and rights notes](details/asked-gpt-6-astra-to-make-valorant-069548.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-make-valorant-069548/video-701f79da4797.webm)
 
 ---
 
@@ -679,7 +732,7 @@ Build a finished, polished kart racer in Roblox Studio via Roblox MCP. Create co
 
 **Model:** GPT-6 Astra · **Engine:** Blender + Three.js · **Prompt fidelity:** Verbatim
 
-**Source:** Givros · [Full evidence and rights notes](details/build-a-finished-polished-kart-racer-in-roblox-studio-via-roblox-mcp-331665.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/build-a-finished-polished-kart-racer-in-roblox-studio-via-roblox-mcp-331665/video-46c58fdbf0b7.webm)
+**Source:** Givros · [▶ Original X Post](https://x.com/givros/status/2096219700879331665) · [Full evidence and rights notes](details/build-a-finished-polished-kart-racer-in-roblox-studio-via-roblox-mcp-331665.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/build-a-finished-polished-kart-racer-in-roblox-studio-via-roblox-mcp-331665/video-46c58fdbf0b7.webm)
 
 ---
 
@@ -702,7 +755,7 @@ Asked GPT-6 Astra to build The City Above in Three.js.
 
 **Model:** GPT-6 Astra · **Engine:** Three.js + Unreal Engine · **Prompt fidelity:** Source-stated
 
-**Source:** Pankaj Kumar · [Full evidence and rights notes](details/asked-gpt-6-astra-to-build-the-city-above-in-three-js-536826.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-build-the-city-above-in-three-js-536826/video-777ffe454c38.webm)
+**Source:** Pankaj Kumar · [▶ Original X Post](https://x.com/pankajkumar_dev/status/2096795601828536826) · [Full evidence and rights notes](details/asked-gpt-6-astra-to-build-the-city-above-in-three-js-536826.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-build-the-city-above-in-three-js-536826/video-777ffe454c38.webm)
 
 ---
 
@@ -725,7 +778,7 @@ higgsfield x gpt-6 astra turns one prompt into a 3d game
 
 **Model:** GPT-6 Astra · **Engine:** Unreal Engine + Unity + Godot · **Prompt fidelity:** Source-stated
 
-**Source:** cryptopsihoz · [Full evidence and rights notes](details/astra-writes-the-game-higgsfield-dresses-it-you-just-play-929938.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/astra-writes-the-game-higgsfield-dresses-it-you-just-play-929938/video-11e998a566a9.webm)
+**Source:** cryptopsihoz · [▶ Original X Post](https://x.com/rimtoln/status/2096937327645929938) · [Full evidence and rights notes](details/astra-writes-the-game-higgsfield-dresses-it-you-just-play-929938.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/astra-writes-the-game-higgsfield-dresses-it-you-just-play-929938/video-11e998a566a9.webm)
 
 ---
 
@@ -748,7 +801,7 @@ Build a new 3D city scene for me. I want several type of buildings (diff heights
 
 **Model:** GPT-6 Astra · **Engine:** Unity · **Prompt fidelity:** Creator-stated
 
-**Source:** Andrew Walko · [Full evidence and rights notes](details/build-a-new-3d-city-scene-for-me-i-want-several-type-834641.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/build-a-new-3d-city-scene-for-me-i-want-several-type-834641/video-f8d8ed010410.webm)
+**Source:** Andrew Walko · [▶ Original X Post](https://x.com/AndrewWalko/status/2095987508475834641) · [Full evidence and rights notes](details/build-a-new-3d-city-scene-for-me-i-want-several-type-834641.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/build-a-new-3d-city-scene-for-me-i-want-several-type-834641/video-f8d8ed010410.webm)
 
 ---
 
@@ -800,7 +853,7 @@ When details are unspecified, choose whatever produces the most impressive, ener
 
 **Model:** GPT-6 Astra · **Engine:** Godot · **Prompt fidelity:** Verbatim
 
-**Source:** AiBattle · [Full evidence and rights notes](details/create-a-visually-spectacular-highly-polished-3d-sonic-the-hedgehog-vertical-slice-536086.md)
+**Source:** AiBattle · [▶ Original X Post](https://x.com/AiBattle_/status/2096056285896536086) · [Full evidence and rights notes](details/create-a-visually-spectacular-highly-polished-3d-sonic-the-hedgehog-vertical-slice-536086.md)
 
 ---
 
@@ -823,7 +876,7 @@ When details are unspecified, choose whatever produces the most impressive, ener
 
 **Model:** GPT-6 Astra · **Engine:** Unreal Engine · **Prompt fidelity:** Creator-stated
 
-**Source:** Ran.627 · [Full evidence and rights notes](details/gpt-6-astra-796943.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-796943/video-8dd49c8f39f1.webm)
+**Source:** Ran.627 · [▶ Original X Post](https://x.com/Nin19536/status/2097163153276796943) · [Full evidence and rights notes](details/gpt-6-astra-796943.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-796943/video-8dd49c8f39f1.webm)
 
 ---
 
@@ -846,7 +899,7 @@ It one-shot a playable COD game on a small budget:
 
 **Model:** GPT-6 Astra · **Engine:** Unreal Engine · **Prompt fidelity:** Source-stated
 
-**Source:** Jay @ LegalOS · [Full evidence and rights notes](details/gpt-6-astra-is-truly-insane-608401.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-truly-insane-608401/video-bfe166fe25e4.webm)
+**Source:** Jay @ LegalOS · [▶ Original X Post](https://x.com/jaykhan/status/2096775247328608401) · [Full evidence and rights notes](details/gpt-6-astra-is-truly-insane-608401.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-is-truly-insane-608401/video-bfe166fe25e4.webm)
 
 ---
 
@@ -870,7 +923,7 @@ It gave me exact rebuilt in breathtaking 3D in a single prompt.
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Source-stated
 
-**Source:** Choblin · [Full evidence and rights notes](details/asked-gpt-6-astra-to-recreate-the-titanic-s-final-night-290438.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-recreate-the-titanic-s-final-night-290438/video-d4475127aac0.webm)
+**Source:** Choblin · [▶ Original X Post](https://x.com/choblin29/status/2096490252865290438) · [Full evidence and rights notes](details/asked-gpt-6-astra-to-recreate-the-titanic-s-final-night-290438.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-recreate-the-titanic-s-final-night-290438/video-d4475127aac0.webm)
 
 ---
 
@@ -894,7 +947,7 @@ It built this in Blender.
 
 **Model:** GPT-6 Astra · **Engine:** Blender · **Prompt fidelity:** Source-stated
 
-**Source:** Schmul Rosenzweig · [Full evidence and rights notes](details/gave-gpt-6-astra-a-watch-photo-it-built-this-in-blender-997618.md)
+**Source:** Schmul Rosenzweig · [▶ Original X Post](https://x.com/Golfrrr69/status/2096670690912997618) · [Full evidence and rights notes](details/gave-gpt-6-astra-a-watch-photo-it-built-this-in-blender-997618.md)
 
 ---
 
@@ -917,7 +970,7 @@ Starting from a four-angle reference image, we built a clean, textured and anima
 
 **Model:** GPT-6 Astra · **Engine:** Blender · **Prompt fidelity:** Creator-stated
 
-**Source:** Xen Studios · [Full evidence and rights notes](details/gpt-6-astra-higgsfield-blender-cinema-4d-a-new-era-for-product-397560.md)
+**Source:** Xen Studios · [▶ Original X Post](https://x.com/XenStudiosUK/status/2097064044146397560) · [Full evidence and rights notes](details/gpt-6-astra-higgsfield-blender-cinema-4d-a-new-era-for-product-397560.md)
 
 ---
 
@@ -941,7 +994,7 @@ It opens blender, researches the map, builds it accurately and gives me some bas
 
 **Model:** GPT-6 Astra · **Engine:** Blender · **Prompt fidelity:** Creator-stated
 
-**Source:** JeffDraws · [Full evidence and rights notes](details/i-asked-gpt-6-astra-to-model-the-starting-village-from-xenogears-627798.md)
+**Source:** JeffDraws · [▶ Original X Post](https://x.com/JeffDraws/status/2096380719572627798) · [Full evidence and rights notes](details/i-asked-gpt-6-astra-to-model-the-starting-village-from-xenogears-627798.md)
 
 ---
 
@@ -964,7 +1017,7 @@ I created this 3D motion for a website.
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Creator-stated
 
-**Source:** Dmitry🍀 | AI Visuals · [Full evidence and rights notes](details/i-created-this-3d-motion-for-a-website-650198.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-created-this-3d-motion-for-a-website-650198/video-06ee2762197d.webm)
+**Source:** Dmitry🍀 | AI Visuals · [▶ Original X Post](https://x.com/DmitryEdit/status/2096918983647650198) · [Full evidence and rights notes](details/i-created-this-3d-motion-for-a-website-650198.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-created-this-3d-motion-for-a-website-650198/video-06ee2762197d.webm)
 
 ---
 
@@ -987,7 +1040,7 @@ I used GPT-6 Astra to create a 3D website that breaks down how Michelangelo carv
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Creator-stated
 
-**Source:** Priyanka Vergadia · [Full evidence and rights notes](details/i-used-gpt-6-astra-to-create-a-3d-website-that-breaks-176672.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-create-a-3d-website-that-breaks-176672/video-0bf7563fe2a0.webm)
+**Source:** Priyanka Vergadia · [▶ Original X Post](https://x.com/pvergadia/status/2097200054499176672) · [Full evidence and rights notes](details/i-used-gpt-6-astra-to-create-a-3d-website-that-breaks-176672.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-create-a-3d-website-that-breaks-176672/video-0bf7563fe2a0.webm)
 
 ---
 
@@ -1010,7 +1063,7 @@ prototype me a full Microduck
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Verbatim
 
-**Source:** Ronin · [Full evidence and rights notes](details/everyone-is-using-gpt-6-astra-to-make-games-i-had-it-354155.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/everyone-is-using-gpt-6-astra-to-make-games-i-had-it-354155/video-83276eb68915.webm)
+**Source:** Ronin · [▶ Original X Post](https://x.com/DeRonin_/status/2096567918859354155) · [Full evidence and rights notes](details/everyone-is-using-gpt-6-astra-to-make-games-i-had-it-354155.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/everyone-is-using-gpt-6-astra-to-make-games-i-had-it-354155/video-83276eb68915.webm)
 
 ---
 
@@ -1050,7 +1103,7 @@ GPT-6 Astra 连续运行 8h 的成果（还在继续制作影片中……
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Verbatim
 
-**Source:** -Zho- · [Full evidence and rights notes](details/gpt-6-astra-8h-093076.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-8h-093076/video-647498695b35.webm)
+**Source:** -Zho- · [▶ Original X Post](https://x.com/ZHO_ZHO_ZHO/status/2096195128927093076) · [Full evidence and rights notes](details/gpt-6-astra-8h-093076.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/gpt-6-astra-8h-093076/video-647498695b35.webm)
 
 ---
 
@@ -1073,7 +1126,7 @@ I asked GPT-6 Astra to build a complete CAD/CAM/MES system so our clients can qu
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Creator-stated
 
-**Source:** Alfonso Tamés · [Full evidence and rights notes](details/i-asked-gpt-6-astra-to-build-a-complete-cad-cam-mes-112766.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-a-complete-cad-cam-mes-112766/video-bd0fb53ca6ea.webm)
+**Source:** Alfonso Tamés · [▶ Original X Post](https://x.com/alfonsotames/status/2096698742439112766) · [Full evidence and rights notes](details/i-asked-gpt-6-astra-to-build-a-complete-cad-cam-mes-112766.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-asked-gpt-6-astra-to-build-a-complete-cad-cam-mes-112766/video-bd0fb53ca6ea.webm)
 
 ---
 
@@ -1096,7 +1149,7 @@ I asked @openai GPT 6 Astra to create 3d printable model of Cybertruck.
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Creator-stated
 
-**Source:** Sergeant Patel · [Full evidence and rights notes](details/i-asked-openai-gpt-6-astra-to-create-3d-printable-model-of-194118.md)
+**Source:** Sergeant Patel · [▶ Original X Post](https://x.com/sgtpatel/status/2096685771688194118) · [Full evidence and rights notes](details/i-asked-openai-gpt-6-astra-to-create-3d-printable-model-of-194118.md)
 
 ---
 
@@ -1119,7 +1172,7 @@ I told it to use computer use in Fusion 360.
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Creator-stated
 
-**Source:** Daniel Griesser · [Full evidence and rights notes](details/i-had-my-touch-of-agi-moment-yesterday-216790.md)
+**Source:** Daniel Griesser · [▶ Original X Post](https://x.com/DanielGri/status/2096852983468216790) · [Full evidence and rights notes](details/i-had-my-touch-of-agi-moment-yesterday-216790.md)
 
 ---
 
@@ -1142,7 +1195,7 @@ I used GPT-6 Astra to create a 3D website that pulls apart the humanoid anatomy 
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Creator-stated
 
-**Source:** Michelle Sun · [Full evidence and rights notes](details/i-used-gpt-6-astra-to-create-a-3d-website-that-pulls-896065.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-create-a-3d-website-that-pulls-896065/video-b31e2a966eca.webm)
+**Source:** Michelle Sun · [▶ Original X Post](https://x.com/michellelsun/status/2097064000806896065) · [Full evidence and rights notes](details/i-used-gpt-6-astra-to-create-a-3d-website-that-pulls-896065.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/i-used-gpt-6-astra-to-create-a-3d-website-that-pulls-896065/video-b31e2a966eca.webm)
 
 ---
 
@@ -1165,7 +1218,7 @@ I used GPT-6 Astra to create a 3D website that pulls apart the humanoid anatomy 
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Verbatim
 
-**Source:** die · [Full evidence and rights notes](details/1-1-r-type-541488.md)
+**Source:** die · [▶ Original X Post](https://x.com/die2000/status/2096101876735541488) · [Full evidence and rights notes](details/1-1-r-type-541488.md)
 
 ---
 
@@ -1190,7 +1243,7 @@ make an intro video of 30-60s showing nice visuals (maybe the 3d of the car)? an
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Verbatim
 
-**Source:** Dan ⚡️ · [Full evidence and rights notes](details/1-shotted-this-w-gpt-6-astra-964963.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/1-shotted-this-w-gpt-6-astra-964963/video-90bce189147d.webm)
+**Source:** Dan ⚡️ · [▶ Original X Post](https://x.com/d4m1n/status/2096258259459964963) · [Full evidence and rights notes](details/1-shotted-this-w-gpt-6-astra-964963.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/1-shotted-this-w-gpt-6-astra-964963/video-90bce189147d.webm)
 
 ---
 
@@ -1213,7 +1266,7 @@ For complex elements like statues, I asked it to use Image Gen skill first to cr
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Creator-stated
 
-**Source:** Tiago Antunes · [Full evidence and rights notes](details/a-trick-that-improved-my-3d-results-with-gpt-6-astra-a-373286.md)
+**Source:** Tiago Antunes · [▶ Original X Post](https://x.com/tiagomanel/status/2096920387896373286) · [Full evidence and rights notes](details/a-trick-that-improved-my-3d-results-with-gpt-6-astra-a-373286.md)
 
 ---
 
@@ -1237,7 +1290,7 @@ We ended up with an addictive Super Heavy catch game built around SpaceX’s Lou
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Creator-stated
 
-**Source:** KD101 · [Full evidence and rights notes](details/agi-is-here-381458.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/agi-is-here-381458/video-5f57315ebe71.webm)
+**Source:** KD101 · [▶ Original X Post](https://x.com/KushDaddyOG101/status/2097076033564381458) · [Full evidence and rights notes](details/agi-is-here-381458.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/agi-is-here-381458/video-5f57315ebe71.webm)
 
 ---
 
@@ -1260,7 +1313,7 @@ GPT-6 Astraとblenderで街を作ってみた！
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Source-stated
 
-**Source:** MiraMusic · [Full evidence and rights notes](details/ai-006358.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/ai-006358/video-f79ef2247a15.webm)
+**Source:** MiraMusic · [▶ Original X Post](https://x.com/MiraMusic_AI/status/2096441679847006358) · [Full evidence and rights notes](details/ai-006358.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/ai-006358/video-f79ef2247a15.webm)
 
 ---
 
@@ -1283,7 +1336,7 @@ Asked GPT-6 Astra to build an interactive 3D visualization of a V8 engine.
 
 **Model:** GPT-6 Astra · **Engine:** Not specified in source · **Prompt fidelity:** Source-stated
 
-**Source:** Dhruv · [Full evidence and rights notes](details/asked-gpt-6-astra-to-build-an-interactive-3d-visualization-of-a-028703.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-build-an-interactive-3d-visualization-of-a-028703/video-75942cdd7848.webm)
+**Source:** Dhruv · [▶ Original X Post](https://x.com/HeyDhruvv/status/2096441229341028703) · [Full evidence and rights notes](details/asked-gpt-6-astra-to-build-an-interactive-3d-visualization-of-a-028703.md) · [Watch WebM](https://media.beatapi.io/prompt-gallery/gpt-6-astra-3d/asked-gpt-6-astra-to-build-an-interactive-3d-visualization-of-a-028703/video-75942cdd7848.webm)
 
 ---
 

@@ -13,8 +13,8 @@
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Dasep Moch Luay
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Dasep Moch Luay · [Original Post on X](https://x.com/dasepmochly/status/2096134318544568577)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

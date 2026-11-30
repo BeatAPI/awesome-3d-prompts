@@ -13,8 +13,8 @@ This is sick! I built the entire city of Gurgaon in 3D using GPT-6 Astra
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Yajat Gulati
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Yajat Gulati · [Original Post on X](https://x.com/GulatiYajat/status/2096659142534676684)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

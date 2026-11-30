@@ -13,8 +13,8 @@
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** LerSent
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** LerSent · [Original Post on X](https://x.com/LerSentAI/status/2096092845962637622)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

@@ -13,8 +13,8 @@
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** 河瀬 葵@AIコミュニティ責任者
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** 河瀬 葵@AIコミュニティ責任者 · [Original Post on X](https://x.com/kawaseaoi_AI/status/2096005549251002826)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

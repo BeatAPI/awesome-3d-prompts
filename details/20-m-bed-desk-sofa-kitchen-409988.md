@@ -13,8 +13,8 @@
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Generator
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Generator · [Original Post on X](https://x.com/groovestreetgen/status/2096377743701409988)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

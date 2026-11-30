@@ -13,8 +13,8 @@
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Source-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** ヒルトル・フィリップ太郎
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** ヒルトル・フィリップ太郎 · [Original Post on X](https://x.com/philitaro/status/2096151078329012605)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

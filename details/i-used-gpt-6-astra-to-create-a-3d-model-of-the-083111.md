@@ -13,8 +13,8 @@ I used GPT-6 Astra to create a 3D model of the vocal tract and larynx for speech
 - **Category:** Agent Workflows
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Darby 🖍️💫
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Darby 🖍️💫 · [Original Post on X](https://x.com/Darbybailey/status/2096791633719083111)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

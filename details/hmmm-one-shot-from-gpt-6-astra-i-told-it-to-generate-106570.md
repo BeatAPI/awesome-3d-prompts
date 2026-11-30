@@ -13,8 +13,8 @@ hmmm, one shot from GPT 6 Astra😐 i told it to generate assets using blender
 - **Category:** Web 3D
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Chimze Art 🇲🇼
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Chimze Art 🇲🇼 · [Original Post on X](https://x.com/chimze_art/status/2096117651911106570)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

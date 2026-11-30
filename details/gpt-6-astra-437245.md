@@ -13,8 +13,8 @@
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** asagi
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** asagi · [Original Post on X](https://x.com/asagilf/status/2096124859814437245)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

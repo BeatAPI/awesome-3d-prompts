@@ -13,8 +13,8 @@ I told it to install Blender on its own computer (Work mode) and then make Furin
 - **Category:** Blender Scenes
 - **Prompt fidelity:** Creator-stated instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** Hunter
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** Hunter · [Original Post on X](https://x.com/hunoematic/status/2097231837630247358)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 

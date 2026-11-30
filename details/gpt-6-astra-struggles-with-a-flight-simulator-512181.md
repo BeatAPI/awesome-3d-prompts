@@ -13,8 +13,8 @@ GPT-6 ASTRA STRUGGLES WITH A FLIGHT SIMULATOR 😭
 - **Category:** Web 3D
 - **Prompt fidelity:** Verbatim source instruction
 - **Source checked:** 2026-09-08
-- **Creator Credit:** aditya
-- **Rights:** review-required; self-hosted preview and prompt retain creator attribution
+- **Creator Credit:** aditya · [Original Post on X](https://x.com/adxtyahq/status/2096236137266512181)
+- **Rights:** review-required; self-hosted preview on `media.beatapi.io` and prompt retain creator attribution
 
 ## Prompt
 
