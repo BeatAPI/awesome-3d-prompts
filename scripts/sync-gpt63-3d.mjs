@@ -1,0 +1,15 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {execFileSync} from 'node:child_process';
+import assert from 'node:assert/strict';
+const root=fileURLToPath(new URL('../',import.meta.url));
+const source=path.resolve(process.argv[2] || path.join(root,'../awesome-gpt-6-3-astra-prompts'));
+execFileSync(process.execPath,[path.join(source,'scripts/validate.mjs')],{stdio:'inherit'});
+const read=f=>JSON.parse(fs.readFileSync(path.join(source,'data',f),'utf8'));
+const selected=[...read('cases.json'),...read('blueprints.json')].filter(r=>r.is_3d_featured);
+assert(selected.filter(r=>r.prompt_status==='blueprint').length>=3);
+const dest=path.join(root,'data/gpt-6-3-astra-3d.json');
+fs.writeFileSync(dest+'.tmp',JSON.stringify(selected,null,2)+'\n'); fs.renameSync(dest+'.tmp',dest);
+execFileSync(process.execPath,[path.join(root,'scripts/generate.mjs')],{stdio:'inherit'});
+console.log('Synced '+selected.length+' featured 3D records');

@@ -1,0 +1,862 @@
+[
+  {
+    "slug": "astra63-sutro-baths-blender",
+    "title": "Sutro Baths before the fire: a 60-second Blender fly-through",
+    "title_zh": "旧金山历史建筑 Sutro Baths 60秒 4K Blender 电影级重建 + 子 Agent 消 CG 感自审",
+    "category": "blender-3d-cinematic",
+    "creator_handle": "@sharifshameem",
+    "source_url": "https://x.com/sharifshameem/status/2131470229683548483",
+    "prompt_text": "[Prompt 1]\nI want you to create, design, and render Sutro Baths in San Francisco before it was demolished as a photorealistic scene in Blender. You should collect as many photos of Sutro Baths as possible before it was demolished. Find the scene I made with the Palace of Fine arts. That is one of my favorite scenes.\n\nRender a 60 second 4k fly through of the scene. Make it look photorealistic. Take a look at my other thread with Times Square and look at all the feedback I gave you there. Look at all the feedback I gave you in the Palace of Fine arts thread too. All that feedback applies here too.\n\nMake the scene incredibly detailed, with people doing things that appear realistic. Success is graded on the realism of the scene, the models and scene itself resembling reality, and also how aesthetically and visually pleasing it is to watch the final scene. Take a big emphasis on getting the models, textures, and lighting to be true to reality.\n\n[Prompt 2 — Subagent Anti-CG Realism Loop]\nit still looks like a video game. the interior looks fake. the exterior and surrounding area looks fake. figure out how to make it look like real footage. not a render. it looks fake. figure out how to make it look REAL. re-render. research how to make a scene look real. then do it. use subagents and pass them parts of the video and ask them to determine if it is real or fake, and to provide feedback as to why. then keep going until the subagents say they are real. do not stop until you pass the subagents test.",
+    "prompt_status": "verbatim",
+    "media_preview": "https://pbs.twimg.com/amplify_video_thumb/2131475520286326784/img/JNVMCLcgV3DeC7ul?format=jpg&name=medium",
+    "notes": "The creator supplied two prompts. One asks for a fly-through based on historical photographs of Sutro Baths, and the other asks for a visual review of the render.",
+    "notes_zh": "全网最火的 3D 消 CG 感范式：仅靠两条提示词让 Astra 自主搜集 1966 年烧毁前的历史蓝图与老照片在 Blender 复原海滨浴场，并用子 Agent 反复验真直到通过“实拍感”测试。",
+    "duration": "60s",
+    "clock_budget": "",
+    "is_3d_featured": true,
+    "source_date": "2026-12-11",
+    "model_id": "gpt-6.3-astra",
+    "prompt_type": "verbatim",
+    "prompt_sha256": "5301fbefda74d83dae501c864a210153a6566a1df40fff817af84075302abfb2",
+    "source_platform": "x",
+    "author_name": "Sharif Shameem",
+    "interactive_demo_url": "",
+    "direct_video_url": "",
+    "media_type": "video",
+    "source_metadata": {
+      "category": "3d-blender",
+      "engines": [
+        "Blender",
+        "Codex Persistent Mode",
+        "Multi-Subagent Self-Critique"
+      ],
+      "secondary_urls": [
+        "https://x.com/sharifshameem/status/2131472455046930477"
+      ],
+      "media_details": {
+        "preview_thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131475520286326784/img/JNVMCLcgV3DeC7ul?format=jpg&name=medium",
+        "prompt_screenshot_urls": [
+          "https://pbs.twimg.com/media/HZSCGxlbQAAMQRK?format=png&name=large",
+          "https://pbs.twimg.com/media/HZSCo5UbgAAyFxf?format=png&name=large"
+        ],
+        "direct_video_url": null,
+        "interactive_demo_url": null,
+        "download_status": "x-video-requires-yt-dlp-or-twitterapi",
+        "duration_or_runtime": "60s 4K fly-through video",
+        "engagement": "976.9K views · 8.8K likes · 937 reposts · 3.1K bookmarks (as of 2026-12-12)"
+      },
+      "prompt_fidelity": "exact"
+    }
+  },
+  {
+    "slug": "astra63-crystal-palace-blender",
+    "title": "Reconstructing London’s Crystal Palace in Blender Cycles",
+    "title_zh": "伦敦 1936 毁灭水晶宫（Crystal Palace）4K Cycles 电影级重建 + 真人视频动作参考",
+    "category": "blender-3d-cinematic",
+    "creator_handle": "@Dimillian",
+    "source_url": "https://x.com/Dimillian/status/2131468152685121921",
+    "prompt_text": "[Creator-stated workflow — full verbatim prompt not published] Built in Persistent mode: asked GPT-6.3 Astra for a photorealistic Blender reconstruction of the destroyed Crystal Palace in London using any reference documents needed; then instructed it to use the video understanding tool with real human video references (found by the model itself) to redo the conductor and waving-crowd animations. Scene build took ~4 hours, followed by 10+ hours rendering 4K still frames in Blender Cycles.",
+    "prompt_status": "creator-stated",
+    "media_preview": "https://pbs.twimg.com/amplify_video_thumb/2131286426536792064/img/DxmP4aAt6yYkazbw?format=jpg&name=medium",
+    "notes": "The creator describes using footage of people to revise the conductor and crowd animation in a Blender reconstruction of the Crystal Palace.",
+    "notes_zh": "Persistent Mode + 原生视频理解的标志性视觉炸弹：4 小时建模、10+ 小时 Cycles 4K 渲染，还能自己找真人视频当参考修正指挥家与人群挥手动作。",
+    "duration": "",
+    "clock_budget": "",
+    "is_3d_featured": true,
+    "source_date": "2026-12-11",
+    "model_id": "gpt-6.3-astra",
+    "prompt_type": "creator-stated",
+    "prompt_sha256": "090752b21f179947359936ed76889a7e9da126a4ead6444bc71cdfa12c34eedd",
+    "source_platform": "x",
+    "author_name": "Thomas Ricouard",
+    "interactive_demo_url": "",
+    "direct_video_url": "",
+    "media_type": "video",
+    "source_metadata": {
+      "category": "3d-blender",
+      "engines": [
+        "Blender",
+        "Cycles",
+        "Codex Persistent Mode",
+        "Native Video Reference"
+      ],
+      "secondary_urls": [
+        "https://x.com/Dimillian/status/2131468155990233595",
+        "https://x.com/Dimillian/status/2131468158393368850"
+      ],
+      "media_details": {
+        "preview_thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131286426536792064/img/DxmP4aAt6yYkazbw?format=jpg&name=medium",
+        "direct_video_url": null,
+        "interactive_demo_url": null,
+        "download_status": "x-video-requires-yt-dlp-or-twitterapi",
+        "duration_or_runtime": "4h scene build + 10h+ Blender Cycles 4K render",
+        "engagement": "440K+ views · 4.9K likes · 499 reposts · 1.5K bookmarks (as of 2026-12-12)"
+      },
+      "prompt_fidelity": "creator-stated"
+    }
+  },
+  {
+    "slug": "astra63-qingming-scroll-blender",
+    "title": "Walking through a Song-dynasty street from the Qingming scroll",
+    "title_zh": "《清明上河图》3D Blender 北宋实景世界（含早点铺擀面皮微细节 + 子 Agent 消 CG 感）",
+    "category": "blender-3d-cinematic",
+    "creator_handle": "@Khazix0918",
+    "source_url": "https://x.com/Khazix0918/status/2131535183144996911",
+    "prompt_text": "[Prompt 1]\n使用 Blender，以照片级真实的质量，将张择端的《清明上河图》重建为一个完整、可信、可从不同机位拍摄的三维世界。深入研究原画全部细节，以及北宋时期的建筑、城市规划、桥梁、船舶、商铺、道路、水系、器物、材料与市井环境，尽可能精确地还原虹桥、汴河、两岸街市、船只和整体城市空间结构。场景中不需要出现任何人物，但必须保留强烈的生活痕迹与刚刚有人活动过的证据，例如开着门的店铺、摆放好的货物、停靠和轻微晃动的船只、被风吹动的旗帜与布料、使用过的器物、灯光、烟火痕迹以及丰富的环境细节。制作一段 60 秒的 4K 电影级漫游视频，充分追求建筑建模、材质、水面、木材、石材、瓦片、布料、自然光、空气透视、反射、折射、环境动态和镜头语言的真实感。整个场景必须建立在真实三维空间之上，不要依赖只服务于单一镜头的假透视或二维拼接。请充分利用持续模式与多个子 Agent，自主研究、建模、渲染、审查、比较、修改并反复迭代，让不同子 Agent 从历史还原、建筑结构、材质、光照、环境动态、镜头语言和整体真实感等角度批评当前结果，找出所有暴露 CG 感的破绽，并持续改进，直到最终效果仿佛真的有人带着现代电影摄影机穿越回了北宋拍下这段影像。最终交付完整的 Blender 工程、最终视频，以及每轮迭代的关键改进记录。\n\n[Prompt 2 — 子 Agent 消 CG 感迭代]\n它看起来还是像个电子游戏。室内很假，室外和周围的环境也很假。想办法让它看起来像真实拍摄的影像，彻底消除渲染感。研究如何让场景变得真实，然后付诸实践，重新渲染。使用子Agent，把视频的不同片段交给它们，让它们判断是真是假，并解释原因。持续迭代，直到子Agent认为这些画面是真实的。在通过子Agent的测试之前，不要停止。",
+    "prompt_status": "verbatim",
+    "media_preview": "https://pbs.twimg.com/ext_tw_video_thumb/2131543046588354560/pu/img/fuV8DPSfsxIH6ozQ?format=jpg&name=medium",
+    "notes": "The first prompt specifies the bridge, river and markets in the Qingming scroll. The follow-up asks reviewers to flag shots that still look computer-generated.",
+    "notes_zh": "中文圈最出圈的实测案例：自主连本地 5080 渲染机，不仅重建虹桥汴河，还细到连早点铺案板上被手掌推开的面粉痕迹与面条排列不整齐都自我批评重做。",
+    "duration": "60s",
+    "clock_budget": "",
+    "is_3d_featured": true,
+    "source_date": "2026-12-11",
+    "model_id": "gpt-6.3-astra",
+    "prompt_type": "verbatim",
+    "prompt_sha256": "652df1a9eed25e2df4a6a0e6f31cd1b4ba19f76bbca70fa60ba2bc88b376082a",
+    "source_platform": "x",
+    "author_name": "数字生命卡兹克",
+    "interactive_demo_url": "",
+    "direct_video_url": "https://video.twimg.com/ext_tw_video/2131543046588354560/pu/vid/avc1/1280x720/CUAaYl751u5byQV0.mp4?tag=12",
+    "media_type": "video",
+    "source_metadata": {
+      "category": "3d-blender",
+      "engines": [
+        "Blender",
+        "RTX 5080 Render Node",
+        "Codex Persistent Mode",
+        "Multi-Subagent Self-Critique"
+      ],
+      "secondary_urls": [
+        "https://x.com/Khazix0918/status/2131543712190837060"
+      ],
+      "media_details": {
+        "preview_thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/2131543046588354560/pu/img/fuV8DPSfsxIH6ozQ?format=jpg&name=medium",
+        "direct_video_url": "https://video.twimg.com/ext_tw_video/2131543046588354560/pu/vid/avc1/1280x720/CUAaYl751u5byQV0.mp4?tag=12",
+        "still_image_urls": [
+          "https://pbs.twimg.com/media/HZTC5hXawAAgie5.jpg",
+          "https://pbs.twimg.com/media/HZTC554bIAAa4Vn.jpg",
+          "https://pbs.twimg.com/media/HZTC64obMAAE0bM.jpg"
+        ],
+        "interactive_demo_url": null,
+        "download_status": "direct-mp4-and-stills-extracted",
+        "duration_or_runtime": "60s video · ~3-4 hours Persistent Mode run",
+        "engagement": "186.3K+ views (video post) + 70.6K views (full X Article, as of 2026-12-12)"
+      },
+      "prompt_fidelity": "exact"
+    }
+  },
+  {
+    "slug": "astra63-wandering-earth-elevator-blender",
+    "title": "The Wandering Earth 2 space elevator in one continuous shot",
+    "title_zh": "《流浪地球 2》太空电梯 60 秒 4K Blender 连续镜头（自动配阿鲲原声）",
+    "category": "blender-3d-cinematic",
+    "creator_handle": "@Khazix0918",
+    "source_url": "https://x.com/Khazix0918/status/2131536108823662964",
+    "prompt_text": "使用Blender，以照片级真实的质量复刻《流浪地球2》中的太空电梯，制作一段60秒的4K电影级连续镜头，从地面基地出发，跟随太空电梯高速上升，穿过云层与大气层，最终抵达太空并俯瞰整个地球。深入研究电影设定和真实航天工程资料，充分利用子Agent持续优化机械结构、环境细节、尺度感、光影和摄影机运动，直到达到尽可能接近顶级科幻电影的视觉水准。",
+    "prompt_status": "verbatim",
+    "media_preview": "https://pbs.twimg.com/ext_tw_video_thumb/2131543117048479744/pu/img/EglOWXNbZ7jWe-xT?format=jpg&name=medium",
+    "notes": "The prompt follows the space elevator from its ground station through cloud cover to an orbital view. The source clip provides a reference for shot continuity.",
+    "notes_zh": "2 小时独立跑完地面基地→穿云→近地轨道俯瞰地球的宏大科幻连续镜头，模型还自主搜索电影设定图与阿鲲原声完成配乐合成。",
+    "duration": "60s",
+    "clock_budget": "",
+    "is_3d_featured": true,
+    "source_date": "2026-12-11",
+    "model_id": "gpt-6.3-astra",
+    "prompt_type": "verbatim",
+    "prompt_sha256": "5be46b7fb640cb0769e02b2a3922f3b235399a4493bd62bdafdb23e89d8aead0",
+    "source_platform": "x",
+    "author_name": "数字生命卡兹克",
+    "interactive_demo_url": "",
+    "direct_video_url": "https://video.twimg.com/ext_tw_video/2131543117048479744/pu/vid/avc1/1280x720/jLNxH02YhD0svrYx.mp4?tag=12",
+    "media_type": "video",
+    "source_metadata": {
+      "category": "3d-blender",
+      "engines": [
+        "Blender",
+        "Codex Persistent Mode",
+        "Multi-Subagent Self-Critique"
+      ],
+      "secondary_urls": [
+        "https://x.com/Khazix0918/status/2131543712190837060"
+      ],
+      "media_details": {
+        "preview_thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/2131543117048479744/pu/img/EglOWXNbZ7jWe-xT?format=jpg&name=medium",
+        "direct_video_url": "https://video.twimg.com/ext_tw_video/2131543117048479744/pu/vid/avc1/1280x720/jLNxH02YhD0svrYx.mp4?tag=12",
+        "still_image_urls": [
+          "https://pbs.twimg.com/media/HZTC8l3bcAAn72C.jpg",
+          "https://pbs.twimg.com/media/HZTC9ZMbcAAvKfk.jpg"
+        ],
+        "interactive_demo_url": null,
+        "download_status": "direct-mp4-and-stills-extracted",
+        "duration_or_runtime": "60s video · 2 hours Persistent Mode run",
+        "engagement": "81.3K views · 751 likes · 84 reposts · 243 bookmarks (as of 2026-12-12)"
+      },
+      "prompt_fidelity": "exact"
+    }
+  },
+  {
+    "slug": "astra63-paris-metro-1to1-webgl",
+    "title": "Driving a Paris Métro train across a 16-line browser simulation",
+    "title_zh": "巴黎地铁 1:1 全 16 线实时数据 3D 浏览器模拟器（可当司机开地铁 + 音视频参考还原音效）",
+    "category": "blender-3d-cinematic",
+    "creator_handle": "@Dimillian",
+    "source_url": "https://x.com/Dimillian/status/2131480908460957867",
+    "prompt_text": "I want a 1:1 simulation of the Paris Métro, playable in the browser. All 16 lines, the real tracks and stations, and the right trains for each line. Connect it to live traffic data. Give me a nice map and a HUD so I can follow traffic in real time, pick any train and hop on as a passenger or drive it myself. It has to look really, really good. Photorealistic trains inside and out, stations and tunnels, with proper materials, textures and dynamic lighting. And it should sound like the Métro, too.",
+    "prompt_status": "verbatim",
+    "media_preview": "https://pbs.twimg.com/amplify_video_thumb/2131296453607690240/img/5d1q9G9L0mdOLcHX?format=jpg&name=medium",
+    "notes": "The prompt calls for all 16 Paris Métro lines and a driver’s view. The linked simulator lets readers inspect the result alongside the source post.",
+    "notes_zh": "几乎单次 Persistent 运行完成 16 条地铁真轨道与实时客流接入，还利用原生音视频理解分析了真实巴黎地铁的视频与声音参考，复刻出逼真驾驶体感与环境声。",
+    "duration": "",
+    "clock_budget": "",
+    "is_3d_featured": true,
+    "source_date": "2026-12-11",
+    "model_id": "gpt-6.3-astra",
+    "prompt_type": "verbatim",
+    "prompt_sha256": "6fe1ca108e0e2ed768342d770dbeec1a29414dcacc839f29bba3f4afb531d4b6",
+    "source_platform": "x",
+    "author_name": "Thomas Ricouard",
+    "interactive_demo_url": "https://metro-paris-simulator.openai.chatgpt.site/",
+    "direct_video_url": "",
+    "media_type": "interactive",
+    "source_metadata": {
+      "category": "3d-webgl",
+      "engines": [
+        "Three.js / WebGL",
+        "Codex Persistent Mode",
+        "Live Transit API",
+        "Native A/V Reference"
+      ],
+      "secondary_urls": [
+        "https://x.com/Dimillian/status/2131480914714931497",
+        "https://metro-paris-simulator.openai.chatgpt.site/"
+      ],
+      "media_details": {
+        "preview_thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131296453607690240/img/5d1q9G9L0mdOLcHX?format=jpg&name=medium",
+        "direct_video_url": null,
+        "interactive_demo_url": "https://metro-paris-simulator.openai.chatgpt.site/",
+        "download_status": "live-playable-url-plus-x-video",
+        "duration_or_runtime": "Almost one-shot Persistent Mode run",
+        "engagement": "62K views · 948 likes · 99 reposts · 522 bookmarks (as of 2026-12-12)"
+      },
+      "prompt_fidelity": "exact"
+    }
+  },
+  {
+    "slug": "astra63-custom-gpu-renderer-forest-pov",
+    "title": "A dusk drive through a forest in a custom GPU renderer",
+    "title_zh": "6 小时 Persistent Mode 从零手写 C++/Rust GPU 自定义渲染器：40 秒黄昏森林车内 POV 宽银幕电影镜头",
+    "category": "persistent-mode",
+    "creator_handle": "@dkundel",
+    "source_url": "https://x.com/dkundel/status/2131537806073684464",
+    "prompt_text": "Can you render a 40 second clip of driving through a sparse forest it was shot from the inside of a car from the POV of the driver. The sun is low at sunset from the left side. The scene should be photorealistic and cinematic with proper reflects and light artifacts created by the anamorphic lens. Make the scenery as awe inspiring as possible. Create your own custom renderer in C++ or Rust to render on GPUs. Work on this for 6h to get the best possible result you can achieve.",
+    "prompt_status": "verbatim",
+    "media_preview": "https://pbs.twimg.com/amplify_video_thumb/2131537682861879296/img/BXnfhK8tswbDWYcF?format=jpg&name=medium",
+    "notes": "The prompt gives the agent six hours to build a GPU renderer for a dusk drive. It specifies the view from inside the car and the lighting through the trees.",
+    "notes_zh": "不依赖 Blender 或现成引擎，单条 Prompt 指定 6 小时时间预算，让模型从零手写 GPU 渲染器并实现落日穿林与变形宽银幕光斑反射。",
+    "duration": "40s",
+    "clock_budget": "6h",
+    "is_3d_featured": true,
+    "source_date": "2026-12-11",
+    "model_id": "gpt-6.3-astra",
+    "prompt_type": "verbatim",
+    "prompt_sha256": "d88dde9aa66760ca4c5ec7883977b6a39b3095e4f325f4ffb359742c50797eb1",
+    "source_platform": "x",
+    "author_name": "Dominik Kundel (OpenAI)",
+    "interactive_demo_url": "",
+    "direct_video_url": "",
+    "media_type": "video",
+    "source_metadata": {
+      "category": "persistent-mode",
+      "engines": [
+        "Custom C++ / Rust GPU Renderer",
+        "Codex Persistent Mode (6h Budget)"
+      ],
+      "secondary_urls": [],
+      "media_details": {
+        "preview_thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131537682861879296/img/BXnfhK8tswbDWYcF?format=jpg&name=medium",
+        "direct_video_url": null,
+        "interactive_demo_url": null,
+        "download_status": "x-video-requires-yt-dlp-or-twitterapi",
+        "duration_or_runtime": "40s clip · 6h Persistent Mode time budget",
+        "engagement": "21K views · 328 likes · 32 reposts · 225 bookmarks (as of 2026-12-12)"
+      },
+      "prompt_fidelity": "exact"
+    }
+  },
+  {
+    "slug": "astra63-linea-gt-24h-racing-game",
+    "title": "Linea GT: eight cars and eight tracks in a 24-hour run",
+    "title_zh": "Linea GT：单条 Prompt + 24 小时 Persistent Mode 做出完整 3D 赛车游戏（8 车 8 赛道 32 生涯赛）",
+    "category": "blender-3d-cinematic",
+    "creator_handle": "@skirano",
+    "source_url": "https://x.com/skirano/status/2131468244158726622",
+    "prompt_text": "[Creator-stated summary — exact prompt not published] Built in one prompt with Persistent Mode over 24 hours: 'Linea GT', a full 3D racing game featuring 8 cars, 8 circuits (mountain roads, coastal highways, desert canyons, snowy landscapes, city streets, high-speed oval), rain on windshield, live mirrors, and 32 career events across 8 racing series with championship progression, prize money, and collectible cars. (Same thread also showcases a realistic stormy-sea boat game built from scratch and code-only explorable film-camera 3D scenes.)",
+    "prompt_status": "creator-stated",
+    "media_preview": "https://pbs.twimg.com/amplify_video_thumb/2131467595647754240/img/yaUj5mSwoS3tPvSs?format=jpg&name=medium",
+    "notes": "The creator describes a 24-hour run that produced eight cars, eight tracks and a career mode. The post also describes reflections in the mirrors and rain on the windshield.",
+    "notes_zh": "24 小时持久模式最具冲击力的游戏级交付：单条 Prompt 跑出带挡风玻璃雨滴、真实后视镜和 32 场生涯锦标赛的现代 3D 赛车游戏，被作者称为“GPT-7 级别”。",
+    "duration": "",
+    "clock_budget": "",
+    "is_3d_featured": true,
+    "source_date": "2026-12-11",
+    "model_id": "gpt-6.3-astra",
+    "prompt_type": "creator-stated",
+    "prompt_sha256": "17274a5c1cd1c1e8d0e1e9533f899c175790a6d1b52750e3c17f916cabf5bfb3",
+    "source_platform": "x",
+    "author_name": "Pietro Schirano",
+    "interactive_demo_url": "",
+    "direct_video_url": "",
+    "media_type": "video",
+    "source_metadata": {
+      "category": "3d-webgl",
+      "engines": [
+        "WebGL / 3D Engine",
+        "Codex Persistent Mode (24h)"
+      ],
+      "secondary_urls": [
+        "https://x.com/skirano/status/2131468246654054596",
+        "https://x.com/skirano/status/2131468252610195530",
+        "https://x.com/skirano/status/2131528006225084892"
+      ],
+      "media_details": {
+        "preview_thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131467595647754240/img/yaUj5mSwoS3tPvSs?format=jpg&name=medium",
+        "direct_video_url": null,
+        "interactive_demo_url": null,
+        "download_status": "x-video-requires-yt-dlp-or-twitterapi",
+        "duration_or_runtime": "24h Persistent Mode run",
+        "engagement": "392.6K views · 5.2K likes · 379 reposts · 1.6K bookmarks (as of 2026-12-12)"
+      },
+      "prompt_fidelity": "creator-stated"
+    }
+  },
+  {
+    "slug": "astra63-aftershock-oneshot-destruction",
+    "title": "Aftershock: a multiplayer browser game with destructible buildings",
+    "title_zh": "Aftershock：单次提示（One-Shot）生成 3D 城市物理破坏多人浏览器游戏",
+    "category": "blender-3d-cinematic",
+    "creator_handle": "@mattshumer_",
+    "source_url": "https://x.com/mattshumer_/status/2131474253505573013",
+    "prompt_text": "[Source-stated — exact prompt shown in review video, not posted as text] GPT-6.3 Astra one-shotted a playable browser-based 3D city destruction game ('Aftershock') hosted on Spawn, quickly reaching 300+ concurrent players growing at 50/min after launch.",
+    "prompt_status": "source-stated",
+    "media_preview": "https://pbs.twimg.com/media/HZSJT9UWwAAbiih?format=jpg&name=large",
+    "notes": "The linked game lets players collapse buildings in a shared scene. The source attributes the build to a single prompt but does not publish its wording.",
+    "notes_zh": "发布首日破百万播放的病毒式爆款：One-Shot 跑出的 3D 建筑物理坍塌游戏直接扛住 300+ 人同时在线试玩，验证了 6.3 的可玩度与视觉爽感。",
+    "duration": "",
+    "clock_budget": "",
+    "is_3d_featured": true,
+    "source_date": "2026-12-11",
+    "model_id": "gpt-6.3-astra",
+    "prompt_type": "source-stated",
+    "prompt_sha256": "d477b1b37665f7d409f2eac9b409a7ee1db0504f189dcdc52bc50d5c8ef2707d",
+    "source_platform": "x",
+    "author_name": "Matt Shumer",
+    "interactive_demo_url": "https://www.spawn.co/@mattshumer/aftershock",
+    "direct_video_url": "",
+    "media_type": "interactive",
+    "source_metadata": {
+      "category": "3d-webgl",
+      "engines": [
+        "Three.js / WebGL",
+        "Real-time Physics"
+      ],
+      "secondary_urls": [
+        "https://www.spawn.co/@mattshumer/aftershock",
+        "https://x.com/mattshumer_/status/2131479557786214437"
+      ],
+      "media_details": {
+        "preview_thumbnail_url": "https://pbs.twimg.com/media/HZSJT9UWwAAbiih?format=jpg&name=large",
+        "direct_video_url": null,
+        "interactive_demo_url": "https://www.spawn.co/@mattshumer/aftershock",
+        "download_status": "live-playable-url-plus-x-video",
+        "duration_or_runtime": "One-shot generation",
+        "engagement": "1.1M views · 8.3K likes · 755 reposts · 4.1K bookmarks (as of 2026-12-12)"
+      },
+      "prompt_fidelity": "source-stated"
+    }
+  },
+  {
+    "slug": "astra63-slopwater-underwater-3d-game",
+    "title": "Slopwater: exploring a deep-sea world in the browser",
+    "title_zh": "Slopwater：Subnautica + Outer Wilds 风格 3D 深海探索浏览器游戏",
+    "category": "blender-3d-cinematic",
+    "creator_handle": "@theo",
+    "source_url": "https://x.com/theo/status/2131472985521607127",
+    "prompt_text": "[Source-stated — exact prompt not posted] Because standard web 3D benchmarks ('Fishslop') were too easy for GPT-6.3 Astra, Theo pushed it to build 'Slopwater', a full browser-playable 3D underwater exploration game inspired by Subnautica, Outer Wilds, and Journey (playable at games.tslop.org).",
+    "prompt_status": "source-stated",
+    "media_preview": "",
+    "notes": "The source links to a playable underwater exploration game and names its influences. The original build prompt was not published.",
+    "notes_zh": "前一天还痛骂 GPT-6.2 的头部硬核技术博主 Theo 彻底倒戈，用 6.3 做出连自己都沉迷玩了数小时的 3D 深海探索游戏。",
+    "duration": "",
+    "clock_budget": "",
+    "is_3d_featured": true,
+    "source_date": "2026-12-11",
+    "model_id": "gpt-6.3-astra",
+    "prompt_type": "source-stated",
+    "prompt_sha256": "36a0532d93b06af166d3b57ae50298e5fc78a35859d7771c5bf9aa208032c7c7",
+    "source_platform": "x",
+    "author_name": "Theo - t3.gg",
+    "interactive_demo_url": "https://games.tslop.org",
+    "direct_video_url": "",
+    "media_type": "interactive",
+    "source_metadata": {
+      "category": "3d-webgl",
+      "engines": [
+        "Three.js / WebGL",
+        "Browser 3D Game"
+      ],
+      "secondary_urls": [
+        "https://x.com/theo/status/2131469859150270801"
+      ],
+      "media_details": {
+        "preview_thumbnail_url": null,
+        "direct_video_url": null,
+        "interactive_demo_url": "https://games.tslop.org",
+        "download_status": "live-playable-url-plus-x-video",
+        "duration_or_runtime": "Early access build",
+        "engagement": "376.8K views (as of 2026-12-12)"
+      },
+      "prompt_fidelity": "source-stated"
+    }
+  },
+  {
+    "slug": "astra63-gta-35-blender-models-threejs",
+    "title": "Building an open-world Three.js game with 35 Blender models",
+    "title_zh": "GTA 风格 3D 开放世界浏览器游戏（Python 驱动 Blender 从零建 35 个 3D 模型 + Three.js）",
+    "category": "blender-3d-cinematic",
+    "creator_handle": "@kimmonismus",
+    "source_url": "https://x.com/kimmonismus/status/2131522912675156443",
+    "prompt_text": "[Creator-stated — exact prompt not published] One initial prompt and one follow-up to GPT-6.3 Astra: build a GTA-style 3D game running in Three.js, where all 35 3D models (vehicles, buildings, props) are procedurally generated from scratch in Blender using Python.",
+    "prompt_status": "creator-stated",
+    "media_preview": "",
+    "notes": "The source describes using Python to create 35 assets in Blender and importing them into a Three.js game after an initial instruction and a follow-up.",
+    "notes_zh": "打通「Blender Python 批量造 35 个独立 3D 资产 → 自动导入 Three.js 跑开放世界玩法」全链路，仅用 1 句主提示 + 1 句追问。",
+    "duration": "",
+    "clock_budget": "",
+    "is_3d_featured": true,
+    "source_date": "2026-12-11",
+    "model_id": "gpt-6.3-astra",
+    "prompt_type": "creator-stated",
+    "prompt_sha256": "43d80e69e78c3fb51181907c0eed1bc6c62d4e12e091a4b1e521d8d84bb3daa5",
+    "source_platform": "x",
+    "author_name": "Chubby♨️",
+    "interactive_demo_url": "",
+    "direct_video_url": "",
+    "media_type": "video",
+    "source_metadata": {
+      "category": "3d-blender",
+      "engines": [
+        "Blender (bpy)",
+        "Three.js"
+      ],
+      "secondary_urls": [],
+      "media_details": {
+        "preview_thumbnail_url": null,
+        "direct_video_url": null,
+        "interactive_demo_url": null,
+        "download_status": "x-video-requires-yt-dlp-or-twitterapi",
+        "duration_or_runtime": "1 prompt + 1 follow-up",
+        "engagement": "84.1K views (as of 2026-12-12)"
+      },
+      "prompt_fidelity": "creator-stated"
+    }
+  },
+  {
+    "slug": "astra63-foundry-shift-6v6-shooter",
+    "title": "Foundry Shift: a 6v6 robot arena with synthesized spatial audio",
+    "title_zh": "FOUNDRY SHIFT：6v6 机器人 3D 射击游戏（含全代码合成空间音效与预告片配乐）",
+    "category": "blender-3d-cinematic",
+    "creator_handle": "@VraserX",
+    "source_url": "https://x.com/VraserX/status/2131466276329455851",
+    "prompt_text": "[Creator-stated — exact prompt not published] Tasked GPT-6.3 Astra to build 'FOUNDRY SHIFT', a Team Fortress 2–inspired 6v6 browser robot shooter: Astra built the 3D map (with CC0 scans/panoramas for textures & lighting), designed 6 robot classes, synthesized all spatial game audio (like robots splashing through tunnels before becoming visible) and trailer music purely in code, and ran full bot matches on an M4 Mac to benchmark performance.",
+    "prompt_status": "creator-stated",
+    "media_preview": "https://pbs.twimg.com/amplify_video_thumb/2131466002604933120/img/6P1ZXNxF5bkNcnhF?format=jpg&name=medium",
+    "notes": "The creator describes synthesizing spatial audio and trailer music in code for the robot arena. The project link opens the playable game.",
+    "notes_zh": "3D 地图、6 种职业、连隧道里还没看到机器人的踩水空间音效和预告片 BGM 全由代码合成，还能自己跑满场 Bot 对局压测帧率。",
+    "duration": "",
+    "clock_budget": "",
+    "is_3d_featured": true,
+    "source_date": "2026-12-11",
+    "model_id": "gpt-6.3-astra",
+    "prompt_type": "creator-stated",
+    "prompt_sha256": "f9a775297b6e758769faf11e3e18a1b28f18a195ad9d4079b70c487c0e0d50c1",
+    "source_platform": "x",
+    "author_name": "VraserX",
+    "interactive_demo_url": "https://foundry-shift.vraserx.chatgpt.site/",
+    "direct_video_url": "",
+    "media_type": "interactive",
+    "source_metadata": {
+      "category": "3d-webgl",
+      "engines": [
+        "WebGL / Three.js",
+        "Procedural Web Audio",
+        "CC0 Textures"
+      ],
+      "secondary_urls": [
+        "https://foundry-shift.vraserx.chatgpt.site/"
+      ],
+      "media_details": {
+        "preview_thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131466002604933120/img/6P1ZXNxF5bkNcnhF?format=jpg&name=medium",
+        "direct_video_url": null,
+        "interactive_demo_url": "https://foundry-shift.vraserx.chatgpt.site/",
+        "download_status": "live-playable-url-plus-x-video",
+        "duration_or_runtime": "Early tester run on Apple M4",
+        "engagement": "12.6K views · 154 likes · 14 reposts · 37 bookmarks (as of 2026-12-12)"
+      },
+      "prompt_fidelity": "creator-stated"
+    }
+  },
+  {
+    "slug": "astra63-rubiks-cube-shatter-blender",
+    "title": "Solving and shattering a Rubik’s Cube in Blender",
+    "title_zh": "Blender 魔方还原与物理粉碎特效（38 分钟 $5.79 vs Claude Fable 5.2 1h51m $65.52）",
+    "category": "blender-3d-cinematic",
+    "creator_handle": "@MrTacticalX",
+    "source_url": "https://x.com/MrTacticalX/status/2131509628622053841",
+    "prompt_text": "[Creator-stated benchmark — same prompt as Fable 5.2 run] Ask the model to build, solve a Rubik's Cube, and then shatter it with physics simulation in Blender. GPT-6.3 Astra completed in 38 minutes for $5.79 (vs Claude Fable 5.2's 1 hr 51 min and $65.52 on the same task).",
+    "prompt_status": "creator-stated",
+    "media_preview": "https://pbs.twimg.com/amplify_video_thumb/2131509557167861760/img/9VEUIqd0r5ff5ByG?format=jpg&name=medium",
+    "notes": "The creator compares two runs of a Blender task that first solves a Rubik’s Cube and then simulates it breaking apart. The reported times and costs apply to those runs.",
+    "notes_zh": "最直观的 3D 性价比对照卡：同一个 Blender 魔方求解+粉碎物理仿真，GPT-6.3 Astra 耗时缩短近 3 倍、账单直接打到 Fable 5.2 的 1/11。",
+    "duration": "",
+    "clock_budget": "",
+    "is_3d_featured": true,
+    "source_date": "2026-12-11",
+    "model_id": "gpt-6.3-astra",
+    "prompt_type": "creator-stated",
+    "prompt_sha256": "10b3ac872d1d004e5e29aa0cc5027c4513bfb7dbb17b9569c3a1c27f720e663e",
+    "source_platform": "x",
+    "author_name": "Mr Tactical",
+    "interactive_demo_url": "",
+    "direct_video_url": "",
+    "media_type": "video",
+    "source_metadata": {
+      "category": "3d-blender",
+      "engines": [
+        "Blender",
+        "Rigid Body / Fracture Physics"
+      ],
+      "secondary_urls": [
+        "https://x.com/MrTacticalX/status/2120202317861650632"
+      ],
+      "media_details": {
+        "preview_thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131509557167861760/img/9VEUIqd0r5ff5ByG?format=jpg&name=medium",
+        "direct_video_url": null,
+        "interactive_demo_url": null,
+        "download_status": "x-video-requires-yt-dlp-or-twitterapi",
+        "duration_or_runtime": "38 min · $5.79 API cost (11.3x cheaper & 2.9x faster than Fable 5.2)",
+        "engagement": "985 views · 17 likes (high-value cost/speed head-to-head benchmark)"
+      },
+      "prompt_fidelity": "creator-stated"
+    }
+  },
+  {
+    "slug": "astra63-robotic-hand-blender-bench",
+    "title": "Fitting and animating a robotic hand in Blender Cycles",
+    "title_zh": "Blender Cycles 机械手建模拟合与动画基准（GPT-6.3 vs 6.2 · RTX 4070 本地渲染）",
+    "category": "blender-3d-cinematic",
+    "creator_handle": "@AmirMushich",
+    "source_url": "https://x.com/AmirMushich/status/2131503993704816766",
+    "prompt_text": "[Creator-stated benchmark — exact prompt not posted] Asked both GPT-6.3 Astra and GPT-6.2 Astra to build and animate a robotic hand from a reference image locally in Blender Cycles on an RTX 4070 laptop (one run per model including rendering and verification). GPT-6.3 Astra was the only model (vs 6.2, Fable 5.2, Gemini Neon) to understand the hand's true 3D angle and rotate the wrist accurately while bending fingers, completing a 5s animation in 21m10s using 8.6% fewer net uncached input tokens than 6.2.",
+    "prompt_status": "creator-stated",
+    "media_preview": "https://pbs.twimg.com/amplify_video_thumb/2131501039333330944/img/xyQpmv_ODwYQuIXA?format=jpg&name=medium",
+    "notes": "The creator compares hand orientation and wrist movement against a shared reference image and calls out a limitation in the thumb rig.",
+    "notes_zh": "客观不吹不黑的同图对照测试：6.3 成为唯一看懂参考图手部真实 3D 朝向与手腕联动角度的模型，同时诚实指出拇指绑定略平的边界。",
+    "duration": "",
+    "clock_budget": "",
+    "is_3d_featured": true,
+    "source_date": "2026-12-11",
+    "model_id": "gpt-6.3-astra",
+    "prompt_type": "creator-stated",
+    "prompt_sha256": "35abfc01d8d14c07dc2334f6ad3aad9f1575de9c9cedba5daa42925cfe6204f6",
+    "source_platform": "x",
+    "author_name": "AmirMušić",
+    "interactive_demo_url": "",
+    "direct_video_url": "",
+    "media_type": "video",
+    "source_metadata": {
+      "category": "3d-blender",
+      "engines": [
+        "Blender",
+        "Cycles",
+        "Rigging & Animation"
+      ],
+      "secondary_urls": [
+        "https://x.com/AmirMushich/status/2131539883302981912"
+      ],
+      "media_details": {
+        "preview_thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131501039333330944/img/xyQpmv_ODwYQuIXA?format=jpg&name=medium",
+        "direct_video_url": null,
+        "interactive_demo_url": null,
+        "download_status": "x-video-requires-yt-dlp-or-twitterapi",
+        "duration_or_runtime": "21m 10s for 5s Cycles render (vs 6.2's 23m 30s for 4s)",
+        "engagement": "20.9K views · 124 likes · 70 bookmarks (as of 2026-12-12)"
+      },
+      "prompt_fidelity": "creator-stated"
+    }
+  },
+  {
+    "slug": "astra63-fal-mcp-blender-character-rigging",
+    "title": "From concept art to a rigged, animated Blender character",
+    "title_zh": "Codex + fal MCP 角色制作全自动管线（概念图 → Blender 3D 建模 → 骨骼绑定 → 动画）",
+    "category": "blender-3d-cinematic",
+    "creator_handle": "@fal",
+    "source_url": "https://x.com/fal/status/2131547952401309803",
+    "prompt_text": "[Source-stated workflow] End-to-end game character pipeline driven by GPT-6.3 Astra in Codex with the fal MCP: generates concept art, builds the 3D character mesh in Blender, automatically rigs the skeleton, animates the character, and exports to a playable web game demo ('Astra Boy Sky Circuit').",
+    "prompt_status": "source-stated",
+    "media_preview": "https://pbs.twimg.com/amplify_video_thumb/2131559149771042816/img/ToXLYKCZdPHzUexP?format=jpg&name=medium",
+    "notes": "The linked demonstration follows a character from concept art through Blender modeling, skeletal rigging and animation. The source describes the workflow without disclosing the full instruction.",
+    "notes_zh": "专业影视/游戏 3D 从业者（Matt Workman）认证：6.3 相比前代最大突破不仅是建模快，而是 Blender 自动骨骼绑定（Rigging）与角色动画终于可用。",
+    "duration": "",
+    "clock_budget": "",
+    "is_3d_featured": true,
+    "source_date": "2026-12-11",
+    "model_id": "gpt-6.3-astra",
+    "prompt_type": "source-stated",
+    "prompt_sha256": "df5f9d8e2b6812d8645412b662f6bc3529ddefdfb1e54a54304096e17f4fd7bb",
+    "source_platform": "x",
+    "author_name": "fal",
+    "interactive_demo_url": "https://astraboy-sky-circuit.vercel.app/",
+    "direct_video_url": "",
+    "media_type": "video",
+    "source_metadata": {
+      "category": "3d-blender",
+      "engines": [
+        "Blender",
+        "Codex",
+        "fal MCP"
+      ],
+      "secondary_urls": [
+        "https://astraboy-sky-circuit.vercel.app/",
+        "https://x.com/mattworkman/status/2131548824753574141"
+      ],
+      "media_details": {
+        "preview_thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131559149771042816/img/ToXLYKCZdPHzUexP?format=jpg&name=medium",
+        "direct_video_url": null,
+        "interactive_demo_url": "https://astraboy-sky-circuit.vercel.app/",
+        "download_status": "live-playable-url-plus-x-video",
+        "duration_or_runtime": "End-to-end MCP pipeline",
+        "engagement": "7K views · 59 likes · 18 bookmarks; endorsed by 3D/UE specialist @mattworkman specifically for rigging jump"
+      },
+      "prompt_fidelity": "source-stated"
+    }
+  },
+  {
+    "slug": "astra63-ohmyunicorn-tinyworld-threejs",
+    "title": "Four runs of a cartoon planet prompt in Three.js",
+    "title_zh": "OhMyUnicorn Three.js 卡通星球 4 轮标准化基准（平均 12 分钟 $2.99，4/4 可玩 0 JS 报错）",
+    "category": "blender-3d-cinematic",
+    "creator_handle": "u/Timisageek",
+    "source_url": "https://www.reddit.com/r/OpenAI/comments/1yioji0/gpt63_astra_is_a_beast_at_3d_and_costs_nothing_o/",
+    "prompt_text": "output a ThreeJS 3D cartoony/comics-like planet, with vibrant life on it: clouds, mountains, city buildings, cars and plane romaing it. It should be possible to orbit around and zoom and see the details. No harness is to be used",
+    "prompt_status": "verbatim",
+    "media_preview": "https://ohmyunicorn.com/labs/dream-loop/tinyworld-astra63/og.jpg",
+    "notes": "The same planet prompt was run four times. The linked evaluation includes playable outputs and reports the browser checks used during each run.",
+    "notes_zh": "公开可复现、带精确成本和 4 个在线可玩 HTML 星球的严谨横评：6.3 每轮主动在无头浏览器截屏 12–19 次自纠画面，0 次出现镜头拉穿或 JS 报错。",
+    "duration": "",
+    "clock_budget": "",
+    "is_3d_featured": true,
+    "source_date": "2026-12-11",
+    "model_id": "gpt-6.3-astra",
+    "prompt_type": "verbatim",
+    "prompt_sha256": "b57010c3f3e297dd442e9c21d632834c8e6b542ac81d1c687c31ec0a17d506cd",
+    "source_platform": "reddit",
+    "author_name": "Timisageek (OhMyUnicorn)",
+    "interactive_demo_url": "https://ohmyunicorn.com/labs/dream-loop/tinyworld-astra63/",
+    "direct_video_url": "",
+    "media_type": "interactive",
+    "source_metadata": {
+      "category": "3d-webgl",
+      "engines": [
+        "Three.js",
+        "Codex CLI 0.177.1",
+        "Headless Browser Visual Self-Check"
+      ],
+      "secondary_urls": [
+        "https://ohmyunicorn.com/labs/dream-loop/tinyworld-astra63/"
+      ],
+      "media_details": {
+        "preview_thumbnail_url": "https://ohmyunicorn.com/labs/dream-loop/tinyworld-astra63/og.jpg",
+        "comparison_image_urls": [
+          "https://ohmyunicorn.com/labs/dream-loop/tinyworld-astra63/img/far.jpg",
+          "https://ohmyunicorn.com/labs/dream-loop/tinyworld-astra63/img/orbit.jpg",
+          "https://ohmyunicorn.com/labs/dream-loop/tinyworld-astra63/img/close.jpg"
+        ],
+        "direct_video_url": null,
+        "interactive_demo_url": "https://ohmyunicorn.com/labs/dream-loop/tinyworld-astra63/",
+        "download_status": "direct-public-images-and-4-playable-html-planets",
+        "duration_or_runtime": "Avg 12.0 min (10.2–13.2m) · Avg $2.99 list · 4/4 playable · 0 JS errors · 12–19 self-screenshots/run",
+        "engagement": "Top r/OpenAI 3D benchmark post (cross-model vs Neon, Carbon, Hydrogen, Fable 5.2, Opus 5.5)"
+      },
+      "prompt_fidelity": "exact"
+    }
+  },
+  {
+    "slug": "astra63-ohmyunicorn-warship-blender",
+    "title": "A cruiser reference render across three Blender runs",
+    "title_zh": "OhMyUnicorn Blender 导弹巡洋舰 3 档基准（High 档 11.7 分钟 $2.67、302,688 三角面完胜全系竞品）",
+    "category": "blender-3d-cinematic",
+    "creator_handle": "u/Timisageek",
+    "source_url": "https://www.reddit.com/r/OpenAI/comments/1yioji0/gpt63_astra_is_a_beast_at_3d_and_costs_nothing_o/",
+    "prompt_text": "Recreate the warship in the reference image as a 3D model in Blender.\nThe reference is reference.jpeg in this directory: look at it with your image tool first.\nBlender 5.2 is headless on another machine (it has an NVIDIA GPU; Cycles can use OPTIX). Write bpy scripts here, run them with:\n  ssh gex44 /root/blender-spike/blender-5.2.0-linux-x64/blender -b --python-exit-code 1 --python {remote}/<script>.py\n(scp your script to gex44:{remote}/ first, scp renders back here, then LOOK at them with your image tool.)\nIterate until the render matches the reference: hull shape and bow, superstructure blocks and radar panels, mast, stack, deck gun, missile cells, flight deck and hangar, haze-grey paint.\nReal-world scale in metres, separate named objects for the main parts.\nDeliver in this directory: final.png (1920x1080 Cycles, similar 3/4 view) and cruiser.glb. Stop when you judge it matches.",
+    "prompt_status": "verbatim",
+    "media_preview": "https://ohmyunicorn.com/labs/dream-loop/blender-cruiser-astra63/img/reference.jpg",
+    "notes": "The prompt asks for a Blender render of a reference image and a GLB export. The linked evaluation compares outputs at three effort settings.",
+    "notes_zh": "全网最硬核的图生 Blender 3D 资产量化对比：High 档速度比 Fable 5.2 快近 3 倍、便宜 4.6 倍、三角面细节高 8.6 倍，且完整开源了可抄作业的远程 SSH+Blender 闭环 Prompt。",
+    "duration": "",
+    "clock_budget": "",
+    "is_3d_featured": true,
+    "source_date": "2026-12-11",
+    "model_id": "gpt-6.3-astra",
+    "prompt_type": "verbatim",
+    "prompt_sha256": "a514faf808c29235340402e50086073e9a51b1b8e86ed63b268ff2794d14939c",
+    "source_platform": "reddit",
+    "author_name": "Timisageek (OhMyUnicorn)",
+    "interactive_demo_url": "https://ohmyunicorn.com/labs/dream-loop/blender-cruiser-astra63/",
+    "direct_video_url": "",
+    "media_type": "interactive",
+    "source_metadata": {
+      "category": "3d-blender",
+      "engines": [
+        "Blender 5.2 (Cycles OPTIX)",
+        "Codex CLI 0.177.1",
+        "Remote GPU SSH"
+      ],
+      "secondary_urls": [
+        "https://ohmyunicorn.com/labs/dream-loop/blender-cruiser-astra63/"
+      ],
+      "media_details": {
+        "preview_thumbnail_url": "https://ohmyunicorn.com/labs/dream-loop/blender-cruiser-astra63/img/reference.jpg",
+        "direct_video_url": null,
+        "interactive_demo_url": "https://ohmyunicorn.com/labs/dream-loop/blender-cruiser-astra63/",
+        "download_status": "direct-reference-image-and-live-glb-viewer",
+        "duration_or_runtime": "Low 3.6m ($0.61, 119k tris) · Med 5.9m ($1.06, 102k tris) · High 11.7m ($2.67, 302,688 tris) vs Fable 5.2 High 32.6m ($12.32, 35k tris)",
+        "engagement": "Companion Blender benchmark in top r/OpenAI thread"
+      },
+      "prompt_fidelity": "exact"
+    }
+  },
+  {
+    "slug": "astra63-drone-flight-3d-tiktok-reconstruct",
+    "title": "Reconstructing a drone flight from cockpit and controller footage",
+    "title_zh": "2 小时融合无人机航拍 + 飞手手部双视频：逆向重建 3D 飞行场景与操控教学 TikTok 短片",
+    "category": "native-audio-video",
+    "creator_handle": "@jxnlco",
+    "source_url": "https://x.com/jxnlco/status/2131467509379588455",
+    "prompt_text": "[Creator-stated — exact prompt not published] Gave Codex (GPT-6.3 Astra Persistent Mode) two input videos—drone footage and a recording of the pilot's hands on the controller—with a 2-hour budget to reconstruct the scene in 3D, reverse-engineer the stick controls, and produce a finished TikTok explainer video.",
+    "prompt_status": "creator-stated",
+    "media_preview": "https://pbs.twimg.com/amplify_video_thumb/2131467474139017216/img/bQGnWqd8Z3mT8LRO?format=jpg&name=medium",
+    "notes": "The creator describes combining flight footage with a view of the pilot’s hands to reconstruct the scene and explain the controls in a short video.",
+    "notes_zh": "把「双视角原生视频理解 + 空间 3D 场景重建 + 操控逻辑逆向 + 短视频成片」拧成一次 2 小时无人值守任务。",
+    "duration": "",
+    "clock_budget": "",
+    "is_3d_featured": true,
+    "source_date": "2026-12-11",
+    "model_id": "gpt-6.3-astra",
+    "prompt_type": "creator-stated",
+    "prompt_sha256": "84ccb0c9ecb32ff295ece25f7bbdb76af7ccf3e7f02a24d2b6e23a195b62f48d",
+    "source_platform": "x",
+    "author_name": "Jason Liu",
+    "interactive_demo_url": "",
+    "direct_video_url": "",
+    "media_type": "video",
+    "source_metadata": {
+      "category": "native-av",
+      "engines": [
+        "Native Video Understanding",
+        "3D Scene Reconstruction",
+        "Codex Persistent Mode (2h)"
+      ],
+      "secondary_urls": [
+        "https://x.com/jxnlco/status/2131467472536781021"
+      ],
+      "media_details": {
+        "preview_thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131467474139017216/img/bQGnWqd8Z3mT8LRO?format=jpg&name=medium",
+        "direct_video_url": null,
+        "interactive_demo_url": null,
+        "download_status": "x-video-requires-yt-dlp-or-twitterapi",
+        "duration_or_runtime": "2h Persistent Mode run",
+        "engagement": "6.1K views (sub-post) / 30K views (parent thread) · 62 likes · 19 bookmarks (as of 2026-12-12)"
+      },
+      "prompt_fidelity": "creator-stated"
+    }
+  },
+  {
+    "slug": "blender-dolly",
+    "title": "Dolly through a miniature arcade",
+    "title_zh": "穿过微缩拱廊的长镜头",
+    "category": "blender-3d-cinematic",
+    "creator_handle": "BeatAPI",
+    "source_url": "https://github.com/BeatAPI/awesome-gpt-6-3-astra-prompts/blob/main/prompts/blender-dolly.md",
+    "prompt_text": "Start from a factory Blender scene. Use bpy to build seven identical arches on a 2 m grid and a 35 mm camera on a Bezier path. Animate a 96-frame push at 24 fps. Keep the third arch centered within the middle third of the image. Render frames 1, 24, 48, 72 and 96 at 640×360, then make a contact sheet. Check clipping, camera roll and spacing one at a time. Save scene.blend, build.py and a CSV with frame, camera transform and defect. Stop after two passing grids or the deadline.",
+    "prompt_status": "blueprint",
+    "media_preview": "",
+    "notes": "BeatAPI Engineering Blueprint. Target workflow and acceptance criteria; no measured model result.",
+    "notes_zh": "用五张抽帧接触表检查拱门穿模、相机翻滚和间距。",
+    "duration": "",
+    "clock_budget": "4h",
+    "is_3d_featured": true,
+    "source_date": "2026-12-12",
+    "model_id": "gpt-6.3-astra",
+    "prompt_type": "blueprint",
+    "prompt_sha256": "a1879d470d5736060e4f6577bc176f50e94a90ae24e44c26ed6518887d4d813d",
+    "source_platform": "beatapi",
+    "author_name": "BeatAPI",
+    "interactive_demo_url": "",
+    "direct_video_url": "",
+    "media_type": "",
+    "source_metadata": {}
+  },
+  {
+    "slug": "blender-turntable",
+    "title": "Light a brushed-metal turntable",
+    "title_zh": "给拉丝金属转台布光",
+    "category": "blender-3d-cinematic",
+    "creator_handle": "BeatAPI",
+    "source_url": "https://github.com/BeatAPI/awesome-gpt-6-3-astra-prompts/blob/main/prompts/blender-turntable.md",
+    "prompt_text": "With Blender and bpy, bevel a cylinder, assign a brushed-metal material and arrange three area lights. Keyframe a 360-degree turn in 120 frames with linear interpolation. Fix exposure and render twelve equally spaced views. Inspect highlight continuity and the silhouette against a gray card. Adjust only the light size per pass. Deliver the .blend, twelve frames, render settings and a log of accepted and reverted changes. Stop when the seam matches the opening orientation within one degree.",
+    "prompt_status": "blueprint",
+    "media_preview": "",
+    "notes": "BeatAPI Engineering Blueprint. Target workflow and acceptance criteria; no measured model result.",
+    "notes_zh": "固定曝光，每轮只改灯光尺寸，检查十二个角度的高光连续性。",
+    "duration": "",
+    "clock_budget": "4h",
+    "is_3d_featured": true,
+    "source_date": "2026-12-12",
+    "model_id": "gpt-6.3-astra",
+    "prompt_type": "blueprint",
+    "prompt_sha256": "ff2a572fbce3427b0b0f66f0b06d4d72eb2cc561444f98bba1577fb505dc1083",
+    "source_platform": "beatapi",
+    "author_name": "BeatAPI",
+    "interactive_demo_url": "",
+    "direct_video_url": "",
+    "media_type": "",
+    "source_metadata": {}
+  },
+  {
+    "slug": "threejs-rail",
+    "title": "Keep a Three.js rail shot smooth",
+    "title_zh": "校准 Three.js 轨道镜头",
+    "category": "blender-3d-cinematic",
+    "creator_handle": "BeatAPI",
+    "source_url": "https://github.com/BeatAPI/awesome-gpt-6-3-astra-prompts/blob/main/prompts/threejs-rail.md",
+    "prompt_text": "Use a locally installed Three.js project, a fixed camera FOV and a seeded row of pillars. Move the camera along a CatmullRomCurve3 at constant arc-length increments. Capture 180 transforms at 30 fps and screenshots at the start, midpoint and end. Compare successive travel distances against the median, then correct nonuniform sampling. Resume from a saved checkpoint after every pass. Deliver the runnable scene, transform CSV and before/after maximum deviation. Target less than 2% variation and stop at the deadline.",
+    "prompt_status": "blueprint",
+    "media_preview": "",
+    "notes": "BeatAPI Engineering Blueprint. Target workflow and acceptance criteria; no measured model result.",
+    "notes_zh": "按弧长等距采样，用 180 帧的位移偏差验收匀速镜头。",
+    "duration": "",
+    "clock_budget": "6h",
+    "is_3d_featured": true,
+    "source_date": "2026-12-12",
+    "model_id": "gpt-6.3-astra",
+    "prompt_type": "blueprint",
+    "prompt_sha256": "4f9e7dc0ee451a94b9e0f2fca9491e5781b386ab2e42771cf2d5dbc6b25eff2d",
+    "source_platform": "beatapi",
+    "author_name": "BeatAPI",
+    "interactive_demo_url": "",
+    "direct_video_url": "",
+    "media_type": "",
+    "source_metadata": {}
+  }
+]

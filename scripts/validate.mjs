@@ -46,4 +46,8 @@ for (const item of prompts) {
   ids.add(item.id); slugs.add(item.slug); promptHashes.add(hash);
 }
 
+for (const file of ['README.md','README.zh-CN.md']) {
+  const page = await readFile(new URL('../'+file,import.meta.url),'utf8');
+  if (page.includes('\\n')) throw Error('Literal newline escape in HTML table: '+file);
+}
 console.log(`Validated ${prompts.length} source-verified prompts.`);
