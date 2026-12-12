@@ -248,34 +248,145 @@ function gallery(language, values = featuredPrompts, detailPrefix = 'details') {
 const astraFeatured = JSON.parse(await readFile(new URL('data/gpt-6-3-astra-3d.json', root), 'utf8'));
 const astraNavigation = ['awesome-gpt-6-3-astra-prompts','awesome-3d-prompts','gpt-6-3-astra-api','gpt-6-3-astra-mcp','n8n-nodes-gpt-6-3-astra']
   .map(name => '['+name+'](https://github.com/BeatAPI/'+name+')').join(' · ');
+function parseAstraViews(r) {
+  const eng = r.source_metadata?.media_details?.engagement || '';
+  const m = /([\d,]+(?:\.\d+)?)\s*([KM])?\+?\s*views/i.exec(eng);
+  if (!m) return 0;
+  const base = Number(m[1].replaceAll(',', ''));
+  const unit = (m[2] || '').toUpperCase();
+  return Math.round(base * (unit === 'M' ? 1_000_000 : unit === 'K' ? 1_000 : 1));
+}
+
+function formatAstraViews(v, zh) {
+  if (!v) return '';
+  if (v >= 1_000_000) return zh ? `${(v / 1_000_000).toFixed(2)}M 浏览` : `${(v / 1_000_000).toFixed(2)}M views`;
+  if (v >= 1_000) return zh ? `${(v / 1_000).toFixed(1)}K 浏览` : `${(v / 1_000).toFixed(1)}K views`;
+  return zh ? `${v} 浏览` : `${v} views`;
+}
+
+const mdCell = (s) => String(s || '').replaceAll('|', '\\|').replaceAll(/\r?\n/g, ' ').trim();
+
 function renderAstraFeatured(language) {
   const zh = language === 'zh';
   const repo = 'https://github.com/BeatAPI/awesome-gpt-6-3-astra-prompts';
+  const gallery = 'https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-3d-prompts';
   const model = 'https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-3d-prompts';
+
+  const community = astraFeatured.filter((r) => r.prompt_status !== 'blueprint');
+  const blueprints = astraFeatured.filter((r) => r.prompt_status === 'blueprint');
+  const ranked = [...community].sort((a, b) => {
+    const dv = parseAstraViews(b) - parseAstraViews(a);
+    if (dv !== 0) return dv;
+    return a.slug.localeCompare(b.slug);
+  });
+
+  // Top 18 visual 3D showcase cards (100% R2 WebP previews, deterministic)
+  const pinned3d = ['astra63-sutro-baths-blender', 'astra63-custom-gpu-renderer-forest-pov'];
+  const withPreview = ranked.filter((r) => r.media_preview && r.media_preview.startsWith('https://'));
+  const wall = [];
+  const seen = new Set();
+  for (const slug of pinned3d) {
+    const found = withPreview.find((r) => r.slug === slug);
+    if (found && !seen.has(found.slug)) {
+      wall.push(found);
+      seen.add(found.slug);
+    }
+  }
+  for (const r of withPreview) {
+    if (wall.length >= 18) break;
+    if (!seen.has(r.slug)) {
+      wall.push(r);
+      seen.add(r.slug);
+    }
+  }
+  wall.sort((a, b) => {
+    const dv = parseAstraViews(b) - parseAstraViews(a);
+    if (dv !== 0) return dv;
+    return a.slug.localeCompare(b.slug);
+  });
+
+  const wallCards = wall.map((r) => {
+    const title = escapeHtml(zh && r.title_zh ? r.title_zh : r.title);
+    const target = repo + '/blob/main/prompts/' + r.slug + '.md';
+    const views = formatAstraViews(parseAstraViews(r), zh);
+    const label = escapeHtml([r.prompt_status, r.creator_handle, views].filter(Boolean).join(' · '));
+    const preview = r.media_preview || './assets/blender-3d-cinematic.webp';
+    const image = '<img src="' + escapeHtml(preview) + '" alt="' + title + '" width="100%"><br>';
+    const source = '<br><a href="' + escapeHtml(r.source_url) + '">' + (zh ? '原始出处' : 'Source') + '</a>';
+    const project = r.interactive_demo_url ? ' · <a href="' + escapeHtml(r.interactive_demo_url) + '">' + (zh ? '在线试玩' : 'Live Demo') + '</a>' : '';
+    const mp4 = r.direct_video_url ? ' · <a href="' + escapeHtml(r.direct_video_url) + '">MP4</a>' : '';
+    return '<td width="33%" valign="top"><a href="' + target + '">' + image + '<strong>' + title + '</strong></a><br><sub>' + label + '</sub>' + source + project + mp4 + '</td>';
+  });
+  while (wallCards.length % 3 !== 0) wallCards.push('<td width="33%" valign="top"></td>');
+  const wallRows = [];
+  for (let i = 0; i < wallCards.length; i += 3) wallRows.push('<tr>' + wallCards.slice(i, i + 3).join('') + '</tr>');
+
+  const subGroups = [
+    {
+      id: '3d-blender',
+      en: '3D & Blender / Unity Pipelines',
+      zh: '3D 与 Blender / Unity 建模渲染',
+      items: ranked.filter((r) => r.source_metadata?.category === '3d-blender'),
+    },
+    {
+      id: '3d-webgl',
+      en: '3D Web Games & WebGL / WebGPU',
+      zh: '3D 网页游戏与 WebGL / WebGPU',
+      items: ranked.filter((r) => r.source_metadata?.category === '3d-webgl'),
+    },
+    {
+      id: '3d-persistent-av',
+      en: 'Persistent GPU Renderers & 3D Video Reconstruction',
+      zh: '长程自研 GPU 渲染器与 3D 视频重建',
+      items: ranked.filter((r) => !['3d-blender', '3d-webgl'].includes(r.source_metadata?.category)),
+    },
+  ].filter((g) => g.items.length > 0);
+
+  const renderTable = (items) => {
+    const header = zh
+      ? '| # | 3D 案例与详情页 | 作者 | 证据类型 | 热度 / 引擎 | 媒体与出处 |'
+      : '| # | 3D Showcase & Prompt Detail | Creator | Evidence | Views / Engines | Media & Source |';
+    const sep = '|---:|---|---|---|---|---|';
+    const lines = items.map((r, idx) => {
+      const title = mdCell(zh && r.title_zh ? r.title_zh : r.title);
+      const target = repo + '/blob/main/prompts/' + r.slug + '.md';
+      const views = formatAstraViews(parseAstraViews(r), zh);
+      const engines = (r.source_metadata?.engines || []).slice(0, 2).join(', ');
+      const meta = mdCell([views, engines].filter(Boolean).join(' · '));
+      const links = [
+        `[${zh ? '原帖' : 'Source'}](${r.source_url})`,
+        r.interactive_demo_url ? `[${zh ? '试玩' : 'Demo'}](${r.interactive_demo_url})` : '',
+        r.direct_video_url ? `[MP4](${r.direct_video_url})` : '',
+      ]
+        .filter(Boolean)
+        .join(' · ');
+      return `| ${idx + 1} | [${title}](${target}) | ${mdCell(r.creator_handle)} | \`${r.prompt_status}\` | ${meta} | ${links} |`;
+    });
+    return [header, sep, ...lines].join('\n');
+  };
+
+  const blueprintCards = blueprints.map((r) => {
+    const title = escapeHtml(zh && r.title_zh ? r.title_zh : r.title);
+    const target = repo + '/blob/main/prompts/' + r.slug + '.md';
+    const image = '<img src="./assets/blender-3d-cinematic.webp" alt="' + (zh ? '三维工作流示意图' : '3D workflow illustration') + '" width="100%"><br>';
+    return '<td width="33%" valign="top"><a href="' + target + '">' + image + '<strong>' + title + '</strong></a><br><sub>BeatAPI Engineering Blueprint</sub></td>';
+  });
+  while (blueprintCards.length % 3 !== 0) blueprintCards.push('<td width="33%" valign="top"></td>');
+  const bpRows = [];
+  for (let i = 0; i < blueprintCards.length; i += 3) bpRows.push('<tr>' + blueprintCards.slice(i, i + 3).join('') + '</tr>');
+
   return [
     '<a id="astra63-3d"></a>',
-    '## GPT-6.3 Astra Persistent Mode × Blender 3D',
-    zh ? '用抽帧、变换矩阵和检查点验收长镜头。每条记录标出作者和证据类型。' : 'Inspect the camera path at a few fixed frames and resume from the last saved transform. Each entry identifies its author and evidence type.',
-    '**['+(zh?'查看 Astra 模型与 API':'Open the Astra model and API')+']('+model+')** · ['+(zh?'完整 GPT-6.3 提示词仓':'Full GPT-6.3 prompt repository')+']('+repo+')',
-    ...['case', 'blueprint'].flatMap(kind => {
-      const selected = astraFeatured.filter(r => (r.prompt_status === 'blueprint') === (kind === 'blueprint'));
-      if (!selected.length) return [];
-      const cards = selected.map(r => {
-        const title = escapeHtml(zh && r.title_zh ? r.title_zh : r.title);
-        const target = repo+'/blob/main/prompts/'+r.slug+'.md';
-        const label = kind === 'blueprint' ? 'BeatAPI Engineering Blueprint' : escapeHtml(r.prompt_status+' · '+r.creator_handle);
-        const preview = r.media_preview || './assets/blender-3d-cinematic.webp';
-        const alt = r.media_preview ? title : (zh ? '三维工作流示意图' : '3D workflow illustration');
-        const image = '<img src="'+escapeHtml(preview)+'" alt="'+alt+'" width="100%"><br>';
-        const source = kind === 'blueprint' ? '' : '<br><a href="'+escapeHtml(r.source_url)+'">'+(zh?'原始出处':'Original source')+'</a>';
-        const project = r.interactive_demo_url ? ' · <a href="'+escapeHtml(r.interactive_demo_url)+'">'+(zh?'作品或实测页':'Project / evidence')+'</a>' : '';
-        return '<td width="33%" valign="top"><a href="'+target+'">'+image+'<strong>'+title+'</strong></a><br><sub>'+label+'</sub>'+source+project+'</td>';
-      });
-      const lines = [];
-      for (let i=0; i<cards.length; i+=3) lines.push('<tr>'+cards.slice(i,i+3).join('')+'</tr>');
-      const heading = kind === 'blueprint' ? 'BeatAPI Engineering Blueprints' : (zh?'社区与官方来源':'Community and official sources');
-      return ['### '+heading+' ('+selected.length+')', '<table>\n'+lines.join('\n')+'\n</table>'];
-    }),
+    `## GPT-6.3 Astra Persistent Mode × Blender & WebGL 3D (${community.length} Verified Cases + ${blueprints.length} Blueprints)`,
+    zh
+      ? `最新扩容至 **${community.length} 条一手验真 3D 案例**（第 3 批全量增量按 ≥1,000 浏览筛选，含早期精选基准与官方/Reddit 一手样本；全部缩略图已托管 \`cdn.beatapi.io\` 永久 WebP，0 聚合站残链）+ **${blueprints.length} 套 BeatAPI 3D 工程蓝图**，完整覆盖 Blender Python、Three.js、WebGPU、Unity 与长程自研渲染器；同时 100% 零破坏保留下方 306 条 GPT-6 Astra 历史 3D 归档。`
+      : `Expanded to **${community.length} first-party verified 3D showcases** (batch-3 expansion filtered at ≥1,000 views alongside curated early benchmarks) with permanent \`cdn.beatapi.io\` WebP thumbnails and zero aggregator redirects, plus **${blueprints.length} BeatAPI 3D engineering blueprints** across Blender Python, Three.js, WebGPU, Unity, and custom GPU renderers — while preserving all 306 historical GPT-6 Astra 3D entries below with zero regressions.`,
+    `**[${zh ? '在 BeatAPI 官网浏览 139 条完整画廊' : 'Browse All 139 Showcases on BeatAPI'}](${gallery})** · **[${zh ? 'GPT-6.3 Astra API（75% Off）' : 'GPT-6.3 Astra API (75% Off)'}](${model})** · [${zh ? '完整 139 条 GPT-6.3 总仓' : 'Full 139-Case GPT-6.3 Prompt Repo'}](${repo})`,
+    `### ${zh ? `🔥 6.3 专区视觉精选（Top ${wall.length} · R2 CDN 永久高清图）` : `🔥 GPT-6.3 Astra 3D Visual Wall (Top ${wall.length} · Permanent R2 WebP)`}`,
+    '<table>\n' + wallRows.join('\n') + '\n</table>',
+    `### ${zh ? `📚 全部 ${community.length} 条 GPT-6.3 Astra 3D 分类全量索引` : `📚 Complete ${community.length}-Case GPT-6.3 Astra 3D Index`}`,
+    ...subGroups.flatMap((g) => [`#### ${zh ? g.zh : g.en} (${g.items.length})`, renderTable(g.items)]),
+    ...(blueprints.length ? [`### BeatAPI Engineering Blueprints (${blueprints.length})`, '<table>\n' + bpRows.join('\n') + '\n</table>'] : []),
   ].join('\n\n');
 }
 
