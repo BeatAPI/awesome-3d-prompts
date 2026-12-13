@@ -280,8 +280,27 @@ function renderAstraFeatured(language) {
     return a.slug.localeCompare(b.slug);
   });
 
-  // Top 18 visual 3D showcase cards (100% R2 WebP previews, deterministic)
-  const pinned3d = ['astra63-sutro-baths-blender', 'astra63-custom-gpu-renderer-forest-pov'];
+  // Top 18 visually verified 3D showcase cards (100% permanent R2 WebP previews, curated order)
+  const pinned3d = [
+    'astra63-sutro-baths-blender',
+    'astra63-crystal-palace-blender',
+    'astra63-qingming-scroll-blender',
+    'astra63-wandering-earth-elevator-blender',
+    'astra63-custom-gpu-renderer-forest-pov',
+    'astra63-zombie-city-blender-threejs',
+    'astra63-dark-fantasy-rpg-single-html',
+    'astra63-1h11m-open-3d-world-html',
+    'astra63-blacktide-pirate-threejs',
+    'astra63-18min-fps-and-trailer',
+    'astra63-japanese-castle-night-24m',
+    'astra63-dimillian-555557',
+    'astra63-three-body-dual-vector-foil',
+    'astra63-keegabit-3day-3d-world',
+    'astra63-emollick-802165',
+    'astra63-blender-mcp-jukebox-sfx',
+    'astra63-pokemon-black-unity-remake',
+    'astra63-densitylucky-653599',
+  ];
   const withPreview = ranked.filter((r) => r.media_preview && r.media_preview.startsWith('https://'));
   const wall = [];
   const seen = new Set();
@@ -299,23 +318,21 @@ function renderAstraFeatured(language) {
       seen.add(r.slug);
     }
   }
-  wall.sort((a, b) => {
-    const dv = parseAstraViews(b) - parseAstraViews(a);
-    if (dv !== 0) return dv;
-    return a.slug.localeCompare(b.slug);
-  });
 
   const wallCards = wall.map((r) => {
     const title = escapeHtml(zh && r.title_zh ? r.title_zh : r.title);
     const target = repo + '/blob/main/prompts/' + r.slug + '.md';
-    const views = formatAstraViews(parseAstraViews(r), zh);
-    const label = escapeHtml([r.prompt_status, r.creator_handle, views].filter(Boolean).join(' · '));
     const preview = r.media_preview || './assets/blender-3d-cinematic.webp';
     const image = '<img src="' + escapeHtml(preview) + '" alt="' + title + '" width="100%"><br>';
-    const source = '<br><a href="' + escapeHtml(r.source_url) + '">' + (zh ? '原始出处' : 'Source') + '</a>';
-    const project = r.interactive_demo_url ? ' · <a href="' + escapeHtml(r.interactive_demo_url) + '">' + (zh ? '在线试玩' : 'Live Demo') + '</a>' : '';
-    const mp4 = r.direct_video_url ? ' · <a href="' + escapeHtml(r.direct_video_url) + '">MP4</a>' : '';
-    return '<td width="33%" valign="top"><a href="' + target + '">' + image + '<strong>' + title + '</strong></a><br><sub>' + label + '</sub>' + source + project + mp4 + '</td>';
+    const meta = [
+      escapeHtml(r.creator_handle),
+      '<a href="' + target + '">' + (zh ? '提示词' : 'Prompt') + '</a>',
+      '<a href="' + escapeHtml(r.source_url) + '">' + (zh ? '原帖' : 'Source') + '</a>',
+      r.interactive_demo_url ? '<a href="' + escapeHtml(r.interactive_demo_url) + '">' + (zh ? '试玩' : 'Demo') + '</a>' : '',
+    ]
+      .filter(Boolean)
+      .join(' · ');
+    return '<td width="33%" valign="top"><a href="' + target + '">' + image + '<strong>' + title + '</strong></a><br><sub>' + meta + '</sub></td>';
   });
   while (wallCards.length % 3 !== 0) wallCards.push('<td width="33%" valign="top"></td>');
   const wallRows = [];
@@ -377,14 +394,14 @@ function renderAstraFeatured(language) {
 
   return [
     '<a id="astra63-3d"></a>',
-    `## GPT-6.3 Astra Persistent Mode × Blender & WebGL 3D (${community.length} Verified Cases + ${blueprints.length} Blueprints)`,
+    `## GPT-6.3 Astra Persistent Mode × Blender & WebGL 3D (${community.length} Visually Verified Cases + ${blueprints.length} Blueprints)`,
     zh
-      ? `最新扩容至 **${community.length} 条一手验真 3D 案例**（第 3 批全量增量按 ≥1,000 浏览筛选，含早期精选基准与官方/Reddit 一手样本；全部缩略图已托管 \`cdn.beatapi.io\` 永久 WebP，0 聚合站残链）+ **${blueprints.length} 套 BeatAPI 3D 工程蓝图**，完整覆盖 Blender Python、Three.js、WebGPU、Unity 与长程自研渲染器；同时 100% 零破坏保留下方 306 条 GPT-6 Astra 历史 3D 归档。`
-      : `Expanded to **${community.length} first-party verified 3D showcases** (batch-3 expansion filtered at ≥1,000 views alongside curated early benchmarks) with permanent \`cdn.beatapi.io\` WebP thumbnails and zero aggregator redirects, plus **${blueprints.length} BeatAPI 3D engineering blueprints** across Blender Python, Three.js, WebGPU, Unity, and custom GPU renderers — while preserving all 306 historical GPT-6 Astra 3D entries below with zero regressions.`,
-    `**[${zh ? '在 BeatAPI 官网浏览 139 条完整画廊' : 'Browse All 139 Showcases on BeatAPI'}](${gallery})** · **[${zh ? 'GPT-6.3 Astra API（75% Off）' : 'GPT-6.3 Astra API (75% Off)'}](${model})** · [${zh ? '完整 139 条 GPT-6.3 总仓' : 'Full 139-Case GPT-6.3 Prompt Repo'}](${repo})`,
-    `### ${zh ? `🔥 6.3 专区视觉精选（Top ${wall.length} · R2 CDN 永久高清图）` : `🔥 GPT-6.3 Astra 3D Visual Wall (Top ${wall.length} · Permanent R2 WebP)`}`,
+      ? `人工逐帧精选 **${community.length} 条 GPT-6.3 Astra 3D 案例**（全部配永久高清 WebP 成品预览图并直链原帖）+ **${blueprints.length} 套 BeatAPI 3D 工程复现蓝图**，覆盖 Blender Python、Three.js、WebGPU、Unity 与自研 GPU 渲染器；下方 306 条 GPT-6 Astra 历史 3D 归档保持零回归。`
+      : `Visually verified gallery of **${community.length} GPT-6.3 Astra 3D showcases** with permanent finished-frame WebP previews and direct creator links, plus **${blueprints.length} BeatAPI 3D engineering blueprints** across Blender Python, Three.js, WebGPU, Unity, and custom GPU renderers — while preserving all 306 historical GPT-6 Astra 3D entries below.`,
+    `[${zh ? '在 BeatAPI 官网浏览 128 条精选画廊' : 'Browse All 128 Showcases on BeatAPI'}](${gallery}) · [${zh ? 'GPT-6.3 Astra API' : 'GPT-6.3 Astra API'}](${model}) · [${zh ? '完整 128 条 GPT-6.3 总仓' : 'Full 128-Case GPT-6.3 Prompt Repo'}](${repo})`,
+    `### ${zh ? `GPT-6.3 Astra 3D 精选画廊 (${wall.length})` : `GPT-6.3 Astra 3D Showcase (${wall.length})`}`,
     '<table>\n' + wallRows.join('\n') + '\n</table>',
-    `### ${zh ? `📚 全部 ${community.length} 条 GPT-6.3 Astra 3D 分类全量索引` : `📚 Complete ${community.length}-Case GPT-6.3 Astra 3D Index`}`,
+    `### ${zh ? `全部 ${community.length} 条 GPT-6.3 Astra 3D 分类目录` : `Complete ${community.length}-Case GPT-6.3 Astra 3D Index`}`,
     ...subGroups.flatMap((g) => [`#### ${zh ? g.zh : g.en} (${g.items.length})`, renderTable(g.items)]),
     ...(blueprints.length ? [`### BeatAPI Engineering Blueprints (${blueprints.length})`, '<table>\n' + bpRows.join('\n') + '\n</table>'] : []),
   ].join('\n\n');
