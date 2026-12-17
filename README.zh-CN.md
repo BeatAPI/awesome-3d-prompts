@@ -1479,6 +1479,7 @@ MIT 许可证只覆盖本仓库原创工具与编辑结构。来源 Prompt 和�
 
 ## 下一代追踪：Claude Opus 5.6
 
+- **官方 API 页面：** [BeatAPI Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api) — 上线进度追踪与统一 API 入口
 - **官网交互式画廊：** [BeatAPI Claude Opus 5.6 Prompts](https://beatapi.io/claude-opus-5-6-prompts) — 可视化案例与社区线索追踪
 - **开源视频与代码画廊：** [BeatAPI/awesome-opus-5-6-videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 纯 Claude Opus 5.6 WebGPU、Three.js 与 SVG 演示
 - **API 开发起步包：** [BeatAPI/claude-opus-5-6-api](https://github.com/BeatAPI/claude-opus-5-6-api) — Python / Node.js / TypeScript / cURL 开箱即用
