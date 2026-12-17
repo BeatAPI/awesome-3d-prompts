@@ -507,7 +507,7 @@ function buildReadme(language) {
       '',
       '- [Awesome AI Games](https://github.com/BeatAPI/awesome-ai-games) — 跨模型浏览器可玩 AI 游戏、动图预览与一键复现提示词',
       '- [Awesome Seedance 3.0 Prompts](https://github.com/BeatAPI/awesome-seedance-3-prompts) — Seedance 2.5 基线与 3.0 追踪库',
-      '- [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — Claude Opus 5.5 / Fable 5.2 创意编程基线与 5.6 追踪',
+      '- [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 纯 Claude Opus 5.6 WebGPU / Three.js 创意编程追踪',
       '- [Awesome Nano Banana 3 Prompts](https://github.com/BeatAPI/awesome-nano-banana-3-prompts) — Nano Banana 3 / Pro 2 (`paper-volcano`) 提示词库',
       '- [Awesome Midjourney V9 Prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — Midjourney V8.2 基线与 V9 发布追踪',
       '- [Awesome Gemini 4 Krypton Videos](https://github.com/BeatAPI/awesome-gemini-4-krypton-videos) — Gemini 4 Neon / Argon 创意编程基线与 Krypton 追踪',
@@ -521,6 +521,12 @@ function buildReadme(language) {
       '',
       'MIT 许可证只覆盖本仓库原创工具与编辑结构。来源 Prompt 和媒体保留各自原始权利，详见 [RIGHTS.md](RIGHTS.md)。',
       '',
+      '## 下一代追踪：Claude Opus 5.6',
+      '',
+      '- **官网交互式画廊：** [BeatAPI Claude Opus 5.6 Prompts](https://beatapi.io/claude-opus-5-6-prompts) — 可视化案例与社区线索追踪',
+      '- **开源视频与代码画廊：** [BeatAPI/awesome-opus-5-6-videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 纯 Claude Opus 5.6 WebGPU、Three.js 与 SVG 演示',
+      '- **API 开发起步包：** [BeatAPI/claude-opus-5-6-api](https://github.com/BeatAPI/claude-opus-5-6-api) — Python / Node.js / TypeScript / cURL 开箱即用',
+      '',
     );
   } else {
     sections.push(
@@ -532,7 +538,7 @@ function buildReadme(language) {
       '',
       '- [Awesome AI Games](https://github.com/BeatAPI/awesome-ai-games) — Playable AI browser games, animated previews & one-shot prompts across Fable 5.2, Opus 5.6, Astra 6.2 & Gemini 4',
       '- [Awesome Seedance 3.0 Prompts](https://github.com/BeatAPI/awesome-seedance-3-prompts) — Seedance 2.5 baseline & 3.0 release tracker',
-      '- [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — Claude Opus 5.5 / Fable 5.2 creative coding baseline & 5.6 tracker',
+      '- [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — Pure Claude Opus 5.6 WebGPU, Three.js & SVG creative coding tracker',
       '- [Awesome Nano Banana 3 Prompts](https://github.com/BeatAPI/awesome-nano-banana-3-prompts) — Nano Banana 3 / Pro 2 (`paper-volcano`) image prompt gallery',
       '- [Awesome Midjourney V9 Prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — Midjourney V8.2 prompt blueprints & V9 release tracker',
       '- [Awesome Gemini 4 Krypton Videos](https://github.com/BeatAPI/awesome-gemini-4-krypton-videos) — Gemini 4 Neon / Argon creative coding baseline & Krypton tracker',
@@ -545,6 +551,12 @@ function buildReadme(language) {
       'New entries need a public source, a copyable prompt or agent instruction, an explicit model claim, and a visible result. Read [CONTRIBUTING.md](CONTRIBUTING.md).',
       '',
       'The MIT license covers this repository’s original tooling and editorial structure only. Source prompts and media retain their original rights; see [RIGHTS.md](RIGHTS.md).',
+      '',
+      '## Next-Gen Watchlist: Claude Opus 5.6',
+      '',
+      '- **Interactive Web Gallery:** [BeatAPI Claude Opus 5.6 Prompts](https://beatapi.io/claude-opus-5-6-prompts) — visual showcases & community sightings tracker',
+      '- **Open-Source Video & Code Repo:** [BeatAPI/awesome-opus-5-6-videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — pure Claude Opus 5.6 WebGPU, Three.js & SVG demos',
+      '- **API Starter Kit:** [BeatAPI/claude-opus-5-6-api](https://github.com/BeatAPI/claude-opus-5-6-api) — Python, Node.js, TypeScript & cURL ready for Day-1 swap',
       '',
     );
   }

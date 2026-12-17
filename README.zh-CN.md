@@ -1463,7 +1463,7 @@ Asked GPT-6 Astra to build an interactive 3D visualization of a V8 engine.
 
 - [Awesome AI Games](https://github.com/BeatAPI/awesome-ai-games) — 跨模型浏览器可玩 AI 游戏、动图预览与一键复现提示词
 - [Awesome Seedance 3.0 Prompts](https://github.com/BeatAPI/awesome-seedance-3-prompts) — Seedance 2.5 基线与 3.0 追踪库
-- [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — Claude Opus 5.5 / Fable 5.2 创意编程基线与 5.6 追踪
+- [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 纯 Claude Opus 5.6 WebGPU / Three.js 创意编程追踪
 - [Awesome Nano Banana 3 Prompts](https://github.com/BeatAPI/awesome-nano-banana-3-prompts) — Nano Banana 3 / Pro 2 (`paper-volcano`) 提示词库
 - [Awesome Midjourney V9 Prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — Midjourney V8.2 基线与 V9 发布追踪
 - [Awesome Gemini 4 Krypton Videos](https://github.com/BeatAPI/awesome-gemini-4-krypton-videos) — Gemini 4 Neon / Argon 创意编程基线与 Krypton 追踪
@@ -1476,3 +1476,9 @@ Asked GPT-6 Astra to build an interactive 3D visualization of a V8 engine.
 新增条目必须提供公开来源、可复制 Prompt 或 Agent 指令、明确的模型声明与可见结果。请阅读 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
 MIT 许可证只覆盖本仓库原创工具与编辑结构。来源 Prompt 和媒体保留各自原始权利，详见 [RIGHTS.md](RIGHTS.md)。
+
+## 下一代追踪：Claude Opus 5.6
+
+- **官网交互式画廊：** [BeatAPI Claude Opus 5.6 Prompts](https://beatapi.io/claude-opus-5-6-prompts) — 可视化案例与社区线索追踪
+- **开源视频与代码画廊：** [BeatAPI/awesome-opus-5-6-videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 纯 Claude Opus 5.6 WebGPU、Three.js 与 SVG 演示
+- **API 开发起步包：** [BeatAPI/claude-opus-5-6-api](https://github.com/BeatAPI/claude-opus-5-6-api) — Python / Node.js / TypeScript / cURL 开箱即用

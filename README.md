@@ -1463,7 +1463,7 @@ The current release contains 300+ accepted cases. Every entry needs a public X s
 
 - [Awesome AI Games](https://github.com/BeatAPI/awesome-ai-games) — Playable AI browser games, animated previews & one-shot prompts across Fable 5.2, Opus 5.6, Astra 6.2 & Gemini 4
 - [Awesome Seedance 3.0 Prompts](https://github.com/BeatAPI/awesome-seedance-3-prompts) — Seedance 2.5 baseline & 3.0 release tracker
-- [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — Claude Opus 5.5 / Fable 5.2 creative coding baseline & 5.6 tracker
+- [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — Pure Claude Opus 5.6 WebGPU, Three.js & SVG creative coding tracker
 - [Awesome Nano Banana 3 Prompts](https://github.com/BeatAPI/awesome-nano-banana-3-prompts) — Nano Banana 3 / Pro 2 (`paper-volcano`) image prompt gallery
 - [Awesome Midjourney V9 Prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — Midjourney V8.2 prompt blueprints & V9 release tracker
 - [Awesome Gemini 4 Krypton Videos](https://github.com/BeatAPI/awesome-gemini-4-krypton-videos) — Gemini 4 Neon / Argon creative coding baseline & Krypton tracker
@@ -1476,3 +1476,9 @@ The current release contains 300+ accepted cases. Every entry needs a public X s
 New entries need a public source, a copyable prompt or agent instruction, an explicit model claim, and a visible result. Read [CONTRIBUTING.md](CONTRIBUTING.md).
 
 The MIT license covers this repository’s original tooling and editorial structure only. Source prompts and media retain their original rights; see [RIGHTS.md](RIGHTS.md).
+
+## Next-Gen Watchlist: Claude Opus 5.6
+
+- **Interactive Web Gallery:** [BeatAPI Claude Opus 5.6 Prompts](https://beatapi.io/claude-opus-5-6-prompts) — visual showcases & community sightings tracker
+- **Open-Source Video & Code Repo:** [BeatAPI/awesome-opus-5-6-videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — pure Claude Opus 5.6 WebGPU, Three.js & SVG demos
+- **API Starter Kit:** [BeatAPI/claude-opus-5-6-api](https://github.com/BeatAPI/claude-opus-5-6-api) — Python, Node.js, TypeScript & cURL ready for Day-1 swap
