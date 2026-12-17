@@ -1462,7 +1462,7 @@ The current release contains 300+ accepted cases. Every entry needs a public X s
 ## More prompt collections from BeatAPI
 
 - [Awesome AI Games](https://github.com/BeatAPI/awesome-ai-games) — Playable AI browser games, animated previews & one-shot prompts across Fable 5.2, Opus 5.6, Astra 6.2 & Gemini 4
-- [Awesome Seedance 3.0 Prompts](https://github.com/BeatAPI/awesome-seedance-3-prompts) — Seedance 2.5 baseline & 3.0 release tracker
+- [Awesome Seedance 2.6 Prompts](https://github.com/BeatAPI/awesome-seedance-2-6-prompts) — Seedance 2.6 & 2.6 Flash showcases & live 2.5/HappyWan baselines
 - [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — Pure Claude Opus 5.6 WebGPU, Three.js & SVG creative coding tracker
 - [Awesome Nano Banana 3 Prompts](https://github.com/BeatAPI/awesome-nano-banana-3-prompts) — Nano Banana 3 / Pro 2 (`paper-volcano`) image prompt gallery
 - [Awesome Midjourney V9 Prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — Midjourney V8.2 prompt blueprints & V9 release tracker
@@ -1490,3 +1490,10 @@ The MIT license covers this repository’s original tooling and editorial struct
 - **Muse Image 2 API Docs ($0.008/img flat):** [docs.beatapi.io/api-reference/image-api/muse-image-2](https://docs.beatapi.io/api-reference/image-api/muse-image-2) — high-res generation & multi-turn editing via `images`
 - **Prompt Gallery & Starter Kit:** [BeatAPI/awesome-muse-video-2-prompts](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [BeatAPI/muse-video-2-api](https://github.com/BeatAPI/muse-video-2-api)
 - **ComfyUI Custom Nodes:** [BeatAPI/comfyui-muse-video-2](https://github.com/BeatAPI/comfyui-muse-video-2) — Muse Image 2 -> Muse Video 2 multi-reference workflows
+
+## Launching Soon on BeatAPI: Seedance 2.6 & Seedance 2.6 Flash
+
+- **Official API Page:** [BeatAPI Seedance 2.6 API](https://beatapi.io/seedance-2.6-api) — officially announced Dec 16, 2026 at Volcano Engine FORCE (up to 45s & 70 references; API model IDs launching soon)
+- **Prompt Gallery & Live Baselines:** [BeatAPI/awesome-seedance-2-6-prompts](https://github.com/BeatAPI/awesome-seedance-2-6-prompts) — real Seedance 2.6 showcases + Seedance 2.5 & HappyWan live baselines
+- **API Starter Kit & PyPI CLI:** [BeatAPI/seedance-2-6-api](https://github.com/BeatAPI/seedance-2-6-api) — Day-1 availability probe (`beatapi-seedance-2-6`) + Python / Node.js / TypeScript / cURL starters
+- **MCP Server & n8n Node:** [BeatAPI/seedance-2-6-mcp](https://github.com/BeatAPI/seedance-2-6-mcp) · [BeatAPI/n8n-nodes-seedance-2-6](https://github.com/BeatAPI/n8n-nodes-seedance-2-6)
