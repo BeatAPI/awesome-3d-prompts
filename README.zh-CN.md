@@ -1465,7 +1465,7 @@ Asked GPT-6 Astra to build an interactive 3D visualization of a V8 engine.
 - [Awesome Seedance 2.6 Prompts](https://github.com/BeatAPI/awesome-seedance-2-6-prompts) — Seedance 2.6 & 2.6 Flash 案例与 2.5/HappyWan 现网基线
 - [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 纯 Claude Opus 5.6 WebGPU / Three.js 创意编程追踪
 - [Awesome Nano Banana 3 Prompts](https://github.com/BeatAPI/awesome-nano-banana-3-prompts) — Nano Banana 3 / Pro 2 (`paper-volcano`) 提示词库
-- [Awesome Midjourney V9 Prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — Midjourney V8.2 基线与 V9 发布追踪
+- [Awesome Midjourney V9 Prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — Midjourney V9 API（LIVE on BeatAPI：`$0.085` / 4 张图 standard & HD · `$0.10` / 4K 1 张图 ~6K · 无需 Discord · 按量计费 · 失败任务 100% 自动退款）· [API 入口](https://beatapi.io/midjourney-api) · [网页画廊](https://beatapi.io/midjourney-v9-prompts)
 - [Awesome Gemini 4 Krypton Videos](https://github.com/BeatAPI/awesome-gemini-4-krypton-videos) — Gemini 4 Neon / Argon 创意编程基线与 Krypton 追踪
 - [Awesome MiniMax H3 Prompts](https://github.com/BeatAPI/awesome-minimax-h3-prompts) — 550+ MiniMax H3 视频提示词
 - [Awesome Seedance 2.5 Prompts](https://github.com/BeatAPI/awesome-seedance-2-5-prompts) — 330+ Seedance 2.5 视频提示词
@@ -1497,3 +1497,9 @@ MIT 许可证只覆盖本仓库原创工具与编辑结构。来源 Prompt 和�
 - **提示词画廊与现网基线：** [BeatAPI/awesome-seedance-2-6-prompts](https://github.com/BeatAPI/awesome-seedance-2-6-prompts) — Seedance 2.6 实测案例 + Seedance 2.5 / HappyWan 现网基线
 - **API 起步包与 PyPI CLI：** [BeatAPI/seedance-2-6-api](https://github.com/BeatAPI/seedance-2-6-api) — Day-1 探测工具（`beatapi-seedance-2-6`）与 Python / Node.js / TypeScript / cURL 示例
 - **MCP 服务器与 n8n 节点：** [BeatAPI/seedance-2-6-mcp](https://github.com/BeatAPI/seedance-2-6-mcp) · [BeatAPI/n8n-nodes-seedance-2-6](https://github.com/BeatAPI/n8n-nodes-seedance-2-6)
+
+## BeatAPI 现已上线：Midjourney V9 API
+
+- **Midjourney V9 API（LIVE on BeatAPI）：** [beatapi.io/midjourney-api](https://beatapi.io/midjourney-api) — **`$0.085` / 4 张图（standard & HD）· `$0.10` / 4K（1 张图 ~6K）· 无需 Discord · 按量计费（Pay-as-you-go）· 失败任务 100% 自动退款**
+- **官网可视化提示词画廊：** [beatapi.io/midjourney-v9-prompts](https://beatapi.io/midjourney-v9-prompts) — Midjourney V9 精选视觉案例与可复制提示词
+- **开源提示词画廊仓库：** [BeatAPI/awesome-midjourney-v9-prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — Midjourney V9 开源提示词库与 API 接入示例
