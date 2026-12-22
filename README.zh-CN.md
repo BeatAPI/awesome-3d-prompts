@@ -1463,7 +1463,7 @@ Asked GPT-6 Astra to build an interactive 3D visualization of a V8 engine.
 
 - [Awesome AI Games](https://github.com/BeatAPI/awesome-ai-games) — 跨模型浏览器可玩 AI 游戏、动图预览与一键复现提示词
 - [Awesome Seedance 2.6 Prompts](https://github.com/BeatAPI/awesome-seedance-2-6-prompts) — Seedance 2.6 & 2.6 Flash 案例与 2.5/HappyWan 现网基线
-- [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 纯 Claude Opus 5.6 WebGPU / Three.js 创意编程追踪
+- [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 102 条 Claude Opus 5.6 WebGPU / Three.js 创意编程案例（LIVE · 立省 65%）
 - [Awesome Nano Banana 3 Prompts](https://github.com/BeatAPI/awesome-nano-banana-3-prompts) — Nano Banana 3 / Pro 2 (`paper-volcano`) 提示词库
 - [Awesome Midjourney V9 Prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — Midjourney V9 API（LIVE on BeatAPI：`$0.085` / 4 张图 standard & HD · `$0.10` / 4K 1 张图 ~6K · 无需 Discord · 按量计费 · 失败任务 100% 自动退款）· [API 入口](https://beatapi.io/midjourney-api) · [网页画廊](https://beatapi.io/midjourney-v9-prompts)
 - [Awesome Gemini 4 Krypton Videos](https://github.com/BeatAPI/awesome-gemini-4-krypton-videos) — Gemini 4 Neon / Argon 创意编程基线与 Krypton 追踪
@@ -1477,12 +1477,12 @@ Asked GPT-6 Astra to build an interactive 3D visualization of a V8 engine.
 
 MIT 许可证只覆盖本仓库原创工具与编辑结构。来源 Prompt 和媒体保留各自原始权利，详见 [RIGHTS.md](RIGHTS.md)。
 
-## 下一代追踪：Claude Opus 5.6
+## 现已上线 BeatAPI：Claude Opus 5.6 与 Sonnet 5.6（立省 65%）
 
-- **官方 API 页面：** [BeatAPI Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api) — 上线进度追踪与统一 API 入口
-- **官网交互式画廊：** [BeatAPI Claude Opus 5.6 Prompts](https://beatapi.io/claude-opus-5-6-prompts) — 可视化案例与社区线索追踪
-- **开源视频与代码画廊：** [BeatAPI/awesome-opus-5-6-videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 纯 Claude Opus 5.6 WebGPU、Three.js 与 SVG 演示
-- **API 开发起步包：** [BeatAPI/claude-opus-5-6-api](https://github.com/BeatAPI/claude-opus-5-6-api) — Python / Node.js / TypeScript / cURL 开箱即用
+- **官方 API 页面：** [BeatAPI Claude Opus 5.6 API](https://beatapi.io/claude-opus-5-6-api) — 已上线 `claude-opus-5-6`（`$1.40/$7.00` per 1M、缓存读 `$0.07`、1M 上下文）与 `claude-sonnet-5-6`（`$0.70/$3.50`、较官价立省 65% · [Claude Messages API 文档](https://docs.beatapi.io/api-reference/text-api/claude-messages)）
+- **官网交互式画廊：** [BeatAPI Claude Opus 5.6 Prompts](https://beatapi.io/claude-opus-5-6-prompts) — 可视化纯代码与 WebGPU 精选案例
+- **开源视频与代码画廊：** [BeatAPI/awesome-opus-5-6-videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 102 条精选 Claude Opus 5.6 WebGPU、Three.js 与 SVG 演示
+- **API 起步包、MCP 与 n8n：** [BeatAPI/claude-opus-5-6-api](https://github.com/BeatAPI/claude-opus-5-6-api) · [BeatAPI/claude-opus-5-6-mcp](https://github.com/BeatAPI/claude-opus-5-6-mcp) · [BeatAPI/n8n-nodes-claude-opus-5-6](https://github.com/BeatAPI/n8n-nodes-claude-opus-5-6)
 
 ## 现已上线 BeatAPI：Muse Video 2（$0.01/秒）与 Muse Image 2（$0.008/张）
 
