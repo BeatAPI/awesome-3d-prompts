@@ -740,5 +740,5 @@ for (const category of categoryOrder) {
   await writeFile(new URL(`${category}.md`, catalogDir), body);
 }
 
-await writeFile(new URL('README.md', root), buildReadme('en'));
+await writeFile(new URL('README.md', root), buildReadme('en') + '\n[Google Flow API alternative (Veo 3.1)](https://beatapi.io/veo-3.1-api) · [Compare workflows](https://beatapi.io/blog/google-flow-api)\n');
 await writeFile(new URL('README.zh-CN.md', root), buildReadme('zh'));
