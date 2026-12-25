@@ -30,7 +30,7 @@ i gave GPT-6 Astra Ultra and GPT-5.6 Sol Ultra the exact same prompt to build a 
 
 ## Run it with GPT-6 Astra
 
-[Open GPT-6 Astra API](https://beatapi.io/gpt-6-astra-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-3d-prompts)
+[Open GPT-6 Astra API](https://beatapi.io/gpt-6-astra-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-3d-prompts)
 
 > BeatAPI provides model API access. The 3D application, MCP integration, assets, and rendering pipeline remain separate parts of the workflow.
 
