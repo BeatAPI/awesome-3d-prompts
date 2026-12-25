@@ -1,6 +1,6 @@
 # Game Engines — 15 prompts
 
-[← Complete catalog](./README.md) · [Visual gallery](https://beatapi.io/gpt-6-astra-3d-prompts?utm_source=github&utm_medium=catalog&utm_campaign=awesome-3d-prompts)
+[← Complete catalog](./README.md) · [Visual gallery](https://beatapi.io/gpt-6-astra-3d-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-3d-prompts)
 
 #### 1. [Asked GPT-6 Astra to build The City Above in Three.js.](../details/asked-gpt-6-astra-to-build-the-city-above-in-three-js-536826.md)
 

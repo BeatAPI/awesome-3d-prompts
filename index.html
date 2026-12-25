@@ -50,7 +50,7 @@
     <div style="display:flex;gap:8px;flex-wrap:wrap">
       <a class="btn" href="https://github.com/BeatAPI/awesome-3d-prompts" target="_blank" rel="noopener">⭐ GitHub Repo</a>
       <a class="btn" href="https://beatapi.github.io/awesome-ai-games/" target="_blank" rel="noopener">🎮 AI Games Arcade</a>
-      <a class="btn btn-primary" href="https://beatapi.io/gpt-6-astra-3d-prompts?utm_source=github_pages&utm_medium=3d_lab&utm_campaign=awesome-3d-prompts" target="_blank" rel="noopener">Full 306 GPT-6 Astra 3D Gallery →</a>
+      <a class="btn btn-primary" href="https://beatapi.io/gpt-6-astra-3d-prompts?utm_source=github_pages&utm_medium=referral&utm_campaign=awesome-3d-prompts" target="_blank" rel="noopener">Full 306 GPT-6 Astra 3D Gallery →</a>
     </div>
   </div>
 
@@ -60,9 +60,9 @@
     <p>Orbit, zoom, and test live single-file 3D scenes right in your browser, plus browse high-heat 3D worlds built with Claude Fable 5.2, GPT-6 / 6.2 Astra, Gemini 4 Neon/Carbon, and Claude Opus 5.5 — every prompt 100% free.</p>
     <div style="display:flex;gap:10px;flex-wrap:wrap">
       <a class="btn btn-primary" href="#live-demos">🧊 Try 6 Live 3D Demos</a>
-      <a class="btn" href="https://beatapi.io/gpt-6-2-astra-api?utm_source=github_pages&utm_medium=hero&utm_campaign=awesome-3d-prompts" target="_blank" rel="noopener">GPT-6.2 Astra API</a>
-      <a class="btn" href="https://beatapi.io/claude-fable-5-2-api?utm_source=github_pages&utm_medium=hero&utm_campaign=awesome-3d-prompts" target="_blank" rel="noopener">Claude Fable 5.2 API</a>
-      <a class="btn" href="https://beatapi.io/gemini-4-neon-api?utm_source=github_pages&utm_medium=hero&utm_campaign=awesome-3d-prompts" target="_blank" rel="noopener">Gemini 4 API</a>
+      <a class="btn" href="https://beatapi.io/gpt-6-2-astra-api?utm_source=github_pages&utm_medium=referral&utm_campaign=awesome-3d-prompts" target="_blank" rel="noopener">GPT-6.2 Astra API</a>
+      <a class="btn" href="https://beatapi.io/claude-fable-5-2-api?utm_source=github_pages&utm_medium=referral&utm_campaign=awesome-3d-prompts" target="_blank" rel="noopener">Claude Fable 5.2 API</a>
+      <a class="btn" href="https://beatapi.io/gemini-4-neon-api?utm_source=github_pages&utm_medium=referral&utm_campaign=awesome-3d-prompts" target="_blank" rel="noopener">Gemini 4 API</a>
     </div>
   </div>
 
@@ -93,7 +93,7 @@ function openPrompt(slug) {
   const item = [...DEMOS, ...MM].find(x => x.slug === slug || x.id === slug);
   if (!item) return;
   const [apiName, apiBase] = MODEL_APIS[item.modelId] || ['BeatAPI Models', 'https://beatapi.io/model'];
-  const apiUrl = `${apiBase}?utm_source=github_pages&utm_medium=prompt_modal&utm_campaign=awesome-3d-prompts`;
+  const apiUrl = `${apiBase}?utm_source=github_pages&utm_medium=referral&utm_campaign=awesome-3d-prompts`;
   document.getElementById('modal').innerHTML = `
     <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px">
       <div>
@@ -160,7 +160,7 @@ function renderMM() {
         <div class="actions">
           <button class="btn" onclick="openPrompt('${esc(x.slug)}')">✨ Free Prompt</button>
           ${x.tweetUrl ? `<a class="btn" href="${esc(x.tweetUrl)}" target="_blank" rel="noopener">𝕏 Post</a>` : ''}
-          <a class="btn" href="${apiBase}?utm_source=github_pages&utm_medium=card&utm_campaign=awesome-3d-prompts" target="_blank" rel="noopener">⚡ API</a>
+          <a class="btn" href="${apiBase}?utm_source=github_pages&utm_medium=referral&utm_campaign=awesome-3d-prompts" target="_blank" rel="noopener">⚡ API</a>
         </div>
       </div>
     </div>`;

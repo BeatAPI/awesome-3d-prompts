@@ -1,6 +1,6 @@
 # Agent Workflows — 131 prompts
 
-[← Complete catalog](./README.md) · [Visual gallery](https://beatapi.io/gpt-6-astra-3d-prompts?utm_source=github&utm_medium=catalog&utm_campaign=awesome-3d-prompts)
+[← Complete catalog](./README.md) · [Visual gallery](https://beatapi.io/gpt-6-astra-3d-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-3d-prompts)
 
 #### 1. [グラディウス1のステージ1を、R-TYPEの機体で遊べるゲームを作ってください。](../details/1-1-r-type-541488.md)
 

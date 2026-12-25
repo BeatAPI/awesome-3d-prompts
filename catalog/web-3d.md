@@ -1,6 +1,6 @@
 # Web 3D — 59 prompts
 
-[← Complete catalog](./README.md) · [Visual gallery](https://beatapi.io/gpt-6-astra-3d-prompts?utm_source=github&utm_medium=catalog&utm_campaign=awesome-3d-prompts)
+[← Complete catalog](./README.md) · [Visual gallery](https://beatapi.io/gpt-6-astra-3d-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-3d-prompts)
 
 #### 1. [一张图，直接变成一个能“逛”的 3D 世界](../details/3d-551649.md)
 
