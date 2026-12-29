@@ -1505,3 +1505,5 @@ The MIT license covers this repository’s original tooling and editorial struct
 - **Open-Source Prompt Repo:** [BeatAPI/awesome-midjourney-v9-prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — Midjourney V9 curated prompt gallery & API integration examples
 
 [Google Flow API alternative (Veo 3.1)](https://beatapi.io/veo-3.1-api) · [Compare workflows](https://beatapi.io/blog/google-flow-api)
+
+[MAGI-2.5 API preview](https://beatapi.io/magi-2-5-api) · [Creator examples and viewing notes](https://github.com/BeatAPI/awesome-magi-2-5-prompts)
